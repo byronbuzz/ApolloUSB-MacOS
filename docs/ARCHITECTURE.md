@@ -23,7 +23,7 @@ Logic / Cubase / original UAD-2 DSP plug-ins       Original UA Console / Meter
     2 physical     Console mixer /
     SHARC DSPs     Core Audio 20-in/10-out at 44.1/48k reference
 ```
-`*` Modified copies of **verified original UA components**, prepared by Package B from the user's genuine installed UA software. They are never embedded in this repository.
+`*` Modified copies of **verified original UA components**, prepared by ApolloUSB-MacOS v0.5.8 from the user's genuine installed UA software. They are never embedded in this repository.
 
 ## Kernel board registration and DSP processing
 
@@ -37,7 +37,7 @@ Logic / Cubase / original UAD-2 DSP plug-ins       Original UA Console / Meter
 - `twin_audio.cpp` and `twin_audio_usb.cpp`: audio-extension ABI, clock, UAC2 descriptor/channel/route mapping and hardware-status snapshot.
 - `twin_duplex.cpp`, `twin_duplex_pair.inc`: USB isochronous capture on EP83 and playback on EP03. Capture's completed packet sizes provide implicit playback feedback. USB controller frame numbers, paired completion ownership, ring cursor and UA notifications all matter.
 - `twin_mixer.cpp`: hardware mixer setting batches with the original mailbox/readback interface.
-- The pinned UA Mixer Engine includes the real **Armstrong Twin topology** but excludes the USB Twin's model in its stock admission path. Package B applies a narrow, version-checked local patch and runs a private prepared engine.
+- The pinned UA Mixer Engine includes the real **Armstrong Twin topology** but excludes the USB Twin's model in its stock admission path. ApolloUSB-MacOS v0.5.8 applies a narrow, version-checked local patch and runs a private prepared engine.
 
 The Core Audio device inherits the vendor transport name **“Universal Audio Thunderbolt”** and PCIe classification from its reused UA host path. The actual Twin remains a **USB 3** device. Changing the cosmetic name is not required for operation.
 
@@ -45,7 +45,7 @@ The Core Audio device inherits the vendor transport name **“Universal Audio Th
 
 - `startup/boot.c` listens for FX3 bootloader arrivals, checks original UA firmware SHA-256, loads it **only to volatile RAM**, then observes operational re-enumeration.
 - System launchd starts the helper; an Aqua launch agent starts the prepared Mixer Engine and coordinates with Console. Neither needs Codex or the source checkout after installation.
-- The program validates source binaries and installer inputs against `packaging/manifest.json`; Package A provides prepared proprietary files privately, while Package B patches local verified originals.
+- The installer validates vendor source binaries against `packaging/manifest.json` and applies the version-pinned patch locally. No UA firmware or binaries are distributed.
 
 ## Timing and safety design
 

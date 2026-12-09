@@ -1,19 +1,11 @@
-# Source provenance and publication boundary
+# Source provenance and publication boundaries
 
-This repository was assembled as a **clean publication snapshot**, not pushed from the full local ApolloUSB-macOS research Git history.
+This repository was assembled as a **clean publication snapshot**, rather than publishing an unaudited research Git history. Source files are retained byte-for-byte where possible; the public installation validator's private-home sentinel was generalised. A released binary is checked against its published hash.
 
-Included:
-- Original implementation and tests for the USB-backed UA device provider, Twin audio extension, mixer, DSP queue transport and startup.
-- Original Package B patching/deployment/validation code and its pinned **hash-only** release manifest.
-- Human/AI development and installation documentation; the 0.5.8 Package B binary (which contains **no** bundled UA proprietary payloads).
-- Synthetic, non-identifying test examples where appropriate.
+**Included:** original USB device provider, Twin audio/mixer extension, DSP queue transport, volatile firmware bootstrap, host tests, version-pinned patch/deployment source, the published installer and practical instructions.
 
-Excluded:
-- The private Package A installer (contains modified original UA files and firmware).
-- Stock or modified UA kexts, Mixer Engine executable, framework binaries, DSP firmware/programs, authorisation/licence records.
-- Raw USBPcap/APLO2 captures, private proprietary test payloads, user session files, hardware serials and personal device IDs.
-- Historical per-machine deployment scripts embedding user-specific paths; current Package B uses runtime-resolved locations.
+**Excluded:** original or modified UA official applications, drivers, firmware, DSP programs, authorisation/licensing blocks, raw proprietary USB captures, private sessions or recordings, machine-specific deployment files, developer user paths and personal device identities.
 
-A public source tree may legitimately contain *names, constants and observed ABI definitions* derived from hardware analysis; this does not grant permission to reproduce proprietary vendor software, nor does it guarantee legal redistribution of all derivative material.
+Hardware protocol constants and ABI observations are independent interoperability data; they do not imply that UA's actual firmware or binary implementations can be redistributed. For changes or new versions, repeat the source/security audit **before** publishing. Never commit and then delete a secret from Git history.
 
-For the exact release boundary consult `native-provider/packaging/manifest.json` and `docs/STATUS.md`. Any new release must repeat this audit; clearing Git working-tree secrets after a commit is insufficient.
+The historical source build relied on private pinned inputs and an original research commit. [Build](BUILD.md) distinguishes public source from a fully independently reproducible installer build.

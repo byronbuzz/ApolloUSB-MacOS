@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 385" role="img" aria-labelledby="title desc">
+<title id="title">ApolloUSB-MacOS runtime architecture</title>
+<desc id="desc">Original UA Console, Meter and DAW plug-ins use original UA macOS drivers and DSP allocator. An independently developed USB provider connects to Apollo Twin USB DUO with audio and two DSPs, and UAD-2 Satellite USB OCTO with eight DSPs.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#7b8da7"/></marker></defs>
+<rect x="1" y="1" width="998" height="383" rx="22" fill="#f8fafc" stroke="#dce4ee" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" text-anchor="middle">
+<text x="500" y="34" font-size="16" fill="#52637b" font-weight="600">THE ORIGINAL UA SOFTWARE REMAINS IN CONTROL</text>
+<rect x="55" y="54" width="273" height="63" rx="12" fill="#ffffff" stroke="#c4d1df" stroke-width="2"/>
+<rect x="363" y="54" width="273" height="63" rx="12" fill="#ffffff" stroke="#c4d1df" stroke-width="2"/>
+<rect x="671" y="54" width="273" height="63" rx="12" fill="#ffffff" stroke="#c4d1df" stroke-width="2"/>
+<g fill="#182a43" font-size="18" font-weight="650"><text x="191" y="81">UAD Console</text><text x="500" y="81">UAD Meter</text><text x="808" y="81">DAW + UAD-2 plug-ins</text></g>
+<g fill="#52637b" font-size="13"><text x="191" y="101">Mixer and monitoring</text><text x="500" y="101">Devices and DSPs</text><text x="808" y="101">Original plug-in processing</text></g>
+<path d="M191 117V131H500M500 117V145M808 117V131H500" fill="none" stroke="#7b8da7" stroke-width="2.5"/>
+<rect x="257" y="145" width="486" height="72" rx="14" fill="#e9f0fb" stroke="#6f91c4" stroke-width="2"/>
+<text x="500" y="172" fill="#193458" font-size="19" font-weight="700">UA macOS UAD-2 stack</text>
+<text x="500" y="195" fill="#435c7c" font-size="14">Original allocator · device manager · audio engine</text>
+<path d="M500 217V240" fill="none" stroke="#7b8da7" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="257" y="244" width="486" height="59" rx="14" fill="#e1f5f2" stroke="#188b7d" stroke-width="2"/>
+<text x="500" y="269" fill="#0b574f" font-size="19" font-weight="700">ApolloUSB-MacOS provider</text>
+<text x="500" y="288" fill="#276960" font-size="13">Native USB DSP transport + Twin audio extension</text>
+<path d="M420 303V318H253V331M580 303V318H747V331" fill="none" stroke="#188b7d" stroke-width="2.5"/>
+<rect x="87" y="331" width="333" height="40" rx="12" fill="#ffffff" stroke="#b9d9d3" stroke-width="2"/>
+<rect x="580" y="331" width="333" height="40" rx="12" fill="#ffffff" stroke="#b9d9d3" stroke-width="2"/>
+<text x="253" y="356" fill="#162b3f" font-size="17" font-weight="650">Twin USB · audio + 2 DSPs</text>
+<text x="747" y="356" fill="#162b3f" font-size="17" font-weight="650">Satellite USB OCTO · 8 DSPs</text>
+</g></svg>

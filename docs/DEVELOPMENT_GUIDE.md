@@ -16,7 +16,7 @@ USB modes: Twin loader `2b5a:0001` â†’ operational `0002`; OCTO loader `0004` â†
 
 ## 2. Get genuine source inputs
 
-You need official UA UAD2System **12.0.0 build 464**, compatible Mixer Engine **11.9.0** and Console **1.3.2 build 1173**, plus the two original Windows UAD firmware images **ApolloTwin.bin** and **Satellite.bin**. Their expected SHA-256 hashes and staged source location appear in [Installation](INSTALL.md). **These files are intentionally absent** from this repo; do not try to derive or fake licensing data or redistribute them. The exact reference macOS is **26.3 build 25D125** on Mac mini M4. To rebuild arm64e kernel objects from source, use the appropriate Xcode SDK and kernel developer kit / pinned kernel collection. For Package B **installation**, those developer tools are not necessary.
+You need official UA UAD2System **12.0.0 build 464**, compatible Mixer Engine **11.9.0** and Console **1.3.2 build 1173**, plus the two original Windows UAD firmware images **ApolloTwin.bin** and **Satellite.bin**. Their expected SHA-256 hashes and staged source location appear in [Installation](INSTALL.md). **These files are intentionally absent** from this repo; do not try to derive or fake licensing data or redistribute them. The exact reference macOS is **26.3 build 25D125** on Mac mini M4. To rebuild arm64e kernel objects from source, use the appropriate Xcode SDK and kernel developer kit / pinned kernel collection. For ApolloUSB-MacOS v0.5.8 **installation**, those developer tools are not necessary.
 
 Several original offline DSP replay tests rely on private Windows-recorded USB payload fixtures; a clean clone does not contain them. A maintainer may independently capture legally owned hardware, or write synthetic fixtures for the parser. The historical 0.5.8 release-authoring process also references a private source revision. [Build](BUILD.md) documents the limitation rather than pretending a new checkout can reproduce every archived byte without these inputs.
 
@@ -44,7 +44,7 @@ Native sample-position progression uses actual completed USB frames. An earlier 
 
 First inspect the [source build guide](BUILD.md) and supply its pinned original inputs. `native-provider/Makefile` defines host sanitizers, real ABI checks and offline kernel-collection validation. `make check` uses certain private historical fixtures; `make stage` is an offline build, **not** installation. Do not confuse compiling code with genuine hardware authentication or real-time performance.
 
-After installing via [Package B](INSTALL.md), verify the *loaded* provider UUID and both board inventories. In the native original UA software, verify authorisation and resource release. Then verify Console, Core Audio duplex, clock lock, the signal path and same-rate reopen. Default sustained tests to **10 minutes**, unless a demonstrated failure requires more. [Acceptance matrix](TESTING.md).
+After installing via [ApolloUSB-MacOS v0.5.8](INSTALL.md), verify the *loaded* provider UUID and both board inventories. In the native original UA software, verify authorisation and resource release. Then verify Console, Core Audio duplex, clock lock, the signal path and same-rate reopen. Default sustained tests to **10 minutes**, unless a demonstrated failure requires more. [Acceptance matrix](TESTING.md).
 
 ## 7. Diagnose the first bad boundary
 
@@ -62,6 +62,6 @@ Read [Troubleshooting](TROUBLESHOOTING.md) before restarting, clearing state or 
 
 ## 8. Release maintenance
 
-Package B requires *exact* SHA-256 matches for vendor inputs, applies only the pinned patch and installs a known research provider. The private Package A embeds prepared modified vendor components; it must never be pushed here. A future version needs a separate UA ABI audit, a new manifest, independent hardware checks and installer/rollback verification. See [Provenance](PROVENANCE.md) and [Legal](LEGAL.md).
+ApolloUSB-MacOS v0.5.8 requires *exact* SHA-256 matches for vendor inputs, applies only the pinned patch and installs a known research provider. No official UA components are distributed here. A future version needs a separate UA ABI audit, a new manifest, independent hardware checks and installer/rollback verification. See [Provenance](PROVENANCE.md) and [Legal](LEGAL.md).
 
 **Policy:** never modify Logic, installed AU components, UA Connect, UADx or user projects; never flash firmware; never bypass hardware authorisation; keep proprietary captures and firmware out of source and issue attachments.

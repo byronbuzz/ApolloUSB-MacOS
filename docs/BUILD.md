@@ -1,6 +1,6 @@
 # Developer build guide
 
-This project is intentionally **two layers**: (1) the released, unsigned, *already-built* Package B that patches verified UA originals **on a target Mac**, and (2) reproduction of the underlying ARM64e kernel provider and installer from original source and pinned local vendor inputs. Installing Package B does **not** require compiling a kernel extension.
+This project is intentionally **two layers**: (1) the released, unsigned, *already-built* ApolloUSB-MacOS v0.5.8 that patches verified UA originals **on a target Mac**, and (2) reproduction of the underlying ARM64e kernel provider and installer from original source and pinned local vendor inputs. Installing ApolloUSB-MacOS v0.5.8 does **not** require compiling a kernel extension.
 
 ## Checkout and layout
 
@@ -12,10 +12,10 @@ cd ApolloUSB-MacOS
 - `native-provider/*.cpp,*.c,*.h,*.hpp,*.inc`: USB device model, DSP queues, isochronous audio, mixer, native client and tests.
 - `native-provider/startup/`: FX3 volatile RAM loader source, launchd job and original-image parser.
 - `native-provider/research/`: pinned UA binary compatibility/patching routines; read `stage_twin_mixer.py` before any update.
-- `native-provider/packaging/`: Package B generator, shared installation logic, release manifest and offline validator.
+- `native-provider/packaging/`: ApolloUSB-MacOS v0.5.8 generator, shared installation logic, release manifest and offline validator.
 - `native-provider/link-test/`: kernel collection ABI/link checker.
 - `native-provider/deployment/`: selected original reference build/verifier utilities.
-- `releases/0.5.8/`: independently installable Package B. The private Package A is excluded.
+- `releases/0.5.8/`: independently installable ApolloUSB-MacOS v0.5.8. 
 
 ## Prerequisites to *compile the provider*
 
@@ -38,7 +38,7 @@ These compile host-regression tests with sanitizers, check ABI expectations, ver
 
 ## Reproduce the two-package release
 
-`native-provider/packaging/build.py` represents the pinned **release-authoring** path. It is separate from Package B's runtime patcher and requires the prebuilt 0.5.8 provider archive and bootstrap executable, valid vendor originals and prepared reference Mixer Engine. The packaging manifest pins their expected hashes. It is not a standalone SDK installer.
+`native-provider/packaging/build.py` represents the pinned **release-authoring** path. It is separate from ApolloUSB-MacOS v0.5.8's runtime patcher and requires the prebuilt 0.5.8 provider archive and bootstrap executable, valid vendor originals and prepared reference Mixer Engine. The packaging manifest pins their expected hashes. It is not a standalone SDK installer.
 
 With the complete pinned reference inputs available, the original production commands are:
 
@@ -48,7 +48,7 @@ python3 native-provider/packaging/validate.py
 (cd releases/0.5.8 && shasum -a 256 -c SHA256SUMS)
 ```
 
-**Reproducibility caveat:** this historical release-authoring script also requests original source commit `c4b3315a98d0384997fc0974b6f69053b40abf6c` through `git show` as a patch provenance check. The clean publication history deliberately does not include the unreviewed development history. Therefore *building a fresh, byte-identical 0.5.8 installer solely from a clean checkout is not yet independently demonstrated*. The distributed Package B still contains its complete pinned on-target patch and installation payload; it is not dependent on that developer checkout. Do not remove this provenance check silently to make a build appear successful.
+**Reproducibility caveat:** this historical release-authoring script also requests original source commit `c4b3315a98d0384997fc0974b6f69053b40abf6c` through `git show` as a patch provenance check. The clean publication history deliberately does not include the unreviewed development history. Therefore *building a fresh, byte-identical 0.5.8 installer solely from a clean checkout is not yet independently demonstrated*. The distributed ApolloUSB-MacOS v0.5.8 still contains its complete pinned on-target patch and installation payload; it is not dependent on that developer checkout. Do not remove this provenance check silently to make a build appear successful.
 
 This documented gap should be closed with a narrowly scoped source-only validation mechanism in a subsequent reviewed release; it does not justify copying private source history, UA originals, captures or authorisation material into Git.
 

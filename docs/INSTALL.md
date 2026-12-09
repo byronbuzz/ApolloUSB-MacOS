@@ -1,4 +1,4 @@
-# Install Package B — pinned 0.5.8 reference release
+# Install ApolloUSB-MacOS v0.5.8
 
 This is for experienced macOS users. The project currently requires **Reduced Security, third-party kext approval and disabled SIP** on the reference Apple Silicon Mac. These settings lower host security and are **not** a bypass of UA licensing. A package can install files but cannot silently approve a kernel extension or change the boot security policy.
 
@@ -20,11 +20,11 @@ A matching release version number is *insufficient* without exact compatible ven
 
 1. Install **official UAD DSP Software and Console for Mac**, from Universal Audio, *normally*. Do not uninstall or replace your existing UA Connect/UADx/AU software.
 2. Use a **SuperSpeed USB 3** port and working hardware. USB 2.0 enumeration is not proof that the Twin can stream.
-3. Obtain the original FX3 RAM images **ApolloTwin.bin** and **Satellite.bin** from an authentic *Windows UAD 12.0* installation you control. They are not included in this repository or Package B. Both verified images are required by this two-model release even when only one board is connected.
+3. Obtain the original FX3 RAM images **ApolloTwin.bin** and **Satellite.bin** from an authentic *Windows UAD 12.0* installation you control. They are not included in this repository or ApolloUSB-MacOS v0.5.8. Both verified images are required by this two-model release even when only one board is connected.
 4. Check the original files before installing. Expected SHA-256:
    - `ApolloTwin.bin`: `80ad9882af817d574a9fb5df2ac27f70e2d3b4e6947d738e08f8446367614da1`
    - `Satellite.bin`: `49a8ff175e9e4bafbc29dfd84fe0b7dbbdcac4c4d8d06687ae0f29f1f0e7bf3a`
-5. Obtain the reviewed [Package B archive](../releases/0.5.8/) and validate its checksum against `SHA256SUMS`. Keep downloaded unsigned packages under your own control; do not treat a third-party mirror as trustworthy.
+5. Obtain the reviewed [ApolloUSB-MacOS v0.5.8 archive](../releases/0.5.8/) and validate its checksum against `SHA256SUMS`. Keep downloaded unsigned packages under your own control; do not treat a third-party mirror as trustworthy.
 
 ### Install the two original firmware images
 
@@ -49,7 +49,7 @@ Back up important files and note your current `csrutil status` and `sudo bputil 
 Quit Logic, Console and other audio clients. Install only one of A or B, not both:
 
 ```sh
-sudo installer -pkg "./releases/0.5.8/ApolloUSB-0.5.8-B-Patching.pkg" -target /
+sudo installer -pkg "./releases/0.5.8/ApolloUSB-MacOS-v0.5.8.pkg" -target /
 ```
 
 The package verifies the installed UA binary hashes, patches the matching vendor components locally, installs our USB provider, firmware loader and launchd jobs, and records rollback state. A stock installation or one managed by the same release is expected. The original historical research installation is **not** an installable starting point and may need its own documented restoration first.
@@ -60,7 +60,7 @@ When the installer has prepared the files, **submit the two kexts for approval**
 sudo kmutil load -p /Library/Extensions/UAD2System.kext -p /Library/Extensions/UADUSBProvider.kext
 ```
 
-Follow macOS System Settings approval and restart when prompted. Not-approved output requesting approval is expected; resolve other errors before restarting. No Codex, research workspace, Ghidra or KDK is required to *install* Package B.
+Follow macOS System Settings approval and restart when prompted. Not-approved output requesting approval is expected; resolve other errors before restarting. No Codex, research workspace, Ghidra or KDK is required to *install* ApolloUSB-MacOS v0.5.8.
 
 ## Verify after login
 
@@ -82,6 +82,6 @@ Quit audio clients. From the same login account:
 sudo /usr/bin/ruby --disable-gems "/Library/Application Support/ApolloUSB-0.5.8/release.rb" rollback
 ```
 
-The rollback checks the saved originals and refuses to overwrite independently changed components without reconciliation. If normal login fails, use Apple Silicon Safe Mode or Recovery to repair or restore the saved official UA components before retrying. Then deactivate the research provider / resubmit the restored UA driver using the supported `kmutil` workflow and restart. Consult the bundled `INSTALL.txt` for full steps. Restore your original SIP/boot policy after verifying the stock installation. Package B does not delete user sessions, Logic projects, installed AUs or UA Connect/UADx.
+The rollback checks the saved originals and refuses to overwrite independently changed components without reconciliation. If normal login fails, use Apple Silicon Safe Mode or Recovery to repair or restore the saved official UA components before retrying. Then deactivate the research provider / resubmit the restored UA driver using the supported `kmutil` workflow and restart. Consult the bundled `INSTALL.txt` for full steps. Restore your original SIP/boot policy after verifying the stock installation. ApolloUSB-MacOS v0.5.8 does not delete user sessions, Logic projects, installed AUs or UA Connect/UADx.
 
 **No vendor endorsement and no compatibility guarantee.**

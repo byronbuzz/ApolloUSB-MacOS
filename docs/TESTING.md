@@ -25,7 +25,7 @@ These results do **not** certify uninterrupted audible output during a rare late
 ## Source-only testing
 
 - Host regression tests live in `native-provider/test_*.cpp`/`.c` and `native-provider/Makefile`.
-- The actual Package B `native-provider/packaging/validate.py` performs sandboxed offline package expansion and A/B equivalence where both private inputs are present.
+- The actual ApolloUSB-MacOS v0.5.8 `native-provider/packaging/validate.py` performs sandboxed offline package expansion and installed-component equivalence where the required original reference inputs are present.
 - The local clean-builder requires pinned UA input images and SDK/KDK/boot-collection resources; do not confuse a successful host sanitizer with a loaded, approved kernel driver.
 - No test should alter UA Connect, UADx, Logic projects or installed Audio Units.
 

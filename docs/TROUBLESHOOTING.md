@@ -16,7 +16,7 @@ Registration and allocation are distinct. Check provider transport state, the **
 
 ## Console does not see Twin / starts wrong Mixer Engine
 
-The stock UA Mixer Engine's supported-model list excludes this USB Twin. Package B stages a pinned modified copy, while preserving the genuine installed vendor binary. Check that the Aqua launch agent runs in the current login session, the prepared engine owns **TCP 4710**, and Console connects. Boot/login ordering and the original stock agent can otherwise race. Avoid hard-coded user account paths; package-managed agent should discover the current account.
+The stock UA Mixer Engine's supported-model list excludes this USB Twin. ApolloUSB-MacOS v0.5.8 stages a pinned modified copy, while preserving the genuine installed vendor binary. Check that the Aqua launch agent runs in the current login session, the prepared engine owns **TCP 4710**, and Console connects. Boot/login ordering and the original stock agent can otherwise race. Avoid hard-coded user account paths; package-managed agent should discover the current account.
 
 ## Device appears as “Universal Audio Thunderbolt” / “PCI Device”
 

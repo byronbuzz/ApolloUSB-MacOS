@@ -8,7 +8,7 @@ Support physical Apollo Twin USB DUO and UAD-2 Satellite USB OCTO natively on ma
 - Twin `IUAD2AudioExtension`/mixer implementation, isochronous USB duplex and implicit feedback from EP83 to EP03.
 - Pinned, locally patched UA Mixer Engine for the USB Twin's Armstrong topology.
 - Volatile original UA FX3 firmware loading on IOKit arrival, and launchd-managed Console mixer integration.
-- Package B obtains and verifies vendor bytes locally. The repo carries no actual vendor binary or firmware.
+- ApolloUSB-MacOS v0.5.8 obtains and verifies vendor bytes locally. The repo carries no actual vendor binary or firmware.
 
 ## Engineering discipline
 1. Read `docs/ARCHITECTURE.md`, `docs/STATUS.md` and release manifest before proposing changes.
@@ -29,4 +29,4 @@ Support physical Apollo Twin USB DUO and UAD-2 Satellite USB OCTO natively on ma
 - Changes to a working driver require explicit test plan, rollback and coordinated activation.
 
 ## Release and code review
-Keep Package B and the public source independent of developer-machine paths. Publish source/build instructions sufficient for a developer unfamiliar with the original research. Do not claim wider hardware support or signed/Apple-notarised packages without verification. Be precise about tested behaviours and known limitations.
+Keep ApolloUSB-MacOS v0.5.8 and the public source independent of developer-machine paths. Publish source/build instructions sufficient for a developer unfamiliar with the original research. Do not claim wider hardware support or signed/Apple-notarised packages without verification. Be precise about tested behaviours and known limitations.

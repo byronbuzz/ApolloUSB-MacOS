@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" role="img" aria-labelledby="title desc">
+<title id="title">ApolloUSB-MacOS installation flow</title><desc id="desc">Install matching official UA software, supply the original Windows FX3 firmware images, run the ApolloUSB-MacOS v0.5.8 package, then approve the kernel extension and restart.</desc>
+<defs><marker id="end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#70908a"/></marker></defs>
+<rect x="1" y="1" width="998" height="198" rx="18" fill="#f8fafc" stroke="#dce4ee" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" text-anchor="middle">
+<g fill="#ffffff" stroke="#c2d3df" stroke-width="2"><rect x="22" y="49" width="214" height="100" rx="13"/><rect x="270" y="49" width="214" height="100" rx="13"/><rect x="518" y="49" width="214" height="100" rx="13"/><rect x="766" y="49" width="214" height="100" rx="13"/></g>
+<g fill="#0a7a6b" font-size="14" font-weight="700"><text x="129" y="76">1 · PREPARE</text><text x="377" y="76">2 · PROVIDE</text><text x="625" y="76">3 · INSTALL</text><text x="873" y="76">4 · ACTIVATE</text></g>
+<g fill="#1f334d" font-size="16" font-weight="600"><text x="129" y="104">Official UA software</text><text x="377" y="104">Original FX3 images</text><text x="625" y="104">ApolloUSB-MacOS</text><text x="873" y="104">Approve + restart</text></g>
+<g fill="#5f7085" font-size="12"><text x="129" y="125">Version-matched install</text><text x="377" y="125">ApolloTwin + Satellite</text><text x="625" y="125">v0.5.8 installer</text><text x="873" y="125">Console and both boards</text></g>
+<path d="M236 98H264M484 98H512M732 98H760" stroke="#70908a" stroke-width="2.4" marker-end="url(#end)"/>
+</g></svg>
