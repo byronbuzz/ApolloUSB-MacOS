@@ -1,11 +1,11 @@
 # Source provenance and publication boundaries
 
-This repository was assembled as a **clean publication snapshot**, rather than publishing an unaudited research Git history. Source files are retained byte-for-byte where possible; the public installation validator's private-home sentinel was generalised. A released binary is checked against its published hash.
+This repository is a **clean publication snapshot**, not an export of the unreviewed research Git history.
 
-**Included:** original USB device provider, Twin audio/mixer extension, DSP queue transport, volatile firmware bootstrap, host tests, version-pinned patch/deployment source, the published installer and practical instructions.
+**Included:** original USB kernel provider, Twin audio/mixer extension, DSP transport, volatile firmware bootstrap, host tests, version-pinned local patching/deployment source, the public installer, and practical instructions.
 
-**Excluded:** original or modified UA official applications, drivers, firmware, DSP programs, authorisation/licensing blocks, raw proprietary USB captures, private sessions or recordings, machine-specific deployment files, developer user paths and personal device identities.
+**Excluded:** official or modified UA executable binaries, original FX3 firmware and DSP programs, authorisation/licence data, private USB captures, personal paths, device serials/identities, user sessions and recordings.
 
-Hardware protocol constants and ABI observations are independent interoperability data; they do not imply that UA's actual firmware or binary implementations can be redistributed. For changes or new versions, repeat the source/security audit **before** publishing. Never commit and then delete a secret from Git history.
+The published release-authoring and validation source was narrowed to the public installer and had a private-home-specific check generalised. The resulting source is not byte-for-byte identical to every historical maintainer script. The distributed installer has a separately verified artifact SHA-256; [Build notes](BUILD_NOTES.md) describe its source-reproduction limitations.
 
-The historical source build relied on private pinned inputs and an original research commit. [Build](BUILD.md) distinguishes public source from a fully independently reproducible installer build.
+Hardware-protocol constants and private-ABI observations are interoperability data, not a licence to redistribute the corresponding proprietary firmware or applications. Do not commit and later delete protected content: it persists in history.

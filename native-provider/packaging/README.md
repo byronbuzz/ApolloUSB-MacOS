@@ -1,9 +1,9 @@
 # Installer authoring and verification
 
-The distributed **ApolloUSB-MacOS v0.5.8** installer is available on [GitHub Releases](https://github.com/byronbuzz/ApolloUSB-MacOS/releases/tag/v0.5.8).
+The published **[ApolloUSB-MacOS v0.5.8 installer](https://github.com/byronbuzz/ApolloUSB-MacOS/releases/tag/v0.5.8)** patches version-verified UA components locally. Installing it requires no developer toolchain.
 
-This directory contains the original version-pinned packaging sources, patch manifest, installer deployment logic and offline validator. These sources document how the reference release was assembled and validated. **Installing the released package does not require a developer toolchain.**
+This directory contains the public release's version-pinned authoring source, patch manifest, deployment logic and offline validation. The source authoring script now targets the single released installer; the reference release was initially built using pinned private maintainer inputs.
 
-For developers: [Build from source](../../docs/BUILD.md) describes the exact matching UA binaries, original FX3 images, historical build inputs, toolchain and known source-reproduction limitation. [Installation](../../docs/INSTALL.md) describes the user's supported setup and activation.
+For rebuilding and verifying: [Build from source](../../docs/BUILD.md) and [source-reproduction notes](../../docs/BUILD_NOTES.md). For installation and firmware prerequisites: [Installation](../../docs/INSTALL.md).
 
-The released outer package retains the verified inner deployment payload, but has an updated product title and human-readable installation instructions. The published source tree does not include official UA files or private hardware captures.
+No proprietary UA firmware or executable is included.

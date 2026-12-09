@@ -199,24 +199,22 @@ def main():
             "sudo kmutil load -p /Library/Extensions/UAD2System.kext -p /Library/Extensions/UADUSBProvider.kext\n\n"
             "Approve the request in System Settings and restart through its prompt. After login, run:\n\n"
             'sudo /usr/bin/ruby --disable-gems "/Library/Application Support/ApolloUSB-0.5.8/release.rb" verify\n')
-        for key in ("B-Patching","A-Private"):
+        for key in ("ApolloUSB-MacOS-v0.5.8",):
             scripts=work/key
             copy(com,scripts/"kit/common")
-            if key.startswith("A"):
-                copy(priv,scripts/"kit/private")
             for f in ("manifest.json","release.rb","postinstall"):
                 copy(HERE/f,scripts/f)
-            name=f"ApolloUSB-0.5.8-{key}.pkg"
+            name=f"{key}.pkg"
             folder=work/("product-"+key)
             folder.mkdir()
-            identifier="local.research.apollousb."+key[0].lower()
+            identifier="local.research.apollousb.b"
             component=folder/"Deployment.pkg"
             run("/usr/bin/pkgbuild","--nopayload","--scripts",scripts,"--identifier",
                 identifier,"--version","0.5.8","--install-location","/",component)
             dist=folder/"Distribution.xml"
             dist.write_text(f'''<?xml version="1.0"?>
 <installer-gui-script minSpecVersion="2">
-<title>ApolloUSB 0.5.8 — {key}</title>
+<title>ApolloUSB-MacOS v0.5.8</title>
 <options customize="never" require-scripts="false" hostArchitectures="arm64"/>
 <domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false"/>
 <readme file="Installation.txt" mime-type="text/plain"/>
@@ -227,7 +225,7 @@ def main():
 </installer-gui-script>\n''')
             run("/usr/bin/productbuild","--distribution",dist,"--resources",resources,"--package-path",folder,work/name)
             shutil.copyfile(work/name,OUT/name)
-            (OUT/name).chmod(0o600 if key.startswith("A") else 0o644)
+            (OUT/name).chmod(0o644)
         shutil.copyfile(pinfile,OUT/"manifest.json")
         shutil.copyfile(HERE/"INSTALL.txt",OUT/"INSTALL.txt")
 

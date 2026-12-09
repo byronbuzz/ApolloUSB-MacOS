@@ -48,7 +48,7 @@ def snapshot(root):
         result[str(t)] = entries
     return result
 
-def audit_b(scripts,m):
+def audit_release(scripts,m):
     allowed = {"manifest.json", "release.rb","postinstall"}
     for t in (PROVIDER,AGENT,DAEMON,SUPPORT):
         for rel,entry in m['installed']['/'+str(t)].items():
@@ -69,7 +69,7 @@ def audit_b(scripts,m):
             marker=ref.read_bytes()[8:16]
             if len(marker)==8 and any(marker):
                 assert marker not in data and marker[::-1] not in data,p
-    passed("Package B contains only the explicit project file allowlist. No UA asset, saved board identity, Python or development path was found.")
+    passed("The installer contains only the explicit project file allowlist. No UA asset, saved board identity, Python or development path was found.")
 
 def main():
     if not __debug__ or os.geteuid() == 0:
@@ -86,8 +86,8 @@ def main():
                'TMPDIR':str(tmp)}
         snapshots=[]
         packs={}
-        for variant in ['B-Patching','A-Private']:
-            pkg=OUT/f'ApolloUSB-0.5.8-{variant}.pkg'
+        for variant in ['ApolloUSB-MacOS-v0.5.8']:
+            pkg=OUT/f'{variant}.pkg'
             dst=tmp/variant
             call('/usr/sbin/pkgutil','--expand-full',pkg,dst)
             dist=ET.parse(dst/'Distribution').getroot()
@@ -111,10 +111,8 @@ def main():
             assert 'no signature' in unsigned.stdout
             plistlib.loads(call('/usr/sbin/installer','-showChoicesXML','-pkg',pkg,'-target','/').encode())
             passed(f"{variant} is a native Installer package with a root postinstall and the shared pinned manifest. Installer parsed its choices.")
-            if variant.startswith('B'):
-                audit_b(scripts,m)
+            audit_release(scripts,m)
             packs[variant]=scripts
-        assert inventory(packs['B-Patching']/'kit/common')[0]==inventory(packs['A-Private']/'kit/common')[0]
         for variant,scripts in packs.items():
             root=tmp/('target-'+variant)
             configure(root,m)
@@ -122,7 +120,7 @@ def main():
             def deploy(action,fail=None,source=scripts):
                 return call('/usr/bin/sandbox-exec','-p',profiles,'/usr/bin/ruby','--disable-gems',
                             source/'release.rb',action,'--offline-root',root,fail=fail,env=env)
-            if variant.startswith('B'):
+            if variant=='ApolloUSB-MacOS-v0.5.8':
                 probe=tmp/'incompatible-host'
                 probe.mkdir()
                 copy(scripts/'release.rb',probe/'release.rb')
@@ -153,14 +151,9 @@ def main():
                 image.write_bytes(raw)
                 assert not (root/STATE).exists() and not (root/PROVIDER).exists()
                 passed("Modified stock kext, modified stock engine, missing FX3 input and wrong firmware each failed before deployment.")
-            if variant.startswith('A'):
-                (root/'disabled-for-test').touch()
             deploy('install')
             deploy('verify',source=root/STATE)
             deploy('install')
-            alternate=next(v for k,v in packs.items() if k!=variant)
-            deploy('install',source=alternate)
-            assert (root/'disabled-for-test').exists()
             snap=snapshot(root)
             snapshots.append(snap)
             for t in TARGETS:
@@ -177,26 +170,20 @@ def main():
                 call('/usr/bin/plutil','-lint',root/p)
             passed(f"{variant} installed, verified all files/signatures/Unix modes, and repeated installation against its own rollback state.")
             # Simulate interruption after a subset of atomic target moves.
-            if variant.startswith('A'):
-                (root/STATE/'complete').unlink()
-                for t in (AGENT,DAEMON):
-                    (root/t).rename(root/STATE/'new'/t)
-            else:
-                guard=root/AGENT
-                raw=guard.read_bytes()
-                guard.write_bytes(raw+b' ')
-                deploy('rollback',fail='Component differs',source=root/STATE)
-                assert (root/PROVIDER).exists()
-                guard.write_bytes(raw)
+            guard=root/AGENT
+            raw=guard.read_bytes()
+            guard.write_bytes(raw+b' ')
+            deploy('rollback',fail='Component differs',source=root/STATE)
+            assert (root/PROVIDER).exists()
+            guard.write_bytes(raw)
             deploy('rollback',source=root/STATE)
-            assert inventory(root/SYSTEM)==old and not (root/STATE).exists() and (root/'disabled-for-test').exists() == variant.startswith('A')
+            assert inventory(root/SYSTEM)==old and not (root/STATE).exists()
             assert all(not (root/t).exists() for t in TARGETS if t!=SYSTEM)
             passed(f"{variant} restored the original signed UA bundle and login policy in the offline target.")
-        assert snapshots[0]==snapshots[1]
         count=sum(len(entries) for entries in snapshots[0].values())
-        passed(f"Independent whole-installation comparison matched all {count} directories, links and files, including content, modes and fixture ownership.")
+        passed(f"Offline install covered all {count} expected directories, links and files, including content, modes and fixture ownership.")
         # Run the ported monitor preference writer using temporary homes, always without starting an engine.
-        launcher = packs['B-Patching']/'kit/common'/SUPPORT/'mixer.rb'
+        launcher = packs['ApolloUSB-MacOS-v0.5.8']/'kit/common'/SUPPORT/'mixer.rb'
         smoke = """
 require ARGV.shift
 home = ARGV.shift
@@ -221,7 +208,7 @@ raise unless read.call.elements['VALUE'].attributes['val'] == '-37.5'
                  launcher,fixture,str(ready).lower(),env=env)
         passed("Mixer admission fixtures passed for an empty bus, OCTO alone, Twin alone, both boards, and a Twin awaiting audio initialization.")
         if args.reference_host:
-            native=packs['B-Patching']/'kit/common'/SUPPORT/'system-inventory'
+            native=packs['ApolloUSB-MacOS-v0.5.8']/'kit/common'/SUPPORT/'system-inventory'
             legacy=Path.home()/'Library/Application Support/ApolloUSBResearch/build'
             level=call(native,'--twin-monitor-level').strip()
             reference=call(legacy/'system-inventory','--twin-monitor-level',legacy/'physical-0.3.0-twin.ref').strip()
@@ -230,7 +217,7 @@ raise unless read.call.elements['VALUE'].attributes['val'] == '-37.5'
         passed("Packaged monitor preference writer correctly seeded an empty private home and updated an existing gain without a duplicate.")
     report = '# Offline verification of ApolloUSB 0.5.8\n\n'+'\n'.join('- '+item for item in RESULT)
     report += ('\n\nDeployment ran with system Ruby under a sandbox denying access to user homes, Homebrew, Xcode and developer tools. '
-               'The two target roots were disposable and unprivileged. macOS Installer parsed each outer package. '
+               'The target root was disposable and unprivileged. macOS Installer parsed the package. '
                'The installed ownership policy is root:wheel. Actual privileged chown, launchctl mutation, kernel approval, restart, '
                'login and audio on a fresh Mac require a coordinated installation. The offline launchd policy adapter used a fixture file.\n')
     report += '\n## Reference identities\n\n| Installed component | SHA-256 of executable | Native CDHash |\n|---|---|---|\n'
@@ -240,8 +227,8 @@ raise unless read.call.elements['VALUE'].attributes['val'] == '-37.5'
         rel = (t/'Contents/MacOS'/exe if exe else t).relative_to(group)
         h = m['installed']['/'+str(group)][str(rel)][1]
         report += f"| {t.name} | `{h}` | `{m['cdhashes']['/'+str(t)]}` |\n"
-    report += ('\nBoth routes use the retained 0.5.8 provider and boot helper. Package B applies five verified edits to the pinned ARM64 Mixer Engine slice, '
-               'adds two keys to the stock driver plist and ad-hoc signs the two bundles. The signed driver and engine match the reference copies in Package A. '
+    report += ('\nThis installer uses the retained 0.5.8 provider and boot helper and applies five verified edits to the pinned ARM64 Mixer Engine slice, '
+               'adds two keys to the stock driver plist and ad-hoc signs the modified UA bundles. Expected component hashes are pinned in the manifest. '
                'The installed stock engine remains at its official location. The nested PACE bundle and firmware bytes compare to their originals.\n\n'
                'The shell entry point, system Ruby and its standard libraries, codesign, ditto, launchctl, IOKit and CoreFoundation come from macOS. '
                'The engine links the installed UA SDK, logging, plugin and crash-reporting frameworks. The SDK also links the GUI framework. '
@@ -249,10 +236,10 @@ raise unless read.call.elements['VALUE'].attributes['val'] == '-37.5'
                'The Aqua job uses sandbox-exec, ioreg, lsof, pgrep, libproc and open. It selects the login account recorded on the target. '
                'The provider reads board identity at attachment. The monitor guard selects the registered model-16 DUO and cross-checks its mixer GUID. '
                'Fresh private session files are generated on the destination. No user session or authorization data is distributed.\n\n'
-               'The outer packages have distinct identifiers and receipts, and are unsigned. Apple packaging tools include build-time archive metadata. '
-               'The release pins the installed bytes and the checksums of these two delivered containers.\n')
+               'The installer is unsigned; Apple packaging tools include build-time archive metadata. '
+               'The release pins installed component identities and the delivered installer checksum.\n')
     (OUT/'VERIFICATION.md').write_text(report)
-    outputs=sorted([*OUT.glob('*.pkg'),OUT/'manifest.json',OUT/'INSTALL.txt',OUT/'VERIFICATION.md'])
+    outputs=sorted([OUT/'ApolloUSB-MacOS-v0.5.8.pkg',OUT/'manifest.json',OUT/'INSTALL.txt',OUT/'VERIFICATION.md'])
     (OUT/'SHA256SUMS').write_text(''.join(f'{sha(f)}  {f.name}\n' for f in outputs))
 
 if __name__=='__main__':

@@ -1,7 +1,9 @@
-# Known source-reproduction limitation
+# Source-to-release reproducibility
 
-The 0.5.8 ApolloUSB-MacOS v0.5.8 binary was produced and offline-verified on the reference Mac. The public source snapshot deliberately excludes the private development Git history and proprietary UA inputs; an independently cloned repository has not yet been used to reproduce the archive byte-for-byte.
+The published **ApolloUSB-MacOS v0.5.8** package is the verified research installer payload with a clearer product title and installation instructions. Its download hash is pinned in [Release](RELEASE.md).
 
-**Privacy-only publication adjustment:** the public `native-provider/packaging/validate.py` replaces a hard-coded developer-home sentinel with a general `/Users/` detection. The 0.5.8 historical manifest records the original test-source hash, so this publication file is not byte-identical to that archived test. It does not change the already-built ApolloUSB-MacOS v0.5.8 or installed provider. A future release should regenerate its manifest against the reviewed source and independently demonstrate the complete release-authoring pipeline.
+The original 0.5.8 release-authoring workflow depended on private archived UA binaries, original Windows FX3 images, a pinned macOS kernel build environment, recorded DSP test fixtures and historical Git revision `c4b3315a98d0384997fc0974b6f69053b40abf6c`. Those inputs are not included in this source-only publication.
 
-For practical installation, use [INSTALL](INSTALL.md) and the published ApolloUSB-MacOS v0.5.8. For source work, use [BUILD](BUILD.md) and supply the exact authenticated UA and Apple developer inputs. Never bypass source checks merely to claim success.
+For publication, the installer authoring and offline validation scripts were narrowed to the single distributed installer, and a developer-home-specific privacy check was generalised. Consequently, some source hashes in the **historical** release manifest differ from the public checkout. This does not change the released installer or its installed runtime files, but rebuilding a byte-identical package from a clean clone remains **unverified**.
+
+See [Build](BUILD.md) for prerequisites and [issue #1](https://github.com/byronbuzz/ApolloUSB-MacOS/issues/1) for the precise reproducibility work remaining.
