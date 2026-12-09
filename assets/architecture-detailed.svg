@@ -44,7 +44,7 @@
 <rect x="31" y="500" width="1258" height="211" rx="18" fill="#f0faf7" stroke="#9bcfc2" stroke-width="1.5"/>
 <text x="53" y="530" font-size="12.5" font-weight="740" fill="#188070" text-anchor="start">03  APOLLOUSB-MACOS — INDEPENDENT NATIVE USB PROVIDER</text>
 <path d="M342 550 H972" fill="none" stroke="#168977" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M864 526 V550" fill="none" stroke="#168977" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M864 500 V550" fill="none" stroke="#168977" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M342 550 V567" fill="none" stroke="#168977" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
 <path d="M972 550 V567" fill="none" stroke="#168977" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
 <rect x="57" y="573" width="596" height="111" rx="13" fill="#ffffff" stroke="#81b9ad" stroke-width="1.5"/>
@@ -55,8 +55,8 @@
 <text x="707" y="601" font-size="19" font-weight="750" fill="#0c5b51" text-anchor="start">Satellite USB DSP bridge</text>
 <text x="707" y="627" font-size="14.1" font-weight="500" fill="#3f726c" text-anchor="start">8-DSP bulk command/response · native UA descriptor lifecycle</text>
 <text x="707" y="653" font-size="13.4" font-weight="500" fill="#4c766f" text-anchor="start">DSP bulk endpoints: OUT 0x01  /  IN 0x81</text>
-<path d="M352 684 V764" fill="none" stroke="#168977" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
-<path d="M975 684 V764" fill="none" stroke="#168977" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+
+
 <rect x="31" y="738" width="1258" height="157" rx="18" fill="#f6f4ff" stroke="#c9c4e9" stroke-width="1.5"/>
 <text x="53" y="765" font-size="12.5" font-weight="740" fill="#68609f" text-anchor="start">04  PHYSICAL USB 3 HARDWARE</text>
 <rect x="57" y="773" width="596" height="105" rx="13" fill="#ffffff" stroke="#c7c0eb" stroke-width="1.5"/>
@@ -67,6 +67,8 @@
 <text x="707" y="803" font-size="20" font-weight="760" fill="#3e3874" text-anchor="start">UAD-2 Satellite USB OCTO</text>
 <text x="707" y="829" font-size="14.5" font-weight="500" fill="#66618c" text-anchor="start">FX3 USB 3 controller + 8 physical SHARC DSPs</text>
 <text x="707" y="852" font-size="13.8" font-weight="500" fill="#66618c" text-anchor="start">Additional genuine DSP processing for DAW plug-ins</text>
+<path d="M352 684 V773" fill="none" stroke="#168977" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+<path d="M975 684 V773" fill="none" stroke="#168977" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
 <rect x="31" y="917" width="1258" height="77" rx="18" fill="#162d47" stroke="#162d47" stroke-width="1.5"/>
 <rect x="51" y="937" width="160" height="25" rx="12" fill="#33536e" stroke="none" stroke-width="0"/><text x="131" y="954" font-size="11.8" font-weight="650" fill="#f3faff" text-anchor="middle">AUTONOMOUS STARTUP</text>
 <text x="228" y="949" font-size="16" font-weight="670" fill="#e5f2ff" text-anchor="start">launchd firmware helper</text>
