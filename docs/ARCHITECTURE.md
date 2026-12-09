@@ -4,25 +4,8 @@
 
 Use the original macOS UAD-2 stack with a **physical** Apollo Twin USB DUO and UAD-2 Satellite USB OCTO. UA's user-mode host, DSP allocator, original plug-in programs, hardware authorisation, Console and Meter remain the owners of their normal functionality.
 
-```text
-Logic / Cubase / original UAD-2 DSP plug-ins       Original UA Console / Meter
-                |                                              |
-        UA plug-in host framework                        UA Mixer Engine*
-                |                                              |
-            UA native UAD2System user clients / audio engine / allocator
-                                |
-                  modified pinned UAD2System.kext*
-                                |
-                    local.research.UADUSBProvider
-                     /                        \
-       Twin USB device + audio extension      OCTO USB DSP transport
-          |          |                        |
-     vendor DSP   USB ISO EP83/EP03       8 physical SHARC DSPs
-     interface    + EP86 notifications
-          |           |
-    2 physical     Console mixer /
-    SHARC DSPs     Core Audio 20-in/10-out at 44.1/48k reference
-```
+![Detailed ApolloUSB-MacOS native architecture, from UA software through the USB provider to the Twin DUO and Satellite OCTO](../assets/architecture-detailed.svg)
+
 `*` Modified copies of **verified original UA components**, prepared by ApolloUSB-MacOS v0.5.8 from the user's genuine installed UA software. They are never embedded in this repository.
 
 ## Kernel board registration and DSP processing

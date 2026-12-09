@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1020" viewBox="0 0 1320 1020" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">ApolloUSB-MacOS native architecture: original UA applications, patched UA interfaces, independent USB provider and physical Twin and OCTO devices</title>
+<desc id="diagram-desc">From top to bottom: original UAD Console, Meter and DAW software; UA Mixer Engine and UAD2System kernel infrastructure; independent ApolloUSB-MacOS USB provider separated into Twin audio and DSP bridge and OCTO DSP bridge; physical Twin USB DUO with two DSPs and audio, and USB Satellite OCTO with eight DSPs. A launchd firmware helper loads authenticated original FX3 firmware to volatile RAM during attachment. Horizontal and vertical arrows show control, audio and DSP connections.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#72879c"/></marker>
+ <marker id="arrow-teal" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L11 6L1 11Z" fill="#168977"/></marker>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f0f6fc"/></linearGradient>
+</defs>
+<rect width="1320" height="1020" rx="24" fill="url(#bg)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Arial,sans-serif">
+<text x="48" y="61" font-size="29" font-weight="750" fill="#142b47" text-anchor="start">Native macOS architecture</text>
+<text x="48" y="89" font-size="16" font-weight="460" fill="#596e86" text-anchor="start">Genuine UA applications and DSP lifecycle — with a native USB transport underneath</text>
+<rect x="889" y="38" width="102" height="25" rx="12" fill="#e4efff" stroke="none" stroke-width="0"/><text x="940" y="55" font-size="11.8" font-weight="650" fill="#335e99" text-anchor="middle">UA software</text>
+<rect x="1000" y="38" width="136" height="25" rx="12" fill="#dff5ed" stroke="none" stroke-width="0"/><text x="1068" y="55" font-size="11.8" font-weight="650" fill="#137e70" text-anchor="middle">USB adapter</text>
+<rect x="1145" y="38" width="132" height="25" rx="12" fill="#eeeafd" stroke="none" stroke-width="0"/><text x="1211" y="55" font-size="11.8" font-weight="650" fill="#5d50a7" text-anchor="middle">USB hardware</text>
+<rect x="31" y="117" width="1258" height="141" rx="18" fill="#fbfdff" stroke="#d4e0ef" stroke-width="1.5"/>
+<text x="53" y="143" font-size="12.5" font-weight="740" fill="#6e8197" text-anchor="start">01  ORIGINAL UA APPLICATIONS &amp; HOSTS</text>
+<rect x="57" y="158" width="371" height="77" rx="12" fill="#ffffff" stroke="#cbd8e8" stroke-width="1.5"/>
+<text x="76" y="187" font-size="18" font-weight="700" fill="#193653" text-anchor="start">UAD Console</text>
+<text x="76" y="211" font-size="13.4" font-weight="460" fill="#62788f" text-anchor="start">Mixer and monitoring</text>
+<rect x="476" y="158" width="360" height="77" rx="12" fill="#ffffff" stroke="#cbd8e8" stroke-width="1.5"/>
+<text x="495" y="187" font-size="18" font-weight="700" fill="#193653" text-anchor="start">UAD Meter / Control Panel</text>
+<text x="495" y="211" font-size="13.4" font-weight="460" fill="#62788f" text-anchor="start">Physical devices and DSP resources</text>
+<rect x="881" y="158" width="381" height="77" rx="12" fill="#ffffff" stroke="#cbd8e8" stroke-width="1.5"/>
+<text x="900" y="187" font-size="18" font-weight="700" fill="#193653" text-anchor="start">DAW + genuine UAD-2 plug-ins</text>
+<text x="900" y="211" font-size="13.4" font-weight="460" fill="#62788f" text-anchor="start">Logic, Cubase and UA DSP processing</text>
+<rect x="31" y="289" width="1258" height="185" rx="18" fill="#f3f8ff" stroke="#bdd2ed" stroke-width="1.5"/>
+<text x="53" y="317" font-size="12.5" font-weight="740" fill="#5275a7" text-anchor="start">02  PINNED UA MACOS SOFTWARE</text>
+<rect x="57" y="338" width="371" height="107" rx="13" fill="#ffffff" stroke="#abc7e8" stroke-width="1.5"/>
+<rect x="275" y="349" width="134" height="25" rx="12" fill="#edf4fd" stroke="none" stroke-width="0"/><text x="342" y="366" font-size="11.8" font-weight="650" fill="#4c698c" text-anchor="middle">locally patched</text>
+<text x="76" y="378" font-size="19" font-weight="740" fill="#193653" text-anchor="start">UA Mixer Engine</text>
+<text x="76" y="402" font-size="13.8" font-weight="460" fill="#5c7591" text-anchor="start">Existing Armstrong Twin topology</text>
+<text x="76" y="423" font-size="13.2" font-weight="450" fill="#5c7591" text-anchor="start">USB model admission enabled</text>
+<rect x="475" y="338" width="787" height="107" rx="13" fill="#ffffff" stroke="#abc7e8" stroke-width="1.5"/>
+<rect x="1110" y="349" width="134" height="25" rx="12" fill="#edf4fd" stroke="none" stroke-width="0"/><text x="1177" y="366" font-size="11.8" font-weight="650" fill="#4c698c" text-anchor="middle">locally patched</text>
+<text x="494" y="376" font-size="19" font-weight="740" fill="#193653" text-anchor="start">UAD2System.kext</text>
+<text x="494" y="402" font-size="14.5" font-weight="475" fill="#526d88" text-anchor="start">Original DSP allocator · device manager · hardware authorisation</text>
+<text x="494" y="425" font-size="13.6" font-weight="450" fill="#5c7591" text-anchor="start">UA plug-in lifecycle + native audio engine / hardware interfaces</text>
+<path d="M242 235 V336" fill="none" stroke="#71869b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M656 235 V336" fill="none" stroke="#71869b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1068 235 V336" fill="none" stroke="#71869b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M428 392 H473" fill="none" stroke="#71869b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M864 445 V526" fill="none" stroke="#597da8" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="31" y="500" width="1258" height="211" rx="18" fill="#f0faf7" stroke="#9bcfc2" stroke-width="1.5"/>
+<text x="53" y="530" font-size="12.5" font-weight="740" fill="#188070" text-anchor="start">03  APOLLOUSB-MACOS — INDEPENDENT NATIVE USB PROVIDER</text>
+<path d="M342 550 H972" fill="none" stroke="#168977" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M864 526 V550" fill="none" stroke="#168977" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342 550 V567" fill="none" stroke="#168977" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+<path d="M972 550 V567" fill="none" stroke="#168977" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
+<rect x="57" y="573" width="596" height="111" rx="13" fill="#ffffff" stroke="#81b9ad" stroke-width="1.5"/>
+<rect x="688" y="573" width="574" height="111" rx="13" fill="#ffffff" stroke="#81b9ad" stroke-width="1.5"/>
+<text x="76" y="601" font-size="19" font-weight="750" fill="#0c5b51" text-anchor="start">Twin USB DSP + audio bridge</text>
+<text x="76" y="627" font-size="14.1" font-weight="500" fill="#3f726c" text-anchor="start">2-DSP transport · IUAD2AudioExtension · hardware mixer</text>
+<text x="76" y="653" font-size="13.4" font-weight="500" fill="#4c766f" text-anchor="start">USB ISO: EP83 capture ↔ EP03 playback · EP86 events</text>
+<text x="707" y="601" font-size="19" font-weight="750" fill="#0c5b51" text-anchor="start">Satellite USB DSP bridge</text>
+<text x="707" y="627" font-size="14.1" font-weight="500" fill="#3f726c" text-anchor="start">8-DSP bulk command/response · native UA descriptor lifecycle</text>
+<text x="707" y="653" font-size="13.4" font-weight="500" fill="#4c766f" text-anchor="start">DSP bulk endpoints: OUT 0x01  /  IN 0x81</text>
+<path d="M352 684 V764" fill="none" stroke="#168977" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+<path d="M975 684 V764" fill="none" stroke="#168977" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
+<rect x="31" y="738" width="1258" height="157" rx="18" fill="#f6f4ff" stroke="#c9c4e9" stroke-width="1.5"/>
+<text x="53" y="765" font-size="12.5" font-weight="740" fill="#68609f" text-anchor="start">04  PHYSICAL USB 3 HARDWARE</text>
+<rect x="57" y="773" width="596" height="105" rx="13" fill="#ffffff" stroke="#c7c0eb" stroke-width="1.5"/>
+<rect x="688" y="773" width="574" height="105" rx="13" fill="#ffffff" stroke="#c7c0eb" stroke-width="1.5"/>
+<text x="76" y="803" font-size="20" font-weight="760" fill="#3e3874" text-anchor="start">Apollo Twin USB DUO</text>
+<text x="76" y="829" font-size="14.5" font-weight="500" fill="#66618c" text-anchor="start">FX3 USB 3 controller + 2 physical SHARC DSPs</text>
+<text x="76" y="852" font-size="13.8" font-weight="500" fill="#66618c" text-anchor="start">Preamps · monitor/headphones · analog/ADAT I/O</text>
+<text x="707" y="803" font-size="20" font-weight="760" fill="#3e3874" text-anchor="start">UAD-2 Satellite USB OCTO</text>
+<text x="707" y="829" font-size="14.5" font-weight="500" fill="#66618c" text-anchor="start">FX3 USB 3 controller + 8 physical SHARC DSPs</text>
+<text x="707" y="852" font-size="13.8" font-weight="500" fill="#66618c" text-anchor="start">Additional genuine DSP processing for DAW plug-ins</text>
+<rect x="31" y="917" width="1258" height="77" rx="18" fill="#162d47" stroke="#162d47" stroke-width="1.5"/>
+<rect x="51" y="937" width="160" height="25" rx="12" fill="#33536e" stroke="none" stroke-width="0"/><text x="131" y="954" font-size="11.8" font-weight="650" fill="#f3faff" text-anchor="middle">AUTONOMOUS STARTUP</text>
+<text x="228" y="949" font-size="16" font-weight="670" fill="#e5f2ff" text-anchor="start">launchd firmware helper</text>
+<text x="228" y="973" font-size="14" font-weight="500" fill="#c6d9e8" text-anchor="start">Verified ApolloTwin.bin and Satellite.bin → FX3 volatile RAM on device attachment (no flash)</text>
+</g></svg>
