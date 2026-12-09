@@ -1,0 +1,57 @@
+ApolloUSB 0.5.8 — Installation and restoration
+
+Use one installer on a Mac mini M4 (Mac16,10), running native arm64 macOS 26.3 build 25D125. The verified official installation has UAD2System 12.0.0 build 464, Mixer Engine and Meter 11.9.0, and UAD Console 1.3.2 build 1173. Both installers check the actual files and signatures. Install the matching official software first. Use a clean stock installation or a verified installation made by these packages. The older research installation has its own rollback and is detected as a conflict.
+
+1. Choose your installer
+
+A-Private includes the prebuilt provider, patched UA components and the original two FX3 images. Keep it in your private backup.
+
+B-Patching includes the project components and exact patch recipe. If the UA Firmware or Firmware/UAD-2 directory in /Library/Application Support/Universal Audio lacks the original FX3 images, copy both from an authentic Windows UAD 12.0 installation. From the directory containing the two originals, run:
+
+  sudo install -d -m 0755 "/Library/Application Support/ApolloUSB-Firmware"
+  sudo install -m 0600 ApolloTwin.bin Satellite.bin "/Library/Application Support/ApolloUSB-Firmware/"
+
+Both images are required for this two-model release. A connected board is optional during installation. The supported configurations are a Twin USB DUO, a Satellite USB OCTO, or one of each. The OCTO supplies DSP and the Twin supplies the audio interface and Console mixer. Firmware loads into volatile RAM at device arrival.
+
+2. Prepare the startup volume
+
+If using the release folder, run "shasum -a 256 -c SHA256SUMS" there. The outer packages are unsigned. Install from a trusted private copy and compare its checksum with the separately retained release record.
+
+The reference Mac uses third-party kexts enabled and SIP disabled. In Apple silicon Recovery, hold the power button for startup options, select Options and authenticate. In Startup Security Utility select the startup volume, Reduced Security and “Allow user management of kernel extensions from identified developers”. For this ad-hoc-signed pair use Recovery Terminal to run "csrutil disable", confirm and restart. The verified reference policy reports Permissive Security with SIP disabled. Record the original policy with “sudo bputil -d” and “csrutil status” before changing it. Apple's explanation is at https://support.apple.com/en-ie/guide/security-pdf/sec8e454101b/web.
+
+3. Install and activate
+
+Log in to the account that will use Console. Quit Logic, Console and audio clients. Open the chosen package in Installer and authenticate as an administrator. Alternatively use the standard installer command from the release directory, changing the filename for Package B:
+
+  sudo /usr/sbin/installer -pkg ./ApolloUSB-0.5.8-A-Private.pkg -target /
+
+Installer saves the untouched original driver, stages and verifies the new files, and records the stock Mixer Engine login policy for this account. A repeat install verifies the managed installation. When ready for the maintenance restart, submit both kexts:
+
+  sudo kmutil load -p /Library/Extensions/UAD2System.kext -p /Library/Extensions/UADUSBProvider.kext
+
+Follow the approval prompt in System Settings and restart through the prompt. A “not approved to load” message requesting approval is expected at this step. Resolve any other error before restarting. The packages do not initiate a restart.
+
+4. Verify after login
+
+  sudo /usr/bin/ruby --disable-gems "/Library/Application Support/ApolloUSB-0.5.8/release.rb" verify
+  kmutil showloaded | grep -E 'UADUSBProvider|UAD2System'
+  launchctl print system/local.research.ApolloUSBBoot
+  launchctl print "gui/$(id -u)/local.research.UADTwinMixer"
+  "/Library/Application Support/ApolloUSBResearch/system-inventory" --resource-usage
+
+Expect provider 0.5.8 UUID 94C5F6BF-7664-3D49-BCC7-38601A66531E, UAD2System UUID 4C2F2CCF-453F-3CA2-B9A7-37826E42D202 and one inventory line per registered DSP (Twin 2, OCTO 8). With a Twin connected, open UAD Console and check that the Twin is online. Its private engine should own TCP 4710. With an OCTO alone the mixer agent waits for a Twin and UAD Meter shows the OCTO. The package creates fresh private mixer preferences for the selected login and reads its monitor level from the physical Twin at engine startup.
+
+5. Restore
+
+Log in to the same account. Quit Console, Logic and audio clients. If normal startup fails, use Apple silicon Safe Mode and log in to that account. Run:
+
+  sudo /usr/bin/ruby --disable-gems "/Library/Application Support/ApolloUSB-0.5.8/release.rb" rollback
+
+This also recovers an interrupted deployment. It validates the rollback copy and refuses to discard a modified managed component. It stops the package jobs, restores the original driver and the saved stock mixer login policy, and removes the package runtime. The current user keeps the private MixerHome in their Library/Application Support/ApolloUSBResearch directory. The separate B firmware input copies remain yours. If the stock mixer previously used the launchd default, its restored override reads enabled and has the same startup behavior.
+
+If the research provider was loaded, request its removal. Then submit the restored official driver:
+
+  sudo kmutil unload -b local.research.UADUSBProvider
+  sudo kmutil load -p /Library/Extensions/UAD2System.kext
+
+Complete the normal approval and restart. Verify "kmutil showloaded" has no local.research.UADUSBProvider entry and "codesign --verify --deep --strict /Library/Extensions/UAD2System.kext" succeeds. Restore your prior startup security and SIP policy in Recovery once the stock installation is confirmed.

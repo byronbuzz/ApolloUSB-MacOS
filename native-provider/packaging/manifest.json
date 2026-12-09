@@ -1,0 +1,3686 @@
+{
+ "cdhashes": {
+  "/Library/Application Support/ApolloUSBResearch/Startup/apollo-usb-boot": "3f02cfd4a25ac7df76399438d0e7bee837be3035",
+  "/Library/Application Support/ApolloUSBResearch/UA Mixer Engine.app": "f1e858f037d16d255a442ea4aa6c0f8d7bd570d4",
+  "/Library/Application Support/ApolloUSBResearch/system-inventory": "faad731a4ea6e7838bce640c9d0ca2480cd4b2b5",
+  "/Library/Extensions/UAD2System.kext": "a2e70106f185889b613d9164f5a4b111578488bc",
+  "/Library/Extensions/UADUSBProvider.kext": "21b1794292e144c610471ee3c76c9dd1ecdb6805"
+ },
+ "compatibility": {
+  "FX3_origin": "installed Windows UAD 12.0",
+  "architecture": "arm64",
+  "build": "25D125",
+  "console": "1.3.2 (1173)",
+  "devices": [
+   "2b5a:0001 -> 0002 Apollo Twin USB DUO",
+   "2b5a:0004 -> 0006 Satellite USB OCTO"
+  ],
+  "kext": "12.0.0 build 464 (arm64e)",
+  "macOS": "26.3",
+  "meter": "11.9.0",
+  "mixer": "11.9.0",
+  "model": "Mac16,10"
+ },
+ "firmware": {
+  "ApolloTwin.bin": "80ad9882af817d574a9fb5df2ac27f70e2d3b4e6947d738e08f8446367614da1",
+  "Satellite.bin": "49a8ff175e9e4bafbc29dfd84fe0b7dbbdcac4c4d8d06687ae0f29f1f0e7bf3a"
+ },
+ "helper_build_sdk": "15.5",
+ "helper_build_toolchain": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+ "installed": {
+  "/Library/Application Support/ApolloUSBResearch": {
+   ".": [
+    "d"
+   ],
+   "Startup": [
+    "d"
+   ],
+   "Startup/Firmware": [
+    "d"
+   ],
+   "Startup/Firmware/ApolloTwin.bin": [
+    "f",
+    "80ad9882af817d574a9fb5df2ac27f70e2d3b4e6947d738e08f8446367614da1"
+   ],
+   "Startup/Firmware/Satellite.bin": [
+    "f",
+    "49a8ff175e9e4bafbc29dfd84fe0b7dbbdcac4c4d8d06687ae0f29f1f0e7bf3a"
+   ],
+   "Startup/apollo-usb-boot": [
+    "f",
+    "434dc724a63facbc974d4a2bcf60cc487920e174df7012a46a21583caf40c8aa"
+   ],
+   "Startup/loader.lock": [
+    "f",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ],
+   "UA Mixer Engine.app": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Info.plist": [
+    "f",
+    "caaf9cac99d7d7871cbe93c561989751abbdc2e2eb67c567b4b86b6b203c2cbb"
+   ],
+   "UA Mixer Engine.app/Contents/MacOS": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/MacOS/UA Mixer Engine": [
+    "f",
+    "e6b704b8712f9643fb1f54ab3cb6cb99ab9cfe978ee39f1c36e25ed5fa8c4301"
+   ],
+   "UA Mixer Engine.app/Contents/PkgInfo": [
+    "f",
+    "1003c1d19214f3e4f0829d928083c695e64a9caf75d6690f03bd613cbb4382ef"
+   ],
+   "UA Mixer Engine.app/Contents/Resources": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/40-80 Hz pink noise @ -20 dBFS.wav": [
+    "f",
+    "8a910bc2800218af73104e052b969c6bca3032aba7d3688e872941851f8a3c24"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/500-2500 Hz pink noise @ -20 dBFS.wav": [
+    "f",
+    "a9b65c8715f4ac0d3e2a821e6242c4f3e6b1f0761337fb15a29f3dbf29a8a12c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/Assets.car": [
+    "f",
+    "eee37660e5d6908fbf03c2a774ceac80f1cf984e15336b964b7f1b8f35cfc752"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/Localization": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/Localization/deu.strings": [
+    "f",
+    "b985084f65fe0e75f8065d2474cd724979bb554267cf2e573ee546d0ad2cd9d3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/Localization/jpn.strings": [
+    "f",
+    "c2e64034ce7e5b734ea3455fc7ccf03b42f58edc9d1895f5a7d4c1a53219a3c9"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/Localization/zhs.strings": [
+    "f",
+    "a0b375b0aa5031ce7dd5d859867ac0abc646fb30f7bf316ebfd610f67a56dae5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/Localization/zht.strings": [
+    "f",
+    "9995070d2d3da97062fa45b0e5c7365aba64e020a7740ad3844aa26d5eb8e4ac"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/aux_blank_panel.png": [
+    "f",
+    "bcb0d5e20784f9c4b7b3abbab54efe819d4c02784dfac5a7f20b4a53080643e7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/aux_blank_panel_grate.png": [
+    "f",
+    "d7c2e056f26560ae67599fcf8905087c44b8d05e3320b308f5d49ecab8569396"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/aux_divider.png": [
+    "f",
+    "546fc6425bb86544dc6d7a4154660cac536efcbd4dcffe41811643ff974629e2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav@2x.png": [
+    "f",
+    "c929c36e8a7372f481bce4a16f83bb8996d51d7b817095bf81e7a7a942f49ed0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav_left@2x.png": [
+    "f",
+    "f5e4d8b578e2db3ee41a2733a66863ae2cde5a84f0d38740dc037cdc54e459f1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav_right@2x.png": [
+    "f",
+    "35cf62bcb7ba356d7ff700d367641bf422f442a52d711f9fd177ada4d049094b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_fader_bg@2x.png": [
+    "f",
+    "4119e9f34213ecd044bfed12fe0fe64bc58141cddf5754907d3161ddf3a46d8e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_overview_bottom_bg@2x.png": [
+    "f",
+    "0545ce1827509663a96bb1ecdf55dc7c74ada50ffa25299854505a6c0b86ddc8"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_overview_middle_bg@2x.png": [
+    "f",
+    "32e46201dde3cb8c43a289dc0ecfaa586b4f3711ea8e46c34a7a041281e3b8b4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_overview_top_bg@2x.png": [
+    "f",
+    "e2315ce59a0e82db57cd3a551cf7104b37afbd70ffd91541d4b28642e47c09c1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_view_bg@2x.png": [
+    "f",
+    "2467b304716a36bd7f2be50bb487c0ee10ad70cae446422ce84ad3452fa456e3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d1.png": [
+    "f",
+    "ff5b070609376a98a2ae93e80d65074119412be5ed5ddc7c598214421ed43f0f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d2.png": [
+    "f",
+    "bfeb170610f359f8d13638d3986b94838f19fad7cb66e365a048ae70a068222f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d3.png": [
+    "f",
+    "93b3dfa90617dd39a03e385f4dd49959d99d1f42787509c12f0a780f9f15b6e8"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d4.png": [
+    "f",
+    "28360b2b67eedea872c27e9d4ea5ad067260d0ddf5d01a67b4674a8520ad3f50"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_offline.png": [
+    "f",
+    "5711faac89341272b31c7143c9e4a42ac79389edc4a3efce196b2b06a3928f26"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_flex_ref_bg@2x.png": [
+    "f",
+    "22c03ea5b6280f24413901a4534f9ebe54ba7669d90034c974e0f16baf013dd1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_monitor_knob_bg@2x.png": [
+    "f",
+    "833216f6270c6d2b16e90625426a3d8849328976f32ad10588dd3644686783aa"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_monitor_meter_bg@2x.png": [
+    "f",
+    "71ff6093f05dc4c3886e92439ac79c4cd6b895f383e46362ab681eebd5b7a92b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_input_bg_a@2x.png": [
+    "f",
+    "2d27e183e6368ec8eaf1faa299d24754558987c8b6cfc1be56063a51c55b5d05"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_input_bg_b@2x.png": [
+    "f",
+    "1da327a542abba092ef195330a3f505d260f8a3aa027ef8e5a1dd549a452c76d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_a@2x.png": [
+    "f",
+    "ed6d67d7221c9e30eadc7ec1c04f691e938eac7cc9a5683b5f7ddfcdaa156dbb"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_b@2x.png": [
+    "f",
+    "3d804dabd837d59674056a604234c330bd1853c388557eb824e4944663866bbb"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_c@2x.png": [
+    "f",
+    "be97d421635589ed7d92d16f00b90bbd805aa3f26b560a46fd377a5afe2831d1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_send_bg_a@2x.png": [
+    "f",
+    "563bf4c90b1335978f7beba2fe550e0578f32ee153b3e485fe713b2b48944f91"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_send_bg_b@2x.png": [
+    "f",
+    "4318f732a1833facbe6590b74b1647c5c8764bf67041c836afe507b9b2a3dda5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_scenes@2x.png": [
+    "f",
+    "717ab8d90cdccba3dd9ce5587acde808d6871eb7c9e5193fef9e24f83481bc37"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_sml@2x.png": [
+    "f",
+    "b73a689178424706cbdd64c26c51e6124fc87ec88267ec641e1a073fa3803baa"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_sr_ref_bg@2x.png": [
+    "f",
+    "369e40406980c6f79c2a00238d132696ff92b6549deb82ff09ff41100b5ec4d9"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_view_bg@2x.png": [
+    "f",
+    "23253d742091860dc98e8c9f7280000d0126d9ea932ac1b525bb4824e52eb886"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/divider_hor_popover_header@2x.png": [
+    "f",
+    "5a0eca040d61c1ecb7133f349b8eaba35932db2b1704c15412f75ea516aad66c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/divider_horizontal@2x.png": [
+    "f",
+    "b8e61988e75f407542f6c40929aaa71664b68912439ff09b0d1e74b3041f6d22"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/fader_level_ref_dark.png": [
+    "f",
+    "97e457a90a7300b63a6ab7b52b4b0365bcf322e26a0c20888099f5e29a7a8235"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/fader_level_ref_light.png": [
+    "f",
+    "1ed9cc12ea0fcc8d4f008551a1b6c86e79ed4c8ee8ee8e943e4f04e8533dc0ff"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/file_menu_bg@2x.png": [
+    "f",
+    "d96b5fdcc994bc5c5231c239e0813526dc9a9f31a8335e7bf34a8a44b50d1ee3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/file_menu_popup_bg@2x.png": [
+    "f",
+    "48677aca3679593874c4fa7b51819fb28d1a38206360fd856b11c83aee72e56f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/header_divider_line@2x.png": [
+    "f",
+    "ba7c54d0f0b8590616579c90ed9a9f5a57de727e4798cd81e29a47df8d5e3a87"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/header_scenes@2x.png": [
+    "f",
+    "ed1391b7c9fa506443b50088271f42e7a73d29719b24fe0178dee08d3e37d65f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo@2x.png": [
+    "f",
+    "bd7e33fcbe5b32e55c75ec31aae8895c6751a810c85f00bc0a3c6ff56e2b6311"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_16@2x.png": [
+    "f",
+    "09240d0805236ff00bd872dd9bd436fb498603f080764deb0799be6bf796c972"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_16mkII@2x.png": [
+    "f",
+    "bfdb862f9d65d2f86d7b50448bd577d5d58686cdb08abead2e868567bbb4f3ce"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_8@2x.png": [
+    "f",
+    "bf0bb535ecbddeade2094ddc992f8f5920fd3b6f3b2f1b71f5f6c17da1224331"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_8p@2x.png": [
+    "f",
+    "8e3e64c37dec4ef904f3120ad0ada46d7225d3a3aeeb3c647ff8a6506942c143"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_solo@2x.png": [
+    "f",
+    "05228466677e11adc52fc13c7efbcfb2c8f1b1cef3b30ee406f23414999f4949"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x16@2x.png": [
+    "f",
+    "737a8257fe1dbf4173deecdff4045d3e8f77270636227da5edcf67d78be8a816"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x16d@2x.png": [
+    "f",
+    "737a8257fe1dbf4173deecdff4045d3e8f77270636227da5edcf67d78be8a816"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x4@2x.png": [
+    "f",
+    "f5f6b9248205a5ffcecfe0818f7a26a145578b9baf60e3dee442bfc09fb7987e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x6@2x.png": [
+    "f",
+    "31d1a4d8afd2200e8331976d349ff05bed3c4694af6cfed67e8b0cd07fa1d87b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x8@2x.png": [
+    "f",
+    "2d4d80a1dff84a4a5ce6b39f223f9ac0741a83badb200ceebf44c64b29cf6c68"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x8p@2x.png": [
+    "f",
+    "1602911657809ff71522b27313838376d721a5f5ef48ab0b76b79477ca77bd8e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_arrow@2x.png": [
+    "f",
+    "1bc89ef0bca140664a3a13a7b672b09f6214ce67b537d9b986c25a7f6672bd1d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_monitor_speaker@2x.png": [
+    "f",
+    "df403d394ac4c09d64031624b25d8ef92f4e807a9db1ae8c67cb5b4a8a7d46db"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_realtime_rack@2x.png": [
+    "f",
+    "0c1e3ac438b7f6a42340f508accf12ac1ee02aff7b02e3db4b6e99659f6732ed"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_resize.png": [
+    "f",
+    "0bbcdc0e548c087acb9b12c95cae59e36db8ba6828b75692414a39c3acc11424"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_satellite_fw@2x.png": [
+    "f",
+    "1c0558195a62dae1f7f8513274850d4828079440fdde58c7a5a6f55b42d12484"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_satellite_tb@2x.png": [
+    "f",
+    "9bd2cd4a7cb132d8fa70b33a6e5a841625477ccfd679ae81ff90ca81295b1743"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_talkback_microphone@2x.png": [
+    "f",
+    "47bf2378e8594cf54754c4142e5e52aaa9762fae8551ba9d7d1f3ccade0d9d8e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_twin@2x.png": [
+    "f",
+    "e0ee51bf30ab4fb172a1535fae135b39b6909a1444562004b5b990a05c6baf28"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_twin_mk2@2x.png": [
+    "f",
+    "261274d079947dc3895043f86314ee1102992ebda45a1f344ed4a730a655be5e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_twin_x@2x.png": [
+    "f",
+    "54e527b3241286cbde9e99feeebe27f2c926538deef3d3803cc607174a831455"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_bg.png": [
+    "f",
+    "cd713454a1e6214c96000a7bd5c29b67087e0f220ba640ea7d350d4407445701"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_display_bg.png": [
+    "f",
+    "2db797a0349bc6201dd39be6e53722ae0871292c9f80988f95c7c1eed6f39399"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_popup_icon.png": [
+    "f",
+    "4d3c3f8197c7d3c4c194d825792381e864c94f8264a284d4327352d100555779"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_separator.png": [
+    "f",
+    "13b5ca35c42f478bb97b5d3b6f0c6af3cb35b64e120225e4cd408aa7bc4686f2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_green@2x.png": [
+    "f",
+    "08539cc2f9a6664b1d379551530437890cae28ceabb091b432788ea777ce6416"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_off@2x.png": [
+    "f",
+    "c4b577077b8f97eefa873ef885c60fa970ff829bacb2ce155a1c75674c1a6b1c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_orange@2x.png": [
+    "f",
+    "2b9737afc1f1f07bd6a21ddec9dd1e1bd57ba524722bdb79fe8cbb66a6d1cfad"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_yellow@2x.png": [
+    "f",
+    "190d40073be27a59eba5b61e4ef44115d1250f86e25dc9ac37299de45029dc81"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/meterbridge_bg.png": [
+    "f",
+    "12301f4e499a49d2978e19d5e6029b41dba4fe83c6e208d15c9ae2d2d57a8f15"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/meterbridge_display_bg.png": [
+    "f",
+    "576097f283877b78349bdb8378d659392c2221e5260f6d57a1b8fc72b280946c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/meterbridge_highlight.png": [
+    "f",
+    "4be6668ae6d3683864e9b851a5b2684442bf46b7993ec2cc570ea91533bcbbd3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_PO_knob_bg.png": [
+    "f",
+    "ac56321399ecec76784a7a9f5070d319f6ddc4488ae2bfed729cb2db92da78d9"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_calibration_PO_knob_bg.png": [
+    "f",
+    "784adfb3501df71522e9faf3413e605d4200cdb1f2ac9ea5240f88b699c80931"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_calibration_trim_area_bg@2x.png": [
+    "f",
+    "43bbce24cf198a5ee3f8e3ee120afbedec0742c6a9e10aefb9b5e95860ced378"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_surround_grid.png": [
+    "f",
+    "4a5c701b5539cacb1cd0e2978e72ba49eeacf5dc72845ffc7a0d5d11470ac55f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/plugin_header@2x.png": [
+    "f",
+    "6bf5074b4ffb2c7be28c8f27086e67048b592ba144ae0dccb75901c4ac78ee9e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_content_bg@2x.png": [
+    "f",
+    "d519e332e3b857b5c192da9fe05cb2d06d07a4125881fb3111761ee66d58a751"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_content_list_bg@2x.png": [
+    "f",
+    "b8a5c939bc3c114769604f0aaf29639a16a726236a265dcd8dfd8c3d85857ba7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_header@2x.png": [
+    "f",
+    "b50e0754480bb861c1280ec029c4cbbfee0bcfa681e9ce2b7739f81de85c25fa"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_mid_content_bg@2x.png": [
+    "f",
+    "6a3991598251bc817019861668ce80b1b53884f7f2d89257063eb9f35e42022a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/rename_field@2x.png": [
+    "f",
+    "9d805b46e21ca1c3e943f862edbb4157d3ea824749e389c47f64b6b27bbc8674"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/scrollbar_horizontal@2x.png": [
+    "f",
+    "cd77adc27232edeb1359fc4572f97ac4145ef509d86f43cfe31ed256902f5531"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/scrollbar_vertical@2x.png": [
+    "f",
+    "2d94c6600657b94f011f65cc2cebea07a147c1feff01c9e51e667e69771ac246"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg@2x.png": [
+    "f",
+    "1f0ee01de7bf8101a9477352aba9b596278e66114fd47cf37229f38293532593"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg_bottom@2x.png": [
+    "f",
+    "3ab2b74692852b52e6924ac3d8d0f7500ca905727bd0197fcd8c20918dd41771"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg_mid@2x.png": [
+    "f",
+    "8d7f6161d5e734a54a1d57315ad9db49cce657da937134d350b5cd319d63b110"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg_top@2x.png": [
+    "f",
+    "ae10878b1444d8dd47d1b08b1566607882df1ac3337405adb5d10b5e4b583879"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_content_bg@2x.png": [
+    "f",
+    "3b598dd28ae6b9f492ae797d1edaf091e7ade67f8959555b840c6febf81dd2b5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_header_bg@2x.png": [
+    "f",
+    "01379e8ea22a8ba6c2600f725f6f342f486a9027e6cdbe6beaae284304c8c26a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_separator_bg@2x.png": [
+    "f",
+    "f645578be51cc930ad563cc52340d0257bff6ad92afd89d6968e0dbf8d64ee38"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_tall_header_bg@2x.png": [
+    "f",
+    "886fdcc22e3b5fa62116f93e42d88915c5f57e4581e85cab22a174b20759a6f0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_a1@2x.png": [
+    "f",
+    "2e1d0d92b066cd6ed01cff4702bcd79d8cdb90a2994aa78b8dd1ffdf4cdf2db6"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_a2@2x.png": [
+    "f",
+    "066fbc29ee9f2c0565a89e2a083b24f5871b60bb01340fc0e87dedd92548a178"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c1@2x.png": [
+    "f",
+    "ba69bde83933888ba603510350d9937b52bf98d3ad9a4b720f0c32011410e826"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c2@2x.png": [
+    "f",
+    "76ce639aeda8acf3b2dc3044fd5e8446b654b421ddc3012170749d0578937d81"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c3@2x.png": [
+    "f",
+    "8d5214ad44912fdcbf1c512f12bab5e5739c379019ff04865279344d20896975"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c4@2x.png": [
+    "f",
+    "a63897d1593b1d361e384d831aadcada35a60021709e128bfd0e1b70fac86327"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_chan_a1@2x.png": [
+    "f",
+    "b94d89cdb3d15c660b6730edcf2909489a9a31932a0a51d57105e6f3b652ed66"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_chan_a2@2x.png": [
+    "f",
+    "cd891e9126c418e1704a38243ec7db5c5e14f9360f453bd0515bb3255ba5603a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_disabled@2x.png": [
+    "f",
+    "dc7b73a97151d18b6dd3502170a317b9cb617866adc5c47b375c58b7446fb0e1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/sends_popover_content_bg@2x.png": [
+    "f",
+    "4a288803a544297af8f5189e6acd827b09ba692e08735ed5275c79f8a026f8cf"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_A_name_bg@2x.png": [
+    "f",
+    "a44189cfd6a2a2f1f830ee4845a97fdf1b986f262d2f90a5a890db5d8e099f74"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_B_name_bg@2x.png": [
+    "f",
+    "082b03cd13f47f00c8622bd19fc192b5a0ba880928fb230875633c31066eb5c0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_C_name_bg@2x.png": [
+    "f",
+    "34fab7b9decfd6ca908f51e1a08c5b57f4ade95d9b3be20826eaeaaa3bff329d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_D_name_bg@2x.png": [
+    "f",
+    "944e655cc4a72a3a9063d09ba3238b15dc1f350f28cc4af265d2d06857980248"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_A_bg@2x.png": [
+    "f",
+    "caf151f9270677efa4140de35db0ac46b338463460080100b00562301fd92f72"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_A_options_bg@2x.png": [
+    "f",
+    "656af808620f43a9399e07f180c3a3795018d8d2e25494535b03f97323f14d19"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_B_bg@2x.png": [
+    "f",
+    "ab009c9f776fe9fe9e1c6b9504c3b8050708f3e5451851b344c6efc601bc74c1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_B_options_bg@2x.png": [
+    "f",
+    "f56c014ab87d6719c9c847bf38e250612492da584749f82ebe6ca5db250ef19a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_C_bg@2x.png": [
+    "f",
+    "8b96d4ed27303a924b98df246abe3a98c4db348d84945266b1a8cd83dac60f1e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_C_options_bg@2x.png": [
+    "f",
+    "74cc364fcef8c87df2de3ebd7f6643729d99700b68177fb9452beabaad31262d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_D_bg@2x.png": [
+    "f",
+    "fd00ee81f47217a521192bde686a30862ad126d5dbf85da834ada9962a4fc1aa"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_D_options_bg@2x.png": [
+    "f",
+    "48ea7bb6b14372519127d52a2fe3b13a5c3d84ca3fba9820a07d410ddd7331e2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_None_options_bg@2x.png": [
+    "f",
+    "9d9787028b46624c366184b90e93e8146a97899062f0985be68f12babdfb6610"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_bg@2x.png": [
+    "f",
+    "bc597d378ca36e6474be4365359570dd9294c18e4ec44a8b368e4459277f6a8a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_new_device_bg@2x.png": [
+    "f",
+    "d2a39b69e445e7b702cf5fe67759b8798ff1ecb943edd608c7242193c114cbbc"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_bg@2x.png": [
+    "f",
+    "b0a87390e67cc66e636998583925bd79d145fe07226091db87991b3b6c7ad7ff"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_bumper@2x.png": [
+    "f",
+    "2e7da6efa79af02d0a1d07a27ffde9b27eb42d9f1fb991ba41392017a79b81cb"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_hor_separator@2x.png": [
+    "f",
+    "8fc4f7ef6062695f2764c74b335bdc3c5e11cd2ab19d4a03332a79c16a024688"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/talkback_color_chan@2x.png": [
+    "f",
+    "88ae1009fb9643817356ed1444c297d8ab4e54e57c1f6d4349a10db4bf5d7ebd"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/talkback_fader_popover_bg@2x.png": [
+    "f",
+    "3e1159ac3356a299855ffb453976afd432690c3008cf05db8755cc7d16cf26b3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/titlebar.png": [
+    "f",
+    "8deb93344835ced0e3da22a813da704870d50b46fd306403ce45cba9dedeaf89"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/ua_logo@2x.png": [
+    "f",
+    "853d0e107be70cc5848f2ca9009004eea77c6d47695558c02f5975946e42f8c3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn@2x.png": [
+    "f",
+    "4e3dc389bef936324c46180dcaca41d852c08e69a55ecf92875868ba793ab31a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_L@2x.png": [
+    "f",
+    "ff9f74200af8d764702405e19724f1f74176183fd335e97e0106c70380e39914"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_L_on@2x.png": [
+    "f",
+    "1c561435996841b27bbd0ba145af88feff0514803532d5bbf5b1b548ea2f196a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_R@2x.png": [
+    "f",
+    "c9bbf25e9228f0d2ed4b0a68fdd7918518c5e82b677e95bc03988b50883f1bae"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_R_on@2x.png": [
+    "f",
+    "5214c154a28b1fcfef26855e9141c61ed217deeac7375ead7c371b8b9ab1ff08"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_on@2x.png": [
+    "f",
+    "13e4c993d5ed865cf3a43f5234c3ef1f00bcda787160829367a2bfdf96e22a64"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_on_blu@2x.png": [
+    "f",
+    "630ba594ff042a8a3fd75353d28b580e3b053b6300b1f4a1a8343a7d598071d0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/calibrate_test_mode_auto.png": [
+    "f",
+    "7840aae9ec2594b76e575ea467680afc8320498a6f5d19d5b9a2011c415671ba"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/calibrate_test_mode_manual.png": [
+    "f",
+    "f75a413475d65aa2f3de0b0a516aae20d8cfb19b223f129b8515999fe996e1e1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/chan_name_bg@2x.png": [
+    "f",
+    "d3791b9fbbe0cbf2f3a7ed6c4cd37d26eee2a7259793d7a9ba4ca2f520f64c6e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/hide_button.png": [
+    "f",
+    "29365401ffc21ce21844dd834e8d4c5ce82ddf4ccc1d4d7eda82ad0a937b6b5a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/hpf_switch@2x.png": [
+    "f",
+    "a2c7292511c32fb010582884d447fd7990a160569b2c4fa32faef9c37c3a7545"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_down@2x.png": [
+    "f",
+    "57aaaf0019601547f4eb0a5bc1a2c5d89c92d8b45490e721a1112e1e787209f7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_left@2x.png": [
+    "f",
+    "0ceb5a76700fad24a57bca4695409558555c9ae931edcd51c540182fc6fd3513"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_right@2x.png": [
+    "f",
+    "58aa69b878facff811b238c39f514f16c27b91f77814e02fc0ed8d798cd48e5c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_up@2x.png": [
+    "f",
+    "689e61fab2834bdb5f3679bb75927440fc79713c7987b8d41f6124745e02a3c8"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_aux_arrow@2x.png": [
+    "f",
+    "9311a65e4a61abce3cc8d3c0a4cbe39dca9d3f497ae998cc9712676595fb6983"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_channel_strip@2x.png": [
+    "f",
+    "9f08d0ef0badeda0bc7130a6b9e91755340ba47492f1ca922f8ae5ad81beba44"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_close@2x.png": [
+    "f",
+    "8e590d6afbc8590ad8248265b8318c459ef7da78d45ebfda97fee835898c2a4d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_popup@2x.png": [
+    "f",
+    "41c64601e1e2ad0ab44d7c28f906b5a4a03c151aac48df07ab8661a70986039c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_power@2x.png": [
+    "f",
+    "28d91bfdb33f49b7393f5a11731c470aae12ff7c64a301eeb0abab0d314400ac"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_remove@2x.png": [
+    "f",
+    "f32b7035bc24d831026a9fdb5c473c37bc3f2ec9b2524cb313a987a2d03f4a5d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_copy_switch@2x.png": [
+    "f",
+    "fd751a91813293b0ffe0733e9a93e464a9bb6527c07e1197f606820867df87d6"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_down_switch@2x.png": [
+    "f",
+    "c84ccce54c783b7a1883272e800b3c0494365bac6d1ec92235f0f9c004992363"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_insert_preset_popover@2x.png": [
+    "f",
+    "b1969d300959869bac4138977c2fb840c1fdbd2d1cce7103cc3e4de7ee9b48f2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_inserts_channelpresets_popover_arrow_left@2x.png": [
+    "f",
+    "ae464fddc5c538bfaae1b31e9750dc2012c3dac4f5232ea46dcd7f0d627a40df"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_isolate@2x.png": [
+    "f",
+    "54480b91f10dffe34f2af522421db0bcac6762db27d6079ed1ad9ffbb8f4fc17"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_list_reveal@2x.png": [
+    "f",
+    "2baf04fb8a05b408f55d1c6928a639908230103586650f0623d934959aee04f0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_list_reveal_on@2x.png": [
+    "f",
+    "7dda5815c21809b7ff52cd6c62c4acb1fe3a2b0a5b9ca540750e58bdf1fa5391"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_menu_arrow@2x.png": [
+    "f",
+    "295e2744d7fa661e5e3b296e2ff7a7961524cfcfc06c973dd15334c750c46b75"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE.png": [
+    "f",
+    "526a20f6c0d54737e1f76c14a9d51d2aa4163a32d8220e9a3c126475537782a9"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE_mute.png": [
+    "f",
+    "34ccbf69eb93fca64563a0665021667d98c756314426416ba2f0bfbfb6181932"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE_solo.png": [
+    "f",
+    "fd8561d9fc3f5e2467dc02e9ea731516e6832165a6fc036bc72a8e46210e4f9b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw.png": [
+    "f",
+    "296670950f612f9c124b6ac415a6f02af690a33782101773576d2bd07c14cb07"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw_mute.png": [
+    "f",
+    "463755f5d2d0e9e9362fa72ced07ccf98d26faea59833fab1ba3eba7a4408385"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw_solo.png": [
+    "f",
+    "5b417e11b633acc6b4978b66df670440de6b00f5bd09ec4f1187b3cdf7349ae2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw.png": [
+    "f",
+    "1b0d235699f6ca2d634651a97fc66ff5c760b8cc1f90ca0f49a3e0885eaff352"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw_mute.png": [
+    "f",
+    "87335cb102e9519c67a188112c34c2ea19e30d5d0330ca07ed73d1a7470e366c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw_solo.png": [
+    "f",
+    "d866610234924662e7b1c06e0616e8c06d295da642880ebdfdf29ba0cc1b922b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C.png": [
+    "f",
+    "abc07b30631e229d1103ca7271eef35bcc387f186d7b0aa3b59e748d5414a938"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C_mute.png": [
+    "f",
+    "f02fe1a7071ce1ab121712067636c87aed10c2db1ee00e22c8424ffdcf4601e8"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C_solo.png": [
+    "f",
+    "c1f00f51d1d614ed02a6e462cbee84c1369bea61fd1bf74a56fba03139ddf88a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L.png": [
+    "f",
+    "bd29221a52e7d02e731b957814e10bda70cb9b0ac86230037470111ea58babb4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L_mute.png": [
+    "f",
+    "71ea2d4ae974ef58901e0efd5446bfb9f6ca0c8f0ac39cf2a4ae2e0adb0e18ee"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L_solo.png": [
+    "f",
+    "8680b1f20bc12ee6c675c13fe73161e1c0863b4649163a1ff17c8f5c5c8def0e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R.png": [
+    "f",
+    "775443e9f43f397e5180d9381dfc251381355e4cc030f501534477aa0b38731c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R_mute.png": [
+    "f",
+    "959441418f64101aeaa7a2343293681aee263ebf45b53890d3eb3be3f9b50234"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R_solo.png": [
+    "f",
+    "fff42cd84af1a95e6759cece5a5fbe06ac7b2fd9f6db39b3d186edef43bf8913"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L.png": [
+    "f",
+    "9bc49225025391698e4fff6ce17c5e9dfec9f6f189b219bf53de91d8dacdd07a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L_mute.png": [
+    "f",
+    "87129e5d0393d8ea7696243d7acf51640ee43efc42d1652134164bc4f8d5489a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L_solo.png": [
+    "f",
+    "aa4ccc95e56c13eddd0c499f5f29359131dfbbc221fc5d377e4dac738e1fcf8e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R.png": [
+    "f",
+    "111eec73d65cbdd03b1affe85b92e8afd37b3d2a7111f0e0ac5dc147cab98bd0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R_mute.png": [
+    "f",
+    "34b23fd9eadabf8fefda9866a450c63e71527a93444f2961acb219300d029006"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R_solo.png": [
+    "f",
+    "e0fee17d972f8f4209b98cf8169d4eb124f0d00bbc249901cfa27c2579f47545"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_speaker@2x.png": [
+    "f",
+    "df403d394ac4c09d64031624b25d8ef92f4e807a9db1ae8c67cb5b4a8a7d46db"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C.png": [
+    "f",
+    "2c4b98f50f914ea18ac11397f0838ae8b3d0ff6ad8857f5516047b3fb88dce0c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C_mute.png": [
+    "f",
+    "62d0091b8990e962ea74bcc4592b578dda15b38a39184272a938bb5dbb72ef46"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C_solo.png": [
+    "f",
+    "098016f2b253da9a1e94e0eb362ed23ec482ad957a40ae4d054a38914bb10179"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L.png": [
+    "f",
+    "8dbc06e373ebf22b9f41662e6eab973ba76932c2416970f1c246a800e4955848"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L_mute.png": [
+    "f",
+    "5c0d83e06c98bfdfd6bbd3f9471353ea6a427a1a595952900149b4e1562b40c1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L_solo.png": [
+    "f",
+    "9f048a6f9540df8a86611b213b7b0c4ebb9d2fb89f5745d6cec23912cf7ac7da"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R.png": [
+    "f",
+    "32d658d9ede3e348571bf42c74eb0483667c9d4bd03b3cbd472000ae88126c9c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R_mute.png": [
+    "f",
+    "32ce0256bfbb5a195d867d86ada55ae733060303411ec9c158b166dee5f306bd"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R_solo.png": [
+    "f",
+    "1f61d586c6db364dd96e1658d9faaca58f0fe4e06593a3766a2d45e2940c2888"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker.png": [
+    "f",
+    "b5a3b3ae3a13c6f72fbfbd992d99dfbabec1decc24046d9d0aa19ccb704a9dd9"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker_mute.png": [
+    "f",
+    "572c5391ad0b88579bd7acd88232237560af0bc774a420eff2bd5efb5de30105"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker_solo.png": [
+    "f",
+    "ca423d4628ff34fdad741570eac10674de2a4eac21ce881e37bd7f9062823afd"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_open_window@2x.png": [
+    "f",
+    "9d8dfb5d85f5c01c3b5245a9cf1f2e3449a1eff40b43ac714b31590746fd1c5f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_open_window_small@2x.png": [
+    "f",
+    "4a2f3d267062decc80bebd00225a3dda7cdcbbd3794badac4fe0607a0e48a852"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_popover_arrow_left@2x.png": [
+    "f",
+    "8f5c9fc89c7486adaccc8c34be0966c79fa4dee7929091fb0ccd5ce8ac55ad66"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_popover_arrow_right@2x.png": [
+    "f",
+    "0682effcec963c32e876a8370010259f4a4bb7c4de4797af4b0af5cfa479f362"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_power_switch@2x.png": [
+    "f",
+    "eca7a28ee44e3c40fa74b6ff4c78bcecc56c4fdfdfc44868fa648c0a7e7f15db"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_preset.png": [
+    "f",
+    "ba7b71b6dc03912a152119b50ca673ff98e31150d80a932e0b521ef5b1466e5a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_remove_switch@2x.png": [
+    "f",
+    "030f18daef40671756e91df863ef7fdcd1093bcb648f57bd6f5e6f9f023a7658"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_up_switch@2x.png": [
+    "f",
+    "4b2bd1718c3010917665b4e621e57383f53d2971b0aa4bcd835b2bfef4ba412a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_hiz_off@2x.png": [
+    "f",
+    "ad63c350caca58b08e4d1d5bd804f383ac1410268f8a1af119c8ced4776e5d22"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_hiz_on@2x.png": [
+    "f",
+    "1aba80a73a38f6625f62166c1b1df387b9c678d342d7050b981186a2710286eb"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_line_off@2x.png": [
+    "f",
+    "1c2931e15d07c3872288bb0a3cb77e7bcfafc7c0614a365802a22efdc142b061"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_line_on@2x.png": [
+    "f",
+    "42a46ddf67da1b89020d625aa3a2b88ba1735e245fb381de6fbd3b41af137c9f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_line_on_pga_bypass@2x.png": [
+    "f",
+    "a2f70e5ce679302d50df9d6fac27be8246d3127ad16ebfded06ed88eec9a9a6a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_mic_off@2x.png": [
+    "f",
+    "f127cfadc1ac5c6e4425d0fee8dc2ad0f95313abd5055dfbd57c93ad81bfda06"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_mic_on@2x.png": [
+    "f",
+    "c67e0006baaa4b22b58ff7594c84687b0664cc3f09b95df89d87f2a1a6c95818"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/line_view_off@2x.png": [
+    "f",
+    "0cebc780f6c71fe626498e18f13bc4da1032788e0ca20daaedaa6a784aa202ff"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/line_view_om@2x.png": [
+    "f",
+    "e32874cb003ef910bcc7db5f41c2296979603e7441352eb885f67a2b36e561d5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/meterbridge_next_channel@2x.png": [
+    "f",
+    "6c425f3a08a45135f1c60ab311792d3bb3f519b5d2fc5e0d3b2c8f86dcd85faa"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/meterbridge_previous_channel@2x.png": [
+    "f",
+    "b46b3f127acbc0661e94a3ea2e0b498ce1e9700797169d5bfd23971680454afb"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_LED_blink.png": [
+    "f",
+    "ff9863d2f66d0049d5bfa066c73d3ef7f849f8b846406a34321ec8b9621347d5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_mute_off.png": [
+    "f",
+    "85a76cd1eb3e9e6c64e75487b0e3e649cdfd71ac4a01a6105d80a01b8a0fbfba"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_solo_off.png": [
+    "f",
+    "d777bc008431332a6c3dcd1f0b07d683d5fe33a23b9b889c4b37024fd5f60b08"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_48_off@2x.png": [
+    "f",
+    "afbcb7da95819570cfd33f27cba3a424589583a0e5d4c6ee96a108115b5a6a0a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_48_on@2x.png": [
+    "f",
+    "53d57a11c74edcb2d7c61e632c0c5202f8bcff483f85fd516d0498c800ef7fe9"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_hiz_on@2x.png": [
+    "f",
+    "e88b0a0334bf2c1f22f6d907dcaac30dd84bf5f17cd3b1c0f979f85b4abbeb64"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_hpf_off@2x.png": [
+    "f",
+    "01f1f58e114bdf33371e990e0cdc3e387865fc4b25ce428306aeeb140bed0467"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_hpf_on@2x.png": [
+    "f",
+    "c0dffec3d4919042eead3f226893ffc9dcd0c5632fffd008c8a4601d12ae4391"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_line_on@2x.png": [
+    "f",
+    "29b76d4d7a87ab9e3b5098ee654d82369f04f5ac2da1cd91abed87a8296f20f8"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_line_pga_bypass@2x.png": [
+    "f",
+    "6f47de705d6c7cb339b2e49111fa284485c4773aba9bf7f9bd7bcf03792dc7f7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_mic_on@2x.png": [
+    "f",
+    "44efddf286f1cd8d70d2cbcb24448f5fe918346fa6626d47a51efdd813170f37"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_pad_off@2x.png": [
+    "f",
+    "47a24bf5cc76641293c3def9cb0e0712e60d2a8aa0f73bbbabf8e0b1a9147fbf"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_pad_on@2x.png": [
+    "f",
+    "b49be8a09293c53290bc6229b2f04fe89d6eca89970d5781dd152c753f360f6a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_phase_off@2x.png": [
+    "f",
+    "d57745a52217c6ec3f731e523bc2f926a974ffbb4a862cb5aa781c3abe5f95a3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_phase_on@2x.png": [
+    "f",
+    "6343ef50416daf3baf1890185f64e39f0a3dd2f01556a621b7fecb95797f6890"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_3_4@2x.png": [
+    "f",
+    "aabc21d382e0ecf1ebc755f87572dd83fc56bc62fdc3c72c83322c0bd01ccc59"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_a1@2x.png": [
+    "f",
+    "1302eff593a1c07ab55630d727cf40766e66d0c3a191ee45a5b2fc8abc762aee"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_a2@2x.png": [
+    "f",
+    "7479ca0cabdf97185a67384d069ba48c0539e9062936a94c8dc37c5ed6fa735e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c1@2x.png": [
+    "f",
+    "f742265b905323a68bf514a543a3aeeee731a32c19b27b09d38313e30d16fb2d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c2@2x.png": [
+    "f",
+    "8c1e49e71f3d5d351b360ad3b689ccf2eba505654f598cad4bc17292080cdf17"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c3@2x.png": [
+    "f",
+    "c6fe54747498d6a70ad8c421fa1cb3b851aac004c6e135feb4c849d7283950e2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c4@2x.png": [
+    "f",
+    "ebcff1271aecdd64619a911aa0ce64bb51f4bb1ba40ee96e7022acea7a34478a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_hp@2x.png": [
+    "f",
+    "b5d0928d12cdbc9efb2d60f5729c76ca6ac2739778da3cf47ca8753aeac07e0f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_mute_bg@2x.png": [
+    "f",
+    "487ce1f9534b7e4c478391724b70f71c148aaa49850666baf5fed6483159db6a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_mute_on@2x.png": [
+    "f",
+    "017362e9cc75d7f01b384a403648980bfb009e7865bdbaa3c846c51e81c13db7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_tb_bg@2x.png": [
+    "f",
+    "30e4705d87d2e53122813e3a6b10bd545ee801137f3ba8ae532b04a8cb866d23"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_tb_on@2x.png": [
+    "f",
+    "28306fc4e04a0ec3f6908c0fa3bdf766d594a5322c82d885a7d048da863bd699"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_A_bg@2x.png": [
+    "f",
+    "6a81d40a0b3d15fe922349b41e437e03018db6bbe402f9f0ae7cd9528a2ae722"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_B_bg@2x.png": [
+    "f",
+    "79d6f7a9663b3b9e19780c6ace15fdd35c7ef19c538fa68799a544c19140afd6"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_C_bg@2x.png": [
+    "f",
+    "e81b7bd55ef1aa27869b1b964308fbdeb703d1163a264c428c6d46e696f5a492"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_D_bg@2x.png": [
+    "f",
+    "dcf0f287200e25becabd99d9b6383f6e19d322c9e897b2a8a49fdd6a43fa525c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_IO_bg@2x.png": [
+    "f",
+    "24985fcd6602ee8f1e1073ff0419ac9148693eeb9ac2ff4a27f1bbec8dbdb268"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_IO_cascade_on_bg@2x.png": [
+    "f",
+    "e50c018b4975835737cec6d7aaecceeaef02319e701161da46e9106e45a98aa2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_cascade_on_overlay@2x.png": [
+    "f",
+    "90aee3a8333a9f76d296576685f21c0a2be7b3a8d021cc933b9176074746d5e2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/show_fader_cr_label_bg@2x.png": [
+    "f",
+    "c819d6631026841016662c128e7b2dbf93d5b16dcd7c1b67f0f9d4ace1348a7c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch@2x.png": [
+    "f",
+    "5701f8f8d2fdb0d90b9d599e9eee365ea0882272a83fc396bb4ca37000ee4d71"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_blu@2x.png": [
+    "f",
+    "ecd01fd2b91f20d521e9341316d011f5643ae3907e2843622fff2f8a892d32c7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg@2x.png": [
+    "f",
+    "11750c205b656766a67e722831873a971a5554cd14b248fcaefc04340451a64a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red@2x.png": [
+    "f",
+    "3cc5ed8e4e59b4ea35c013b84b86ec6bf76fea21d6052394a3b21c923a1f6c94"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_dim@2x.png": [
+    "f",
+    "40af2d43963ad3e1fce599a36311994086d33ad3928ab3a6094d8b646de4ecd4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_yel@2x.png": [
+    "f",
+    "cc9fd41cc346a91bb83df9498810374014e6cdee455a4ebd0eecc8c76d811b47"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_yel_dim@2x.png": [
+    "f",
+    "70a59f84a5b163756897a1a6be03dd0c613a30a66bfec54f443b70dfcb69fac7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_yel@2x.png": [
+    "f",
+    "0d19167ccfe79979ea399b298704554c4c8203e403b11939af3c3a324ef46647"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_yel_dim@2x.png": [
+    "f",
+    "e185c1618e778e3112a1f1035af4010a47bd4e25d35bd2d240700f6c74842ca1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_yel@2x.png": [
+    "f",
+    "a15a34fd34996066d9190cf8dfa42b9dd6b1f3e2d889994219cad36b986a373f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_red@2x.png": [
+    "f",
+    "aadb47ae7f76c41104b1c0be8f5b93f31fd8363cfdecf53ddc774e802283e8e8"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_yel@2x.png": [
+    "f",
+    "4e96b87f78d1d61a014cf7a6a215ba343801c2f43e1067cbd0e880fc25c9b691"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/titlebar_close.png": [
+    "f",
+    "4419bc3911e5f3325a4f9510e726da54e520c1d9cfbb90fe819421ff69050814"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/titlebar_max.png": [
+    "f",
+    "fac9a06eecb86bb68e8f802676fc2d5e03394803b3e6009ddfa026e89da128b4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/titlebar_min.png": [
+    "f",
+    "03fd87d84f0a7842e7a95ec386004985fe9fa37482b54c548c13de0f53db1481"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_mon@2x.png": [
+    "f",
+    "ee9ee2e54a29fb9754708147b07966c074fe37aa07c777b7d3a9def90781cdb2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_overview_mon@2x.png": [
+    "f",
+    "fa15fd5ded0be95e1184bf376fd929ce6476b79033187836ed59d5fcfd34ecf3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_overview_rec@2x.png": [
+    "f",
+    "4e19b4bf2c718be10ca7b9e9189c9a213744087dadd0fafd861fc261af740206"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_rec@2x.png": [
+    "f",
+    "196d01bca0f419e49bdb1cd0e08f09789e1e998aa6df3f3b0d83b23ee6fe75d3"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/fader_cap@2x.png": [
+    "f",
+    "44b1a1cf3222403430e8ffa061748b72051c415c046f3444245b7fcddd681ed1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/fader_track@2x.png": [
+    "f",
+    "7d26ac6439b9ea8ea1aa5ed40bbf1142fc89d953e7bffe13bdfca91e56b44b96"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/send_meter_fader@2x.png": [
+    "f",
+    "70d56fb6626a53537b0951b4eb54b382bed4f1e043623f196b7a62db637a275f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/send_overview_fader_track@2x.png": [
+    "f",
+    "a5a8595b9a001453e1a3de01ce2b34987c26f28ab83d33e8b0503ada5dfb8601"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/slider_dsp_span_3p.png": [
+    "f",
+    "a760f5b159be1a36f79cfc596867aeb84f213ce033f95773b9469acbda73d3ea"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/slider_dsp_span_5p.png": [
+    "f",
+    "33f5d9cc875939a5773856b90028f29677e6dbfca9155c8931326cc2d0710952"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/add_insert_med_icon.png": [
+    "f",
+    "0542e74d582c6dd42ffb59f716657a59fb53bb4b338bd8e6a27abb928c5b8109"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/add_insert_sml_icon.png": [
+    "f",
+    "d48b96508b21e410d4664d03173e87d04c787b0e641551e9bb0f979d5f20ce66"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_med_plus.png": [
+    "f",
+    "2e702fb1edf3368d4245c8d2a034cbad28a7f54e60bc49c3d96b9dc2ea4fef4c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_sml_bypassed.png": [
+    "f",
+    "b19c994e4fb7559ce8c7ee208179421f3b7972abc52afd177725f7d820f5889b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_sml_disabled.png": [
+    "f",
+    "7c13279c933d9b236338e025f351af69eb77a5712590543aa1e634bbab476254"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_sml_plus.png": [
+    "f",
+    "06312796535f713fa02584df8056757384029611f747b2c149deff29751ea9ee"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_grn.png": [
+    "f",
+    "f1d513140ddc28e2fdb1721020e0210d1e91d9a8297285b860d7ef56f958a143"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_org.png": [
+    "f",
+    "3b4a082dc87f3e93b984db0164672e8bdb4b248b7df40687f9568d466454987d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_overview_grn.png": [
+    "f",
+    "b73a8bf02eed4fc2a4528cb8215c5e916978bd3b19700e6c7610505b31a23980"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_overview_org.png": [
+    "f",
+    "a83c621efc1071bcd0082c8ba1eb6cdb0022108ce5118a7dd61cd1dcc08bc812"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_overview_yel.png": [
+    "f",
+    "2a1a97c98f3f1592a6cc8a25db8ba39addd7fc799e5d5b7b1a56309b434c38c4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_yel.png": [
+    "f",
+    "499b8fd53b6dad93838a2cda84369578617773535e0d1254a2fd215e011dfc06"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_amber@2x.png": [
+    "f",
+    "35b9936124e28a7158b3caca61926cfca88fad4435491c215eff8cbed6737edc"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_amber_dim@2x.png": [
+    "f",
+    "95c73ff1708b79069a843e4e856b2601cf1035971e61569ddad7876340477035"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_green@2x.png": [
+    "f",
+    "391f5a69931a435e546a415ce67a0c8bb06eb3a705f45a6400299a0b379b381e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_green_dim@2x.png": [
+    "f",
+    "06b3f8597b1c24fa55c4f48601b069c342c3a0d19832d20df10f99ada5f0bdce"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_red@2x.png": [
+    "f",
+    "939740c433ca32bdec57ced4d029f4585269b121b23e372beeaa17378ee226b7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_red_dim@2x.png": [
+    "f",
+    "4beb25dc9016e50b0fbf3b02080e8984c052cd93b35448ba1295f6fd00d698af"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_yellow@2x.png": [
+    "f",
+    "7ad8edf1030ab5fc97547c193c68e3695a9b8dbbf4e1f5dfcb140ef727edfa20"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_yellow_dim@2x.png": [
+    "f",
+    "0c6589ccd740fd3005dc4c94af2685c7ac1a48df9dcca8ca19391d36f8ea9280"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan@2x.png": [
+    "f",
+    "de273d000f6f2ef61b7fedbbfc072ebc8041824769182868a850ff4ec0c5bd20"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_silk@2x.png": [
+    "f",
+    "2997b2bcaf88e18fbbc35267a16e9848bc1e2a74fab68cb09214618ce6bf13de"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_sml@2x.png": [
+    "f",
+    "3bac9f18668b596d7580f1af7ef392b46fed10c027a9bf319841f895f01f6785"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_sml_blk_silk@2x.png": [
+    "f",
+    "6acb91b46a10e84dc38254f979ea5698c01fa0ba57e4fa16b580c753f0c5826b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_sml_wht_silk@2x.png": [
+    "f",
+    "5d59d8dfc2e4c187b75ab25293e1fce557e80a729e6aacfbce6ad7049fc47df1"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_vol_sml_blk_silk@2x.png": [
+    "f",
+    "c4f4c46f81ebc7a4c77cfe3e4ef12754711011c9865921da5b91888247414cf5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_vol_sml_wht_silk@2x.png": [
+    "f",
+    "d9b92225e9bb1de02227761c90b8c77b0b22d02b034412e39cc4d91546ca480b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/LookAndFeel.txt": [
+    "f",
+    "b9fffe1a0d3c48485bfc10aca48aca9a092e4f91b1e3106dace5acf31bf5162e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/chan_fader_meter_bg@2x.png": [
+    "f",
+    "7c333228c8af0589473c0000e93195822e2f8c0588f1388cfd5e0606ddf21965"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_L_bg.png": [
+    "f",
+    "5493ddd5e1e28521822c7e0af7b979e202c5e4da57199ef2450fdda79cb47759"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_L_clip_on.png": [
+    "f",
+    "7c2491264ba971f4b0f0c6767371b3f4500115eec347f359fb85ce9e0f7f9d79"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_L_on.png": [
+    "f",
+    "afbae67c9c2656979c06f0fde6643d373d68235de0d439d23ce838e00acd7335"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_R_bg.png": [
+    "f",
+    "2316f2dfa10a18d493aef6e20d238ff23e6be2433dea2e3d1b6dc2646f092bdb"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_R_clip_on.png": [
+    "f",
+    "6cc6f9f749950615abffc6f74d873b7799fb97818aebd89426d3d597193ed234"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_R_on.png": [
+    "f",
+    "226b00ffbf673ae8300ea2b7529d26951fbaef06445eb6760d580e60e8e4cec7"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_C_bg.png": [
+    "f",
+    "9b66179e87636aa6ba6f8ee37e18263ffc9019ff0c522a2d956d5d4f2e924b29"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_C_clip_on.png": [
+    "f",
+    "4b408f6635738f613de514177b38005041d9ec44d3b43bf80ec9aecca2012b0a"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_C_on.png": [
+    "f",
+    "443a9a89bc3b4df55b0cd39b6b310990828f8e01751cdf870ad3a03e08e6ce29"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_L_bg.png": [
+    "f",
+    "630aa361c534c2b657b353cff890237ed97eda4280a27f64ef64814e92558255"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_L_clip_on.png": [
+    "f",
+    "4449c32ac3f1dd686a826ff38d1bb3c7a3dc2c8075744ffe7eddfd7cc3f71162"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_L_on.png": [
+    "f",
+    "a6db4c3605de91800a4e11288cedbaea9c70aaba03489b23156bffc4d740d186"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_R_bg.png": [
+    "f",
+    "b898ac6dafd6c43a975d7945dded825ee1f4e4a609c7b0f163c7c154dc04509b"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_R_clip_on.png": [
+    "f",
+    "d2c33da01224f00794cf887f9b792126b37ead13eed11e4010a4d9c96a37466d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_R_on.png": [
+    "f",
+    "a1bd2bb61b8f291eb91d919a5bc761b17d13ddc03c98501433a27912fb5210be"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_bg.png": [
+    "f",
+    "6fc2fcb302530709d5377e52e220be5c8b868c3d352b9da2ed6511c96b552c52"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_clip.png": [
+    "f",
+    "90b2cda40d378ec70e84cb260f59108f16cfdb5101d8012ebf39f42ab172f63e"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_on.png": [
+    "f",
+    "6209ed82e3ed40ab52b49eda7cad97d13d7a43b6e1383a5661718a993b7219be"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_mono_channel_bg.png": [
+    "f",
+    "70067d1b2e2b7190ec9297a3258c9ccc045d016525649666a0dc0d0b4ce10a61"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_mono_channel_clip.png": [
+    "f",
+    "a4efdc14f103611288acc5645912c717eb19e6734506fc775407e20a63bbf761"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_mono_channel_on.png": [
+    "f",
+    "bad2bf32fc8cb988a6b2dd05716d60520feac36bfce941cd606c267ad81dd47f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_bg@2x.png": [
+    "f",
+    "f81977396042bbe27dce1cf1fdd9476c0e116d3a7225ae4ddcfc588b4f43a965"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_clip@2x.png": [
+    "f",
+    "c96586ff7f50b14eb2b8860e528c2ed243a6d422d6652ca103b5f084233578c5"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_on@2x.png": [
+    "f",
+    "916e4fb363e3692f019a20deef46f889c4414c3901e9c4b2e5301a3e34e3fbfd"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_bg@2x.png": [
+    "f",
+    "d97fd356cee545ad5e8ef99aef4fd36bd1a182f62b61e0827518fc3bffe0001c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_clip@2x.png": [
+    "f",
+    "433d6e50267d44c59889c7010c9760bc56bacae9104c06b6c2d728ae28e52c46"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_on@2x.png": [
+    "f",
+    "a813ec5789d3bd6a53ecd59cf91e8cda5f8cf78f9c4c804c987d99c21921013d"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_bg@2x.png": [
+    "f",
+    "edc130de8d32fd10a03c0b108a82ed3a5a3433a4bc2edad798657584ebdab638"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_clip@2x.png": [
+    "f",
+    "a268e48ecae71c4a4adbe649e7119957a4bb3249d1a0b1042c36fe97ffce4ee0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_on@2x.png": [
+    "f",
+    "a2e64186df8e1d2f33fd7f76b5a9ceeac876f5dbfbd6ddfb60a62caad0a89024"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_R_bg.png": [
+    "f",
+    "e3fa1d3995eef55315125c8667047dce294c819fb3028ee42bde97fd3449c3b0"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_bg.png": [
+    "f",
+    "a93ef22988df624ee9c4784132eb7c067832e60a56a8cb3df312d05c3cec7b11"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_clip.png": [
+    "f",
+    "fe582243fc1dc9399dfbed770a43288e03fb963f0be47388016a4d99fa5f8081"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_on.png": [
+    "f",
+    "37fe1209c1ddec2d493b6e471354e88539916f59858f98c749e81bb89e0b668c"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/signal_present.png": [
+    "f",
+    "1310cf4ca4350645c340d10e45bc9c2b98aae242589b026476b955394ee524b4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/signal_present_clip.png": [
+    "f",
+    "1f42d9c1e0c09f8b98feeeebec3164f6e024fe8a405d64516a861ce30c65fb1f"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/MissingImage.png": [
+    "f",
+    "e2a0e78f838fc812edeb9c23ebf696da51a9e0e5cd436bdc28deaa165e1982f4"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/UADConsoleAppIcon.icns": [
+    "f",
+    "2833708e0ef7d669873f9699521479b474ca96e0a69a852475e27d339501b3c2"
+   ],
+   "UA Mixer Engine.app/Contents/Resources/UADConsoleSessionIcon.icns": [
+    "f",
+    "51167427cbed00b75b39d03dbff04bea1f157b3ead477fea82765c4f895cd792"
+   ],
+   "UA Mixer Engine.app/Contents/_CodeSignature": [
+    "d"
+   ],
+   "UA Mixer Engine.app/Contents/_CodeSignature/CodeResources": [
+    "f",
+    "1f563c5f5951a96384012fd4a567acdb0ef3bde5609b78745f88053ce4c2422d"
+   ],
+   "mixer.rb": [
+    "f",
+    "b054a4fb6cbff6c39178fea2ae87c731f50cf646469863c2d5c2e6f5aeeb895a"
+   ],
+   "system-inventory": [
+    "f",
+    "9e9c4af2a13c39b7dbf9637e40b821716c90890563d155d9a41659d65ca89dd5"
+   ]
+  },
+  "/Library/Extensions/UAD2System.kext": {
+   ".": [
+    "d"
+   ],
+   "Contents": [
+    "d"
+   ],
+   "Contents/Info.plist": [
+    "f",
+    "c84babd657f3c36eff0fbc556c9bf192d95cd170593e3639f3d09a462dc4ce02"
+   ],
+   "Contents/MacOS": [
+    "d"
+   ],
+   "Contents/MacOS/UAD2System": [
+    "f",
+    "5723723ecfe31a11b38f328aa8581f8f40265d3aa2e0b7af1130eca4e1c1131a"
+   ],
+   "Contents/Resources": [
+    "d"
+   ],
+   "Contents/Resources/LegacyInfo.plist": [
+    "f",
+    "ef62787fe7fd1d73719e8696d9ae4f6ca8b3f0f80e91555450107546768decdb"
+   ],
+   "Contents/Resources/__Pace_Eden": [
+    "d"
+   ],
+   "Contents/Resources/__Pace_Eden/Signatures": [
+    "d"
+   ],
+   "Contents/Resources/__Pace_Eden/Signatures/codesign.dsig": [
+    "l",
+    "../../../__Pace_Eden.bundle/Contents/Resources/Signatures/codesign.dsig"
+   ],
+   "Contents/_CodeSignature": [
+    "d"
+   ],
+   "Contents/_CodeSignature/CodeResources": [
+    "f",
+    "3a7f6b531c602cfde64abe708b621a3437a575961ad9b952a6ff1c184ce8ef3a"
+   ],
+   "Contents/__Pace_Eden.bundle": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Info.plist": [
+    "f",
+    "1e95e6931c1b5cdef8da480b0d0ade3e4422321cfb5bac7763865023ffe32cfe"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/MacOS": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/MacOS/__Pace_Eden": [
+    "f",
+    "1216e7e829cfa3560c4ca585f1f24f1efadb9fc4a2977a72f1db6678744c06b4"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Resources": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Resources/Signatures": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Resources/Signatures/codesign.dsig": [
+    "f",
+    "8ae6293689efe7d03aabaadd632582bd4162237772ff4eab0e99f47e252dd838"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/_CodeSignature": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/_CodeSignature/CodeResources": [
+    "f",
+    "3c2ad35539327f11e96d3784c7a3dc7b189687f41d2045936edc58e9af320c50"
+   ]
+  },
+  "/Library/Extensions/UADUSBProvider.kext": {
+   ".": [
+    "d"
+   ],
+   "Contents": [
+    "d"
+   ],
+   "Contents/Info.plist": [
+    "f",
+    "319e86348be8b9a258de76fbde9178fa7c52282acdc98ed17d2597b346a21b8d"
+   ],
+   "Contents/MacOS": [
+    "d"
+   ],
+   "Contents/MacOS/UADUSBProvider": [
+    "f",
+    "6e7b60fb3bb7d095a4f0beb14d5cf9e3bb1f8427c4db5366e49767f0330e628c"
+   ],
+   "Contents/_CodeSignature": [
+    "d"
+   ],
+   "Contents/_CodeSignature/CodeResources": [
+    "f",
+    "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b"
+   ]
+  },
+  "/Library/LaunchAgents/local.research.UADTwinMixer.plist": {
+   ".": [
+    "f",
+    "d0bc4069e7b30747654a29e5fb46540ec23eaef7be2339a0961e66f46fab5e90"
+   ]
+  },
+  "/Library/LaunchDaemons/local.research.ApolloUSBBoot.plist": {
+   ".": [
+    "f",
+    "e4769088c7138e50bd52cbd5202fd16faf4a5aeb24bd933ef11316093aa33506"
+   ]
+  }
+ },
+ "kext_plist_insertions": [
+  [
+   "\t\t</dict>\n\t</dict>\n\t<key>LSMinimumSystemVersion",
+   "\t\t\t<key>UADUSBResearchBuild</key>\n\t\t\t<string>4C2F2CCF-453F-3CA2-B9A7-37826E42D202</string>\n"
+  ],
+  [
+   "</dict>\n</plist>",
+   "\t<key>OSBundleCompatibleVersion</key>\n\t<string>12.0.0</string>\n"
+  ]
+ ],
+ "manager_sha256": "f85159c47af74418595ae69a91357efd5c9dde957220d6e063bbcc4032779af4",
+ "mixer_patch": {
+  "arm64_offset": 20561920,
+  "arm64_sha256": "52e5c374f49ed25993ebf068377bb8a015b5b94aac2fa64c10186044c62b022c",
+  "arm64_size": 20588016,
+  "edits": [
+   [
+    676448,
+    [
+     3532914615
+    ],
+    [
+     3533176759
+    ]
+   ],
+   [
+    6113516,
+    [
+     1
+    ],
+    [
+     3
+    ]
+   ],
+   [
+    677332,
+    [
+     3531603976,
+     3093854889,
+     2432697608,
+     3944087839,
+     2051616772,
+     1426063233,
+     1795751967,
+     446633952
+    ],
+    [
+     3091220137,
+     1795751967,
+     1409286304,
+     1895827158,
+     1426063233,
+     3107980905,
+     1895842111,
+     446633952
+    ]
+   ],
+   [
+    577040,
+    [
+     1895827487,
+     1384120360,
+     1518863624,
+     1895826463,
+     445121505
+    ],
+    [
+     1895826463,
+     1520370664,
+     1358956553,
+     1895826751,
+     1518896385
+    ]
+   ],
+   [
+    605916,
+    [
+     1895827487,
+     1384120360,
+     1518863624,
+     1895826463,
+     445121505
+    ],
+    [
+     1895826463,
+     1520370664,
+     1358956553,
+     1895826751,
+     1518896385
+    ]
+   ]
+  ]
+ },
+ "ownership": "root:wheel; login.uid is decimal target console uid followed by LF; symlink modes are OS-managed",
+ "packaging_source_sha256": {
+  "packaging/INSTALL.txt": "2084f1b59c8742fd66133c017bc3dbd901bb4036b2971a086498ef358749f2ff",
+  "packaging/build.py": "4146a5849e6bb2aae6b536d3ecf2b9cc6df653f6b7a2d148ef321b9783b78aa0",
+  "packaging/mixer.rb": "b054a4fb6cbff6c39178fea2ae87c731f50cf646469863c2d5c2e6f5aeeb895a",
+  "packaging/postinstall": "634c70e4b615450b5b4916d59ef2fde84e6bece0ba25990a14bfe1ac4ad4a666",
+  "packaging/release.rb": "f85159c47af74418595ae69a91357efd5c9dde957220d6e063bbcc4032779af4",
+  "packaging/validate.py": "78b6d3de9aa96fb0c130912942b5d4e8ce509c036607178e87e45c3daf5db849",
+  "research/stage_twin_mixer.py": "1e59fc0e9e48d38fb2725e8774d4f1ae12606e63b9f252b797492da915dc5011",
+  "startup/boot.c": "56b9e7e8ff797c03c0bfa8021202c65b4b20554857ad04af31fa3ad17ecdeba6",
+  "startup/local.research.ApolloUSBBoot.plist": "e4769088c7138e50bd52cbd5202fd16faf4a5aeb24bd933ef11316093aa33506",
+  "startup/plan.py": "deed00aa054782726a4d3a9e3f1c272240a7e29a1899e2b43412119f46cb47c6",
+  "system_inventory.c": "238cffc44b749639c25696fd42c676c71a9fe1fc40416e271aaed502b20952c8",
+  "usb_device.c": "fde05c2d26afbc443a8cb5295e020805a5af9a21d9652e6467b54a2d43ee55bf",
+  "usb_device.h": "5796048ed1c89b3762a8c76f9d679445b29628ee2980a5877c100395e68461f0",
+  "usb_registry.c": "fe6434869918f519c1c7e7edcfc16974cb6e3a1d2e55be5f5434b8ed1bcdbf8d",
+  "usb_registry.h": "a4cc9bebef9abb022ad89b8d07e3548066c07a0f0bab7c89393aba9b371e7dad"
+ },
+ "permissions": {
+  "/Library/Application Support/ApolloUSBResearch": {
+   ".": 493,
+   "Startup": 493,
+   "Startup/Firmware": 493,
+   "Startup/Firmware/ApolloTwin.bin": 384,
+   "Startup/Firmware/Satellite.bin": 384,
+   "Startup/apollo-usb-boot": 493,
+   "Startup/loader.lock": 420,
+   "UA Mixer Engine.app": 493,
+   "UA Mixer Engine.app/Contents": 493,
+   "UA Mixer Engine.app/Contents/Info.plist": 420,
+   "UA Mixer Engine.app/Contents/MacOS": 493,
+   "UA Mixer Engine.app/Contents/MacOS/UA Mixer Engine": 493,
+   "UA Mixer Engine.app/Contents/PkgInfo": 420,
+   "UA Mixer Engine.app/Contents/Resources": 493,
+   "UA Mixer Engine.app/Contents/Resources/40-80 Hz pink noise @ -20 dBFS.wav": 420,
+   "UA Mixer Engine.app/Contents/Resources/500-2500 Hz pink noise @ -20 dBFS.wav": 420,
+   "UA Mixer Engine.app/Contents/Resources/Assets.car": 420,
+   "UA Mixer Engine.app/Contents/Resources/Localization": 493,
+   "UA Mixer Engine.app/Contents/Resources/Localization/deu.strings": 420,
+   "UA Mixer Engine.app/Contents/Resources/Localization/jpn.strings": 420,
+   "UA Mixer Engine.app/Contents/Resources/Localization/zhs.strings": 420,
+   "UA Mixer Engine.app/Contents/Resources/Localization/zht.strings": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/aux_blank_panel.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/aux_blank_panel_grate.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/aux_divider.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav_left@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav_right@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_fader_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_overview_bottom_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_overview_middle_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_overview_top_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/chan_view_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d1.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d2.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d3.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_d4.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/device_color_offline.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_flex_ref_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_monitor_knob_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_monitor_meter_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_input_bg_a@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_input_bg_b@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_a@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_b@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_c@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_send_bg_a@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_overview_send_bg_b@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_scenes@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_sml@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_sr_ref_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/display_view_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/divider_hor_popover_header@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/divider_horizontal@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/fader_level_ref_dark.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/fader_level_ref_light.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/file_menu_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/file_menu_popup_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/header_divider_line@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/header_scenes@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_16@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_16mkII@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_8@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_8p@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_solo@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x16@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x16d@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x4@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x6@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x8@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x8p@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_arrow@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_monitor_speaker@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_realtime_rack@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_resize.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_satellite_fw@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_satellite_tb@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_talkback_microphone@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_twin@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_twin_mk2@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/icon_twin_x@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_display_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_popup_icon.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/info_separator.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_green@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_orange@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/knob_focus_yellow@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/meterbridge_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/meterbridge_display_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/meterbridge_highlight.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_PO_knob_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_calibration_PO_knob_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_calibration_trim_area_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/monitor_surround_grid.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/plugin_header@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_content_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_content_list_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_header@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/popover_mid_content_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/rename_field@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/scrollbar_horizontal@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/scrollbar_vertical@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg_bottom@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg_mid@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_bg_top@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_content_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_header_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_separator_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/section_tall_header_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_a1@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_a2@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c1@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c2@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c3@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_c4@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_chan_a1@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_chan_a2@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/send_color_disabled@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/sends_popover_content_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_A_name_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_B_name_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_C_name_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/setting_core_D_name_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_A_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_A_options_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_B_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_B_options_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_C_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_C_options_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_D_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_D_options_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_None_options_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/settings_new_device_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_bumper@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_hor_separator@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/talkback_color_chan@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/talkback_fader_popover_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/titlebar.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Backgrounds/ua_logo@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_L@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_L_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_R@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_R_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/btn_on_blu@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/calibrate_test_mode_auto.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/calibrate_test_mode_manual.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/chan_name_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/hide_button.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/hpf_switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_down@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_left@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_right@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_arrow_up@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_aux_arrow@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_channel_strip@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_close@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_popup@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_power@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_btn_remove@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_copy_switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_down_switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_insert_preset_popover@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_inserts_channelpresets_popover_arrow_left@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_isolate@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_list_reveal@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_list_reveal_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_menu_arrow@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_speaker@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker_mute.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker_solo.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_open_window@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_open_window_small@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_popover_arrow_left@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_popover_arrow_right@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_power_switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_preset.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_remove_switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/icon_up_switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_hiz_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_hiz_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_line_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_line_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_line_on_pga_bypass@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_mic_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/input_mic_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/line_view_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/line_view_om@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/meterbridge_next_channel@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/meterbridge_previous_channel@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_LED_blink.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_mute_off.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_solo_off.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_48_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_48_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_hiz_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_hpf_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_hpf_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_line_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_line_pga_bypass@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_mic_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_pad_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_pad_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_phase_off@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/overview_input_phase_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_3_4@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_a1@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_a2@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c1@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c2@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c3@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_c4@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_label_hp@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_mute_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_mute_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_tb_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/send_meter_tb_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_A_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_B_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_C_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_D_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_IO_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_IO_cascade_on_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/setting_core_cascade_on_overlay@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/show_fader_cr_label_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_blu@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_yel@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_yel_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_yel@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_yel_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_lrg_yel@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_red@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/switch_yel@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/titlebar_close.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/titlebar_max.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/titlebar_min.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_mon@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_overview_mon@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_overview_rec@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Buttons/uad_rec@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/fader_cap@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/fader_track@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/send_meter_fader@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/send_overview_fader_track@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/slider_dsp_span_3p.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Faders/slider_dsp_span_5p.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/add_insert_med_icon.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/add_insert_sml_icon.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_med_plus.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_sml_bypassed.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_sml_disabled.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Inserts/insert_block_sml_plus.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_grn.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_org.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_overview_grn.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_overview_org.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_overview_yel.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_input_yel.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_amber@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_amber_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_green@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_green_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_red@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_red_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_yellow@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_monitor_yellow_dim@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_silk@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_sml@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_sml_blk_silk@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_pan_sml_wht_silk@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_vol_sml_blk_silk@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Knobs/knob_vol_sml_wht_silk@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/LookAndFeel.txt": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters": 493,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/chan_fader_meter_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_L_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_L_clip_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_L_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_R_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_R_clip_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_channel_R_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_C_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_C_clip_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_C_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_L_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_L_clip_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_L_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_R_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_R_clip_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_R_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_clip.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_monitor_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_mono_channel_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_mono_channel_clip.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meter_mono_channel_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_clip@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_clip@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_bg@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_clip@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/meterbridge_meter_on@2x.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_R_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_bg.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_clip.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/send_meter_on.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/signal_present.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/LookAndFeel/Meters/signal_present_clip.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/MissingImage.png": 420,
+   "UA Mixer Engine.app/Contents/Resources/UADConsoleAppIcon.icns": 493,
+   "UA Mixer Engine.app/Contents/Resources/UADConsoleSessionIcon.icns": 493,
+   "UA Mixer Engine.app/Contents/_CodeSignature": 493,
+   "UA Mixer Engine.app/Contents/_CodeSignature/CodeResources": 420,
+   "login.uid": 420,
+   "mixer.rb": 420,
+   "system-inventory": 493
+  },
+  "/Library/Extensions/UAD2System.kext": {
+   ".": 493,
+   "Contents": 493,
+   "Contents/Info.plist": 420,
+   "Contents/MacOS": 493,
+   "Contents/MacOS/UAD2System": 493,
+   "Contents/Resources": 493,
+   "Contents/Resources/LegacyInfo.plist": 420,
+   "Contents/Resources/__Pace_Eden": 493,
+   "Contents/Resources/__Pace_Eden/Signatures": 493,
+   "Contents/_CodeSignature": 493,
+   "Contents/_CodeSignature/CodeResources": 420,
+   "Contents/__Pace_Eden.bundle": 493,
+   "Contents/__Pace_Eden.bundle/Contents": 493,
+   "Contents/__Pace_Eden.bundle/Contents/Info.plist": 420,
+   "Contents/__Pace_Eden.bundle/Contents/MacOS": 493,
+   "Contents/__Pace_Eden.bundle/Contents/MacOS/__Pace_Eden": 493,
+   "Contents/__Pace_Eden.bundle/Contents/Resources": 493,
+   "Contents/__Pace_Eden.bundle/Contents/Resources/Signatures": 493,
+   "Contents/__Pace_Eden.bundle/Contents/Resources/Signatures/codesign.dsig": 420,
+   "Contents/__Pace_Eden.bundle/Contents/_CodeSignature": 493,
+   "Contents/__Pace_Eden.bundle/Contents/_CodeSignature/CodeResources": 420
+  },
+  "/Library/Extensions/UADUSBProvider.kext": {
+   ".": 493,
+   "Contents": 493,
+   "Contents/Info.plist": 420,
+   "Contents/MacOS": 493,
+   "Contents/MacOS/UADUSBProvider": 493,
+   "Contents/_CodeSignature": 493,
+   "Contents/_CodeSignature/CodeResources": 420
+  },
+  "/Library/LaunchAgents/local.research.UADTwinMixer.plist": {
+   ".": 420
+  },
+  "/Library/LaunchDaemons/local.research.ApolloUSBBoot.plist": {
+   ".": 420
+  }
+ },
+ "postinstall_sha256": "634c70e4b615450b5b4916d59ef2fde84e6bece0ba25990a14bfe1ac4ad4a666",
+ "prerequisites": {
+  "/Applications/Universal Audio/UAD Console.app/Contents/Helpers/UA Mixer Helper.app/Contents/MacOS/UA Mixer Helper": "74e458a107f7eabaab5f3ed8a1659d10ad49a0655aaeacef2c5b7b8f74c52eb7",
+  "/Applications/Universal Audio/UAD Console.app/Contents/MacOS/UAD Console": "784dc6f3fd9149d3e85094a4eee6aacace66920f1e9784fda36942f60ea58190",
+  "/Applications/Universal Audio/UAD Meter & Control Panel.app/Contents/MacOS/UAD Meter & Control Panel": "cda419463939693f0fc936850f8ade69a13e147c71d7a08e53fc91f204484a85",
+  "/Library/Application Support/Universal Audio/boot/UAD2KextLoader.app/Contents/MacOS/UAD2KextLoader": "5c170876083715576e503ff601de0be2453ec58543fb520dafa3787683899569",
+  "/Library/Frameworks/UAD-2 Crash Reporting Support.framework/Versions/A/UAD-2 Crash Reporting Support": "d50e66e2e991762c41760d24653bb6bc41226a37db4c0a596ec3605496e7cfd6",
+  "/Library/Frameworks/UAD-2 GUI Support.framework/Versions/A/UAD-2 GUI Support": "4e907ef157c9ae57eceb4a19f77a3c9a142d84ba86f6617b7d2ce851c40b99e2",
+  "/Library/Frameworks/UAD-2 Logging Support.framework/Versions/A/UAD-2 Logging Support": "366e275e4ef4a5cc50a5da3ee81ab7edb489ac3279fff07fd93ed80bad19888c",
+  "/Library/Frameworks/UAD-2 Plugin Support.framework/Versions/A/UAD-2 Plugin Support": "edcce3b1012b507c8052ed62e6855a9d1cb34055015fbbd8abb95364d660bd24",
+  "/Library/Frameworks/UAD-2 SDK Support.framework/Versions/A/UAD-2 SDK Support": "43724da35d925d423b5083b35bbd68a2b7c16fa0f513d7b742340a7b83c09c52",
+  "/Library/LaunchAgents/com.uaudio.ua_mixer_engine.plist": "88ed062d61f99b741a11855397c470b4291c2d140a9b9199a986703f945962bc",
+  "/Library/LaunchAgents/com.uaudio.uad-meter.plist": "a8b909b19675d1a03cdbae8d402e7b52377b95b00a257a7a71ff1e15c574de0d",
+  "/Library/LaunchDaemons/com.uaudio.UAD2KextLoader.plist": "e6ff63f224729d1fa8c768c8413c87ab860de9a8634b3f896ca7dfcfa3967a1a"
+ },
+ "provider_archive_sha256": "dc67a8edf1e4a19fc488e110c4c5456692cbd0d9e39a6327c73fff6d5fdea2f8",
+ "provider_source": "c4b3315a98d0384997fc0974b6f69053b40abf6c",
+ "provider_uuid": "94C5F6BF-7664-3D49-BCC7-38601A66531E",
+ "signed_prerequisites": [
+  "/Applications/Universal Audio/UAD Console.app",
+  "/Applications/Universal Audio/UAD Meter & Control Panel.app",
+  "/Library/Frameworks/UAD-2 Crash Reporting Support.framework",
+  "/Library/Frameworks/UAD-2 GUI Support.framework",
+  "/Library/Frameworks/UAD-2 Logging Support.framework",
+  "/Library/Frameworks/UAD-2 Plugin Support.framework",
+  "/Library/Frameworks/UAD-2 SDK Support.framework",
+  "/Library/Application Support/Universal Audio/boot/UAD2KextLoader.app"
+ ],
+ "signed_results": [
+  "/Library/Extensions/UAD2System.kext",
+  "/Library/Extensions/UADUSBProvider.kext",
+  "/Library/Application Support/ApolloUSBResearch/UA Mixer Engine.app",
+  "/Library/Application Support/ApolloUSBResearch/system-inventory",
+  "/Library/Application Support/ApolloUSBResearch/Startup/apollo-usb-boot"
+ ],
+ "sources": {
+  "driver": {
+   ".": [
+    "d"
+   ],
+   "Contents": [
+    "d"
+   ],
+   "Contents/Info.plist": [
+    "f",
+    "9b2e4bbed8fe88e68ef27da03194a42c32b5b1b3052ad710c6b9d8a8edafaab9"
+   ],
+   "Contents/MacOS": [
+    "d"
+   ],
+   "Contents/MacOS/UAD2System": [
+    "f",
+    "6119924181ced4febd32ef93c724951e4000386e52ac54ddc3564be0339b7864"
+   ],
+   "Contents/Resources": [
+    "d"
+   ],
+   "Contents/Resources/LegacyInfo.plist": [
+    "f",
+    "ef62787fe7fd1d73719e8696d9ae4f6ca8b3f0f80e91555450107546768decdb"
+   ],
+   "Contents/Resources/__Pace_Eden": [
+    "d"
+   ],
+   "Contents/Resources/__Pace_Eden/Signatures": [
+    "d"
+   ],
+   "Contents/Resources/__Pace_Eden/Signatures/codesign.dsig": [
+    "l",
+    "../../../__Pace_Eden.bundle/Contents/Resources/Signatures/codesign.dsig"
+   ],
+   "Contents/_CodeSignature": [
+    "d"
+   ],
+   "Contents/_CodeSignature/CodeResources": [
+    "f",
+    "327c1e99350e76eb0ee2040e18bb88d2b0e8d39a2b55b732016270b39f513ed0"
+   ],
+   "Contents/__Pace_Eden.bundle": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Info.plist": [
+    "f",
+    "1e95e6931c1b5cdef8da480b0d0ade3e4422321cfb5bac7763865023ffe32cfe"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/MacOS": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/MacOS/__Pace_Eden": [
+    "f",
+    "1216e7e829cfa3560c4ca585f1f24f1efadb9fc4a2977a72f1db6678744c06b4"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Resources": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Resources/Signatures": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/Resources/Signatures/codesign.dsig": [
+    "f",
+    "8ae6293689efe7d03aabaadd632582bd4162237772ff4eab0e99f47e252dd838"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/_CodeSignature": [
+    "d"
+   ],
+   "Contents/__Pace_Eden.bundle/Contents/_CodeSignature/CodeResources": [
+    "f",
+    "3c2ad35539327f11e96d3784c7a3dc7b189687f41d2045936edc58e9af320c50"
+   ]
+  },
+  "engine": {
+   ".": [
+    "d"
+   ],
+   "Contents": [
+    "d"
+   ],
+   "Contents/Info.plist": [
+    "f",
+    "caaf9cac99d7d7871cbe93c561989751abbdc2e2eb67c567b4b86b6b203c2cbb"
+   ],
+   "Contents/MacOS": [
+    "d"
+   ],
+   "Contents/MacOS/UA Mixer Engine": [
+    "f",
+    "8452b6066fe8c03592ba088fc08ca07333b88477a419f2fbb9b24bd108f5586a"
+   ],
+   "Contents/PkgInfo": [
+    "f",
+    "1003c1d19214f3e4f0829d928083c695e64a9caf75d6690f03bd613cbb4382ef"
+   ],
+   "Contents/Resources": [
+    "d"
+   ],
+   "Contents/Resources/40-80 Hz pink noise @ -20 dBFS.wav": [
+    "f",
+    "8a910bc2800218af73104e052b969c6bca3032aba7d3688e872941851f8a3c24"
+   ],
+   "Contents/Resources/500-2500 Hz pink noise @ -20 dBFS.wav": [
+    "f",
+    "a9b65c8715f4ac0d3e2a821e6242c4f3e6b1f0761337fb15a29f3dbf29a8a12c"
+   ],
+   "Contents/Resources/Assets.car": [
+    "f",
+    "eee37660e5d6908fbf03c2a774ceac80f1cf984e15336b964b7f1b8f35cfc752"
+   ],
+   "Contents/Resources/Localization": [
+    "d"
+   ],
+   "Contents/Resources/Localization/deu.strings": [
+    "f",
+    "b985084f65fe0e75f8065d2474cd724979bb554267cf2e573ee546d0ad2cd9d3"
+   ],
+   "Contents/Resources/Localization/jpn.strings": [
+    "f",
+    "c2e64034ce7e5b734ea3455fc7ccf03b42f58edc9d1895f5a7d4c1a53219a3c9"
+   ],
+   "Contents/Resources/Localization/zhs.strings": [
+    "f",
+    "a0b375b0aa5031ce7dd5d859867ac0abc646fb30f7bf316ebfd610f67a56dae5"
+   ],
+   "Contents/Resources/Localization/zht.strings": [
+    "f",
+    "9995070d2d3da97062fa45b0e5c7365aba64e020a7740ad3844aa26d5eb8e4ac"
+   ],
+   "Contents/Resources/LookAndFeel": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/aux_blank_panel.png": [
+    "f",
+    "bcb0d5e20784f9c4b7b3abbab54efe819d4c02784dfac5a7f20b4a53080643e7"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/aux_blank_panel_grate.png": [
+    "f",
+    "d7c2e056f26560ae67599fcf8905087c44b8d05e3320b308f5d49ecab8569396"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/aux_divider.png": [
+    "f",
+    "546fc6425bb86544dc6d7a4154660cac536efcbd4dcffe41811643ff974629e2"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav@2x.png": [
+    "f",
+    "c929c36e8a7372f481bce4a16f83bb8996d51d7b817095bf81e7a7a942f49ed0"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav_left@2x.png": [
+    "f",
+    "f5e4d8b578e2db3ee41a2733a66863ae2cde5a84f0d38740dc037cdc54e459f1"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/bg_monitor_nav_right@2x.png": [
+    "f",
+    "35cf62bcb7ba356d7ff700d367641bf422f442a52d711f9fd177ada4d049094b"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/chan_fader_bg@2x.png": [
+    "f",
+    "4119e9f34213ecd044bfed12fe0fe64bc58141cddf5754907d3161ddf3a46d8e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/chan_overview_bottom_bg@2x.png": [
+    "f",
+    "0545ce1827509663a96bb1ecdf55dc7c74ada50ffa25299854505a6c0b86ddc8"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/chan_overview_middle_bg@2x.png": [
+    "f",
+    "32e46201dde3cb8c43a289dc0ecfaa586b4f3711ea8e46c34a7a041281e3b8b4"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/chan_overview_top_bg@2x.png": [
+    "f",
+    "e2315ce59a0e82db57cd3a551cf7104b37afbd70ffd91541d4b28642e47c09c1"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/chan_view_bg@2x.png": [
+    "f",
+    "2467b304716a36bd7f2be50bb487c0ee10ad70cae446422ce84ad3452fa456e3"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/device_color_d1.png": [
+    "f",
+    "ff5b070609376a98a2ae93e80d65074119412be5ed5ddc7c598214421ed43f0f"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/device_color_d2.png": [
+    "f",
+    "bfeb170610f359f8d13638d3986b94838f19fad7cb66e365a048ae70a068222f"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/device_color_d3.png": [
+    "f",
+    "93b3dfa90617dd39a03e385f4dd49959d99d1f42787509c12f0a780f9f15b6e8"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/device_color_d4.png": [
+    "f",
+    "28360b2b67eedea872c27e9d4ea5ad067260d0ddf5d01a67b4674a8520ad3f50"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/device_color_offline.png": [
+    "f",
+    "5711faac89341272b31c7143c9e4a42ac79389edc4a3efce196b2b06a3928f26"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_flex_ref_bg@2x.png": [
+    "f",
+    "22c03ea5b6280f24413901a4534f9ebe54ba7669d90034c974e0f16baf013dd1"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_monitor_knob_bg@2x.png": [
+    "f",
+    "833216f6270c6d2b16e90625426a3d8849328976f32ad10588dd3644686783aa"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_monitor_meter_bg@2x.png": [
+    "f",
+    "71ff6093f05dc4c3886e92439ac79c4cd6b895f383e46362ab681eebd5b7a92b"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_input_bg_a@2x.png": [
+    "f",
+    "2d27e183e6368ec8eaf1faa299d24754558987c8b6cfc1be56063a51c55b5d05"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_input_bg_b@2x.png": [
+    "f",
+    "1da327a542abba092ef195330a3f505d260f8a3aa027ef8e5a1dd549a452c76d"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_a@2x.png": [
+    "f",
+    "ed6d67d7221c9e30eadc7ec1c04f691e938eac7cc9a5683b5f7ddfcdaa156dbb"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_b@2x.png": [
+    "f",
+    "3d804dabd837d59674056a604234c330bd1853c388557eb824e4944663866bbb"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_insert_bg_c@2x.png": [
+    "f",
+    "be97d421635589ed7d92d16f00b90bbd805aa3f26b560a46fd377a5afe2831d1"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_send_bg_a@2x.png": [
+    "f",
+    "563bf4c90b1335978f7beba2fe550e0578f32ee153b3e485fe713b2b48944f91"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_overview_send_bg_b@2x.png": [
+    "f",
+    "4318f732a1833facbe6590b74b1647c5c8764bf67041c836afe507b9b2a3dda5"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_scenes@2x.png": [
+    "f",
+    "717ab8d90cdccba3dd9ce5587acde808d6871eb7c9e5193fef9e24f83481bc37"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_sml@2x.png": [
+    "f",
+    "b73a689178424706cbdd64c26c51e6124fc87ec88267ec641e1a073fa3803baa"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_sr_ref_bg@2x.png": [
+    "f",
+    "369e40406980c6f79c2a00238d132696ff92b6549deb82ff09ff41100b5ec4d9"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/display_view_bg@2x.png": [
+    "f",
+    "23253d742091860dc98e8c9f7280000d0126d9ea932ac1b525bb4824e52eb886"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/divider_hor_popover_header@2x.png": [
+    "f",
+    "5a0eca040d61c1ecb7133f349b8eaba35932db2b1704c15412f75ea516aad66c"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/divider_horizontal@2x.png": [
+    "f",
+    "b8e61988e75f407542f6c40929aaa71664b68912439ff09b0d1e74b3041f6d22"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/fader_level_ref_dark.png": [
+    "f",
+    "97e457a90a7300b63a6ab7b52b4b0365bcf322e26a0c20888099f5e29a7a8235"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/fader_level_ref_light.png": [
+    "f",
+    "1ed9cc12ea0fcc8d4f008551a1b6c86e79ed4c8ee8ee8e943e4f04e8533dc0ff"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/file_menu_bg@2x.png": [
+    "f",
+    "d96b5fdcc994bc5c5231c239e0813526dc9a9f31a8335e7bf34a8a44b50d1ee3"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/file_menu_popup_bg@2x.png": [
+    "f",
+    "48677aca3679593874c4fa7b51819fb28d1a38206360fd856b11c83aee72e56f"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/header_divider_line@2x.png": [
+    "f",
+    "ba7c54d0f0b8590616579c90ed9a9f5a57de727e4798cd81e29a47df8d5e3a87"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/header_scenes@2x.png": [
+    "f",
+    "ed1391b7c9fa506443b50088271f42e7a73d29719b24fe0178dee08d3e37d65f"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo@2x.png": [
+    "f",
+    "bd7e33fcbe5b32e55c75ec31aae8895c6751a810c85f00bc0a3c6ff56e2b6311"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_16@2x.png": [
+    "f",
+    "09240d0805236ff00bd872dd9bd436fb498603f080764deb0799be6bf796c972"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_16mkII@2x.png": [
+    "f",
+    "bfdb862f9d65d2f86d7b50448bd577d5d58686cdb08abead2e868567bbb4f3ce"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_8@2x.png": [
+    "f",
+    "bf0bb535ecbddeade2094ddc992f8f5920fd3b6f3b2f1b71f5f6c17da1224331"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_8p@2x.png": [
+    "f",
+    "8e3e64c37dec4ef904f3120ad0ada46d7225d3a3aeeb3c647ff8a6506942c143"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_solo@2x.png": [
+    "f",
+    "05228466677e11adc52fc13c7efbcfb2c8f1b1cef3b30ee406f23414999f4949"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x16@2x.png": [
+    "f",
+    "737a8257fe1dbf4173deecdff4045d3e8f77270636227da5edcf67d78be8a816"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x16d@2x.png": [
+    "f",
+    "737a8257fe1dbf4173deecdff4045d3e8f77270636227da5edcf67d78be8a816"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x4@2x.png": [
+    "f",
+    "f5f6b9248205a5ffcecfe0818f7a26a145578b9baf60e3dee442bfc09fb7987e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x6@2x.png": [
+    "f",
+    "31d1a4d8afd2200e8331976d349ff05bed3c4694af6cfed67e8b0cd07fa1d87b"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x8@2x.png": [
+    "f",
+    "2d4d80a1dff84a4a5ce6b39f223f9ac0741a83badb200ceebf44c64b29cf6c68"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_apollo_x8p@2x.png": [
+    "f",
+    "1602911657809ff71522b27313838376d721a5f5ef48ab0b76b79477ca77bd8e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_arrow@2x.png": [
+    "f",
+    "1bc89ef0bca140664a3a13a7b672b09f6214ce67b537d9b986c25a7f6672bd1d"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_monitor_speaker@2x.png": [
+    "f",
+    "df403d394ac4c09d64031624b25d8ef92f4e807a9db1ae8c67cb5b4a8a7d46db"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_realtime_rack@2x.png": [
+    "f",
+    "0c1e3ac438b7f6a42340f508accf12ac1ee02aff7b02e3db4b6e99659f6732ed"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_resize.png": [
+    "f",
+    "0bbcdc0e548c087acb9b12c95cae59e36db8ba6828b75692414a39c3acc11424"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_satellite_fw@2x.png": [
+    "f",
+    "1c0558195a62dae1f7f8513274850d4828079440fdde58c7a5a6f55b42d12484"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_satellite_tb@2x.png": [
+    "f",
+    "9bd2cd4a7cb132d8fa70b33a6e5a841625477ccfd679ae81ff90ca81295b1743"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_talkback_microphone@2x.png": [
+    "f",
+    "47bf2378e8594cf54754c4142e5e52aaa9762fae8551ba9d7d1f3ccade0d9d8e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_twin@2x.png": [
+    "f",
+    "e0ee51bf30ab4fb172a1535fae135b39b6909a1444562004b5b990a05c6baf28"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_twin_mk2@2x.png": [
+    "f",
+    "261274d079947dc3895043f86314ee1102992ebda45a1f344ed4a730a655be5e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/icon_twin_x@2x.png": [
+    "f",
+    "54e527b3241286cbde9e99feeebe27f2c926538deef3d3803cc607174a831455"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/info_bg.png": [
+    "f",
+    "cd713454a1e6214c96000a7bd5c29b67087e0f220ba640ea7d350d4407445701"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/info_display_bg.png": [
+    "f",
+    "2db797a0349bc6201dd39be6e53722ae0871292c9f80988f95c7c1eed6f39399"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/info_popup_icon.png": [
+    "f",
+    "4d3c3f8197c7d3c4c194d825792381e864c94f8264a284d4327352d100555779"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/info_separator.png": [
+    "f",
+    "13b5ca35c42f478bb97b5d3b6f0c6af3cb35b64e120225e4cd408aa7bc4686f2"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/knob_focus_green@2x.png": [
+    "f",
+    "08539cc2f9a6664b1d379551530437890cae28ceabb091b432788ea777ce6416"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/knob_focus_off@2x.png": [
+    "f",
+    "c4b577077b8f97eefa873ef885c60fa970ff829bacb2ce155a1c75674c1a6b1c"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/knob_focus_orange@2x.png": [
+    "f",
+    "2b9737afc1f1f07bd6a21ddec9dd1e1bd57ba524722bdb79fe8cbb66a6d1cfad"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/knob_focus_yellow@2x.png": [
+    "f",
+    "190d40073be27a59eba5b61e4ef44115d1250f86e25dc9ac37299de45029dc81"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/meterbridge_bg.png": [
+    "f",
+    "12301f4e499a49d2978e19d5e6029b41dba4fe83c6e208d15c9ae2d2d57a8f15"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/meterbridge_display_bg.png": [
+    "f",
+    "576097f283877b78349bdb8378d659392c2221e5260f6d57a1b8fc72b280946c"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/meterbridge_highlight.png": [
+    "f",
+    "4be6668ae6d3683864e9b851a5b2684442bf46b7993ec2cc570ea91533bcbbd3"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/monitor_PO_knob_bg.png": [
+    "f",
+    "ac56321399ecec76784a7a9f5070d319f6ddc4488ae2bfed729cb2db92da78d9"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/monitor_calibration_PO_knob_bg.png": [
+    "f",
+    "784adfb3501df71522e9faf3413e605d4200cdb1f2ac9ea5240f88b699c80931"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/monitor_calibration_trim_area_bg@2x.png": [
+    "f",
+    "43bbce24cf198a5ee3f8e3ee120afbedec0742c6a9e10aefb9b5e95860ced378"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/monitor_surround_grid.png": [
+    "f",
+    "4a5c701b5539cacb1cd0e2978e72ba49eeacf5dc72845ffc7a0d5d11470ac55f"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/plugin_header@2x.png": [
+    "f",
+    "6bf5074b4ffb2c7be28c8f27086e67048b592ba144ae0dccb75901c4ac78ee9e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/popover_content_bg@2x.png": [
+    "f",
+    "d519e332e3b857b5c192da9fe05cb2d06d07a4125881fb3111761ee66d58a751"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/popover_content_list_bg@2x.png": [
+    "f",
+    "b8a5c939bc3c114769604f0aaf29639a16a726236a265dcd8dfd8c3d85857ba7"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/popover_header@2x.png": [
+    "f",
+    "b50e0754480bb861c1280ec029c4cbbfee0bcfa681e9ce2b7739f81de85c25fa"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/popover_mid_content_bg@2x.png": [
+    "f",
+    "6a3991598251bc817019861668ce80b1b53884f7f2d89257063eb9f35e42022a"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/rename_field@2x.png": [
+    "f",
+    "9d805b46e21ca1c3e943f862edbb4157d3ea824749e389c47f64b6b27bbc8674"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/scrollbar_horizontal@2x.png": [
+    "f",
+    "cd77adc27232edeb1359fc4572f97ac4145ef509d86f43cfe31ed256902f5531"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/scrollbar_vertical@2x.png": [
+    "f",
+    "2d94c6600657b94f011f65cc2cebea07a147c1feff01c9e51e667e69771ac246"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_bg@2x.png": [
+    "f",
+    "1f0ee01de7bf8101a9477352aba9b596278e66114fd47cf37229f38293532593"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_bg_bottom@2x.png": [
+    "f",
+    "3ab2b74692852b52e6924ac3d8d0f7500ca905727bd0197fcd8c20918dd41771"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_bg_mid@2x.png": [
+    "f",
+    "8d7f6161d5e734a54a1d57315ad9db49cce657da937134d350b5cd319d63b110"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_bg_top@2x.png": [
+    "f",
+    "ae10878b1444d8dd47d1b08b1566607882df1ac3337405adb5d10b5e4b583879"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_content_bg@2x.png": [
+    "f",
+    "3b598dd28ae6b9f492ae797d1edaf091e7ade67f8959555b840c6febf81dd2b5"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_header_bg@2x.png": [
+    "f",
+    "01379e8ea22a8ba6c2600f725f6f342f486a9027e6cdbe6beaae284304c8c26a"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_separator_bg@2x.png": [
+    "f",
+    "f645578be51cc930ad563cc52340d0257bff6ad92afd89d6968e0dbf8d64ee38"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/section_tall_header_bg@2x.png": [
+    "f",
+    "886fdcc22e3b5fa62116f93e42d88915c5f57e4581e85cab22a174b20759a6f0"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_a1@2x.png": [
+    "f",
+    "2e1d0d92b066cd6ed01cff4702bcd79d8cdb90a2994aa78b8dd1ffdf4cdf2db6"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_a2@2x.png": [
+    "f",
+    "066fbc29ee9f2c0565a89e2a083b24f5871b60bb01340fc0e87dedd92548a178"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_c1@2x.png": [
+    "f",
+    "ba69bde83933888ba603510350d9937b52bf98d3ad9a4b720f0c32011410e826"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_c2@2x.png": [
+    "f",
+    "76ce639aeda8acf3b2dc3044fd5e8446b654b421ddc3012170749d0578937d81"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_c3@2x.png": [
+    "f",
+    "8d5214ad44912fdcbf1c512f12bab5e5739c379019ff04865279344d20896975"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_c4@2x.png": [
+    "f",
+    "a63897d1593b1d361e384d831aadcada35a60021709e128bfd0e1b70fac86327"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_chan_a1@2x.png": [
+    "f",
+    "b94d89cdb3d15c660b6730edcf2909489a9a31932a0a51d57105e6f3b652ed66"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_chan_a2@2x.png": [
+    "f",
+    "cd891e9126c418e1704a38243ec7db5c5e14f9360f453bd0515bb3255ba5603a"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/send_color_disabled@2x.png": [
+    "f",
+    "dc7b73a97151d18b6dd3502170a317b9cb617866adc5c47b375c58b7446fb0e1"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/sends_popover_content_bg@2x.png": [
+    "f",
+    "4a288803a544297af8f5189e6acd827b09ba692e08735ed5275c79f8a026f8cf"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/setting_core_A_name_bg@2x.png": [
+    "f",
+    "a44189cfd6a2a2f1f830ee4845a97fdf1b986f262d2f90a5a890db5d8e099f74"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/setting_core_B_name_bg@2x.png": [
+    "f",
+    "082b03cd13f47f00c8622bd19fc192b5a0ba880928fb230875633c31066eb5c0"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/setting_core_C_name_bg@2x.png": [
+    "f",
+    "34fab7b9decfd6ca908f51e1a08c5b57f4ade95d9b3be20826eaeaaa3bff329d"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/setting_core_D_name_bg@2x.png": [
+    "f",
+    "944e655cc4a72a3a9063d09ba3238b15dc1f350f28cc4af265d2d06857980248"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_A_bg@2x.png": [
+    "f",
+    "caf151f9270677efa4140de35db0ac46b338463460080100b00562301fd92f72"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_A_options_bg@2x.png": [
+    "f",
+    "656af808620f43a9399e07f180c3a3795018d8d2e25494535b03f97323f14d19"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_B_bg@2x.png": [
+    "f",
+    "ab009c9f776fe9fe9e1c6b9504c3b8050708f3e5451851b344c6efc601bc74c1"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_B_options_bg@2x.png": [
+    "f",
+    "f56c014ab87d6719c9c847bf38e250612492da584749f82ebe6ca5db250ef19a"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_C_bg@2x.png": [
+    "f",
+    "8b96d4ed27303a924b98df246abe3a98c4db348d84945266b1a8cd83dac60f1e"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_C_options_bg@2x.png": [
+    "f",
+    "74cc364fcef8c87df2de3ebd7f6643729d99700b68177fb9452beabaad31262d"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_D_bg@2x.png": [
+    "f",
+    "fd00ee81f47217a521192bde686a30862ad126d5dbf85da834ada9962a4fc1aa"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_D_options_bg@2x.png": [
+    "f",
+    "48ea7bb6b14372519127d52a2fe3b13a5c3d84ca3fba9820a07d410ddd7331e2"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_None_options_bg@2x.png": [
+    "f",
+    "9d9787028b46624c366184b90e93e8146a97899062f0985be68f12babdfb6610"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_bg@2x.png": [
+    "f",
+    "bc597d378ca36e6474be4365359570dd9294c18e4ec44a8b368e4459277f6a8a"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/settings_new_device_bg@2x.png": [
+    "f",
+    "d2a39b69e445e7b702cf5fe67759b8798ff1ecb943edd608c7242193c114cbbc"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_bg@2x.png": [
+    "f",
+    "b0a87390e67cc66e636998583925bd79d145fe07226091db87991b3b6c7ad7ff"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_bumper@2x.png": [
+    "f",
+    "2e7da6efa79af02d0a1d07a27ffde9b27eb42d9f1fb991ba41392017a79b81cb"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/show_fader_cr_hor_separator@2x.png": [
+    "f",
+    "8fc4f7ef6062695f2764c74b335bdc3c5e11cd2ab19d4a03332a79c16a024688"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/talkback_color_chan@2x.png": [
+    "f",
+    "88ae1009fb9643817356ed1444c297d8ab4e54e57c1f6d4349a10db4bf5d7ebd"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/talkback_fader_popover_bg@2x.png": [
+    "f",
+    "3e1159ac3356a299855ffb453976afd432690c3008cf05db8755cc7d16cf26b3"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/titlebar.png": [
+    "f",
+    "8deb93344835ced0e3da22a813da704870d50b46fd306403ce45cba9dedeaf89"
+   ],
+   "Contents/Resources/LookAndFeel/Backgrounds/ua_logo@2x.png": [
+    "f",
+    "853d0e107be70cc5848f2ca9009004eea77c6d47695558c02f5975946e42f8c3"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn@2x.png": [
+    "f",
+    "4e3dc389bef936324c46180dcaca41d852c08e69a55ecf92875868ba793ab31a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn_L@2x.png": [
+    "f",
+    "ff9f74200af8d764702405e19724f1f74176183fd335e97e0106c70380e39914"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn_L_on@2x.png": [
+    "f",
+    "1c561435996841b27bbd0ba145af88feff0514803532d5bbf5b1b548ea2f196a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn_R@2x.png": [
+    "f",
+    "c9bbf25e9228f0d2ed4b0a68fdd7918518c5e82b677e95bc03988b50883f1bae"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn_R_on@2x.png": [
+    "f",
+    "5214c154a28b1fcfef26855e9141c61ed217deeac7375ead7c371b8b9ab1ff08"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn_on@2x.png": [
+    "f",
+    "13e4c993d5ed865cf3a43f5234c3ef1f00bcda787160829367a2bfdf96e22a64"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/btn_on_blu@2x.png": [
+    "f",
+    "630ba594ff042a8a3fd75353d28b580e3b053b6300b1f4a1a8343a7d598071d0"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/calibrate_test_mode_auto.png": [
+    "f",
+    "7840aae9ec2594b76e575ea467680afc8320498a6f5d19d5b9a2011c415671ba"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/calibrate_test_mode_manual.png": [
+    "f",
+    "f75a413475d65aa2f3de0b0a516aae20d8cfb19b223f129b8515999fe996e1e1"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/chan_name_bg@2x.png": [
+    "f",
+    "d3791b9fbbe0cbf2f3a7ed6c4cd37d26eee2a7259793d7a9ba4ca2f520f64c6e"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/hide_button.png": [
+    "f",
+    "29365401ffc21ce21844dd834e8d4c5ce82ddf4ccc1d4d7eda82ad0a937b6b5a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/hpf_switch@2x.png": [
+    "f",
+    "a2c7292511c32fb010582884d447fd7990a160569b2c4fa32faef9c37c3a7545"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_arrow_down@2x.png": [
+    "f",
+    "57aaaf0019601547f4eb0a5bc1a2c5d89c92d8b45490e721a1112e1e787209f7"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_arrow_left@2x.png": [
+    "f",
+    "0ceb5a76700fad24a57bca4695409558555c9ae931edcd51c540182fc6fd3513"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_arrow_right@2x.png": [
+    "f",
+    "58aa69b878facff811b238c39f514f16c27b91f77814e02fc0ed8d798cd48e5c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_arrow_up@2x.png": [
+    "f",
+    "689e61fab2834bdb5f3679bb75927440fc79713c7987b8d41f6124745e02a3c8"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_aux_arrow@2x.png": [
+    "f",
+    "9311a65e4a61abce3cc8d3c0a4cbe39dca9d3f497ae998cc9712676595fb6983"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_btn_channel_strip@2x.png": [
+    "f",
+    "9f08d0ef0badeda0bc7130a6b9e91755340ba47492f1ca922f8ae5ad81beba44"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_btn_close@2x.png": [
+    "f",
+    "8e590d6afbc8590ad8248265b8318c459ef7da78d45ebfda97fee835898c2a4d"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_btn_popup@2x.png": [
+    "f",
+    "41c64601e1e2ad0ab44d7c28f906b5a4a03c151aac48df07ab8661a70986039c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_btn_power@2x.png": [
+    "f",
+    "28d91bfdb33f49b7393f5a11731c470aae12ff7c64a301eeb0abab0d314400ac"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_btn_remove@2x.png": [
+    "f",
+    "f32b7035bc24d831026a9fdb5c473c37bc3f2ec9b2524cb313a987a2d03f4a5d"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_copy_switch@2x.png": [
+    "f",
+    "fd751a91813293b0ffe0733e9a93e464a9bb6527c07e1197f606820867df87d6"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_down_switch@2x.png": [
+    "f",
+    "c84ccce54c783b7a1883272e800b3c0494365bac6d1ec92235f0f9c004992363"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_insert_preset_popover@2x.png": [
+    "f",
+    "b1969d300959869bac4138977c2fb840c1fdbd2d1cce7103cc3e4de7ee9b48f2"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_inserts_channelpresets_popover_arrow_left@2x.png": [
+    "f",
+    "ae464fddc5c538bfaae1b31e9750dc2012c3dac4f5232ea46dcd7f0d627a40df"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_isolate@2x.png": [
+    "f",
+    "54480b91f10dffe34f2af522421db0bcac6762db27d6079ed1ad9ffbb8f4fc17"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_list_reveal@2x.png": [
+    "f",
+    "2baf04fb8a05b408f55d1c6928a639908230103586650f0623d934959aee04f0"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_list_reveal_on@2x.png": [
+    "f",
+    "7dda5815c21809b7ff52cd6c62c4acb1fe3a2b0a5b9ca540750e58bdf1fa5391"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_menu_arrow@2x.png": [
+    "f",
+    "295e2744d7fa661e5e3b296e2ff7a7961524cfcfc06c973dd15334c750c46b75"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE.png": [
+    "f",
+    "526a20f6c0d54737e1f76c14a9d51d2aa4163a32d8220e9a3c126475537782a9"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE_mute.png": [
+    "f",
+    "34ccbf69eb93fca64563a0665021667d98c756314426416ba2f0bfbfb6181932"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_LFE_solo.png": [
+    "f",
+    "fd8561d9fc3f5e2467dc02e9ea731516e6832165a6fc036bc72a8e46210e4f9b"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw.png": [
+    "f",
+    "296670950f612f9c124b6ac415a6f02af690a33782101773576d2bd07c14cb07"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw_mute.png": [
+    "f",
+    "463755f5d2d0e9e9362fa72ced07ccf98d26faea59833fab1ba3eba7a4408385"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_Lw_solo.png": [
+    "f",
+    "5b417e11b633acc6b4978b66df670440de6b00f5bd09ec4f1187b3cdf7349ae2"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw.png": [
+    "f",
+    "1b0d235699f6ca2d634651a97fc66ff5c760b8cc1f90ca0f49a3e0885eaff352"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw_mute.png": [
+    "f",
+    "87335cb102e9519c67a188112c34c2ea19e30d5d0330ca07ed73d1a7470e366c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_Rw_solo.png": [
+    "f",
+    "d866610234924662e7b1c06e0616e8c06d295da642880ebdfdf29ba0cc1b922b"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C.png": [
+    "f",
+    "abc07b30631e229d1103ca7271eef35bcc387f186d7b0aa3b59e748d5414a938"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C_mute.png": [
+    "f",
+    "f02fe1a7071ce1ab121712067636c87aed10c2db1ee00e22c8424ffdcf4601e8"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_C_solo.png": [
+    "f",
+    "c1f00f51d1d614ed02a6e462cbee84c1369bea61fd1bf74a56fba03139ddf88a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L.png": [
+    "f",
+    "bd29221a52e7d02e731b957814e10bda70cb9b0ac86230037470111ea58babb4"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L_mute.png": [
+    "f",
+    "71ea2d4ae974ef58901e0efd5446bfb9f6ca0c8f0ac39cf2a4ae2e0adb0e18ee"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_L_solo.png": [
+    "f",
+    "8680b1f20bc12ee6c675c13fe73161e1c0863b4649163a1ff17c8f5c5c8def0e"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R.png": [
+    "f",
+    "775443e9f43f397e5180d9381dfc251381355e4cc030f501534477aa0b38731c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R_mute.png": [
+    "f",
+    "959441418f64101aeaa7a2343293681aee263ebf45b53890d3eb3be3f9b50234"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_bottom_R_solo.png": [
+    "f",
+    "fff42cd84af1a95e6759cece5a5fbe06ac7b2fd9f6db39b3d186edef43bf8913"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L.png": [
+    "f",
+    "9bc49225025391698e4fff6ce17c5e9dfec9f6f189b219bf53de91d8dacdd07a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L_mute.png": [
+    "f",
+    "87129e5d0393d8ea7696243d7acf51640ee43efc42d1652134164bc4f8d5489a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_L_solo.png": [
+    "f",
+    "aa4ccc95e56c13eddd0c499f5f29359131dfbbc221fc5d377e4dac738e1fcf8e"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R.png": [
+    "f",
+    "111eec73d65cbdd03b1affe85b92e8afd37b3d2a7111f0e0ac5dc147cab98bd0"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R_mute.png": [
+    "f",
+    "34b23fd9eadabf8fefda9866a450c63e71527a93444f2961acb219300d029006"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_middle_R_solo.png": [
+    "f",
+    "e0fee17d972f8f4209b98cf8169d4eb124f0d00bbc249901cfa27c2579f47545"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_speaker@2x.png": [
+    "f",
+    "df403d394ac4c09d64031624b25d8ef92f4e807a9db1ae8c67cb5b4a8a7d46db"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C.png": [
+    "f",
+    "2c4b98f50f914ea18ac11397f0838ae8b3d0ff6ad8857f5516047b3fb88dce0c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C_mute.png": [
+    "f",
+    "62d0091b8990e962ea74bcc4592b578dda15b38a39184272a938bb5dbb72ef46"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_C_solo.png": [
+    "f",
+    "098016f2b253da9a1e94e0eb362ed23ec482ad957a40ae4d054a38914bb10179"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L.png": [
+    "f",
+    "8dbc06e373ebf22b9f41662e6eab973ba76932c2416970f1c246a800e4955848"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L_mute.png": [
+    "f",
+    "5c0d83e06c98bfdfd6bbd3f9471353ea6a427a1a595952900149b4e1562b40c1"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_L_solo.png": [
+    "f",
+    "9f048a6f9540df8a86611b213b7b0c4ebb9d2fb89f5745d6cec23912cf7ac7da"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R.png": [
+    "f",
+    "32d658d9ede3e348571bf42c74eb0483667c9d4bd03b3cbd472000ae88126c9c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R_mute.png": [
+    "f",
+    "32ce0256bfbb5a195d867d86ada55ae733060303411ec9c158b166dee5f306bd"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_R_solo.png": [
+    "f",
+    "1f61d586c6db364dd96e1658d9faaca58f0fe4e06593a3766a2d45e2940c2888"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker.png": [
+    "f",
+    "b5a3b3ae3a13c6f72fbfbd992d99dfbabec1decc24046d9d0aa19ccb704a9dd9"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker_mute.png": [
+    "f",
+    "572c5391ad0b88579bd7acd88232237560af0bc774a420eff2bd5efb5de30105"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_monitor_top_speaker_solo.png": [
+    "f",
+    "ca423d4628ff34fdad741570eac10674de2a4eac21ce881e37bd7f9062823afd"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_open_window@2x.png": [
+    "f",
+    "9d8dfb5d85f5c01c3b5245a9cf1f2e3449a1eff40b43ac714b31590746fd1c5f"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_open_window_small@2x.png": [
+    "f",
+    "4a2f3d267062decc80bebd00225a3dda7cdcbbd3794badac4fe0607a0e48a852"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_popover_arrow_left@2x.png": [
+    "f",
+    "8f5c9fc89c7486adaccc8c34be0966c79fa4dee7929091fb0ccd5ce8ac55ad66"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_popover_arrow_right@2x.png": [
+    "f",
+    "0682effcec963c32e876a8370010259f4a4bb7c4de4797af4b0af5cfa479f362"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_power_switch@2x.png": [
+    "f",
+    "eca7a28ee44e3c40fa74b6ff4c78bcecc56c4fdfdfc44868fa648c0a7e7f15db"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_preset.png": [
+    "f",
+    "ba7b71b6dc03912a152119b50ca673ff98e31150d80a932e0b521ef5b1466e5a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_remove_switch@2x.png": [
+    "f",
+    "030f18daef40671756e91df863ef7fdcd1093bcb648f57bd6f5e6f9f023a7658"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/icon_up_switch@2x.png": [
+    "f",
+    "4b2bd1718c3010917665b4e621e57383f53d2971b0aa4bcd835b2bfef4ba412a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_hiz_off@2x.png": [
+    "f",
+    "ad63c350caca58b08e4d1d5bd804f383ac1410268f8a1af119c8ced4776e5d22"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_hiz_on@2x.png": [
+    "f",
+    "1aba80a73a38f6625f62166c1b1df387b9c678d342d7050b981186a2710286eb"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_line_off@2x.png": [
+    "f",
+    "1c2931e15d07c3872288bb0a3cb77e7bcfafc7c0614a365802a22efdc142b061"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_line_on@2x.png": [
+    "f",
+    "42a46ddf67da1b89020d625aa3a2b88ba1735e245fb381de6fbd3b41af137c9f"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_line_on_pga_bypass@2x.png": [
+    "f",
+    "a2f70e5ce679302d50df9d6fac27be8246d3127ad16ebfded06ed88eec9a9a6a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_mic_off@2x.png": [
+    "f",
+    "f127cfadc1ac5c6e4425d0fee8dc2ad0f95313abd5055dfbd57c93ad81bfda06"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/input_mic_on@2x.png": [
+    "f",
+    "c67e0006baaa4b22b58ff7594c84687b0664cc3f09b95df89d87f2a1a6c95818"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/line_view_off@2x.png": [
+    "f",
+    "0cebc780f6c71fe626498e18f13bc4da1032788e0ca20daaedaa6a784aa202ff"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/line_view_om@2x.png": [
+    "f",
+    "e32874cb003ef910bcc7db5f41c2296979603e7441352eb885f67a2b36e561d5"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/meterbridge_next_channel@2x.png": [
+    "f",
+    "6c425f3a08a45135f1c60ab311792d3bb3f519b5d2fc5e0d3b2c8f86dcd85faa"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/meterbridge_previous_channel@2x.png": [
+    "f",
+    "b46b3f127acbc0661e94a3ea2e0b498ce1e9700797169d5bfd23971680454afb"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_LED_blink.png": [
+    "f",
+    "ff9863d2f66d0049d5bfa066c73d3ef7f849f8b846406a34321ec8b9621347d5"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_mute_off.png": [
+    "f",
+    "85a76cd1eb3e9e6c64e75487b0e3e649cdfd71ac4a01a6105d80a01b8a0fbfba"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/monitor_PO_mode_solo_off.png": [
+    "f",
+    "d777bc008431332a6c3dcd1f0b07d683d5fe33a23b9b889c4b37024fd5f60b08"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_48_off@2x.png": [
+    "f",
+    "afbcb7da95819570cfd33f27cba3a424589583a0e5d4c6ee96a108115b5a6a0a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_48_on@2x.png": [
+    "f",
+    "53d57a11c74edcb2d7c61e632c0c5202f8bcff483f85fd516d0498c800ef7fe9"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_hiz_on@2x.png": [
+    "f",
+    "e88b0a0334bf2c1f22f6d907dcaac30dd84bf5f17cd3b1c0f979f85b4abbeb64"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_hpf_off@2x.png": [
+    "f",
+    "01f1f58e114bdf33371e990e0cdc3e387865fc4b25ce428306aeeb140bed0467"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_hpf_on@2x.png": [
+    "f",
+    "c0dffec3d4919042eead3f226893ffc9dcd0c5632fffd008c8a4601d12ae4391"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_line_on@2x.png": [
+    "f",
+    "29b76d4d7a87ab9e3b5098ee654d82369f04f5ac2da1cd91abed87a8296f20f8"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_line_pga_bypass@2x.png": [
+    "f",
+    "6f47de705d6c7cb339b2e49111fa284485c4773aba9bf7f9bd7bcf03792dc7f7"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_mic_on@2x.png": [
+    "f",
+    "44efddf286f1cd8d70d2cbcb24448f5fe918346fa6626d47a51efdd813170f37"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_pad_off@2x.png": [
+    "f",
+    "47a24bf5cc76641293c3def9cb0e0712e60d2a8aa0f73bbbabf8e0b1a9147fbf"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_pad_on@2x.png": [
+    "f",
+    "b49be8a09293c53290bc6229b2f04fe89d6eca89970d5781dd152c753f360f6a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_phase_off@2x.png": [
+    "f",
+    "d57745a52217c6ec3f731e523bc2f926a974ffbb4a862cb5aa781c3abe5f95a3"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/overview_input_phase_on@2x.png": [
+    "f",
+    "6343ef50416daf3baf1890185f64e39f0a3dd2f01556a621b7fecb95797f6890"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_3_4@2x.png": [
+    "f",
+    "aabc21d382e0ecf1ebc755f87572dd83fc56bc62fdc3c72c83322c0bd01ccc59"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_a1@2x.png": [
+    "f",
+    "1302eff593a1c07ab55630d727cf40766e66d0c3a191ee45a5b2fc8abc762aee"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_a2@2x.png": [
+    "f",
+    "7479ca0cabdf97185a67384d069ba48c0539e9062936a94c8dc37c5ed6fa735e"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_c1@2x.png": [
+    "f",
+    "f742265b905323a68bf514a543a3aeeee731a32c19b27b09d38313e30d16fb2d"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_c2@2x.png": [
+    "f",
+    "8c1e49e71f3d5d351b360ad3b689ccf2eba505654f598cad4bc17292080cdf17"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_c3@2x.png": [
+    "f",
+    "c6fe54747498d6a70ad8c421fa1cb3b851aac004c6e135feb4c849d7283950e2"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_c4@2x.png": [
+    "f",
+    "ebcff1271aecdd64619a911aa0ce64bb51f4bb1ba40ee96e7022acea7a34478a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_label_hp@2x.png": [
+    "f",
+    "b5d0928d12cdbc9efb2d60f5729c76ca6ac2739778da3cf47ca8753aeac07e0f"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_mute_bg@2x.png": [
+    "f",
+    "487ce1f9534b7e4c478391724b70f71c148aaa49850666baf5fed6483159db6a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_mute_on@2x.png": [
+    "f",
+    "017362e9cc75d7f01b384a403648980bfb009e7865bdbaa3c846c51e81c13db7"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_tb_bg@2x.png": [
+    "f",
+    "30e4705d87d2e53122813e3a6b10bd545ee801137f3ba8ae532b04a8cb866d23"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/send_meter_tb_on@2x.png": [
+    "f",
+    "28306fc4e04a0ec3f6908c0fa3bdf766d594a5322c82d885a7d048da863bd699"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_A_bg@2x.png": [
+    "f",
+    "6a81d40a0b3d15fe922349b41e437e03018db6bbe402f9f0ae7cd9528a2ae722"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_B_bg@2x.png": [
+    "f",
+    "79d6f7a9663b3b9e19780c6ace15fdd35c7ef19c538fa68799a544c19140afd6"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_C_bg@2x.png": [
+    "f",
+    "e81b7bd55ef1aa27869b1b964308fbdeb703d1163a264c428c6d46e696f5a492"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_D_bg@2x.png": [
+    "f",
+    "dcf0f287200e25becabd99d9b6383f6e19d322c9e897b2a8a49fdd6a43fa525c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_IO_bg@2x.png": [
+    "f",
+    "24985fcd6602ee8f1e1073ff0419ac9148693eeb9ac2ff4a27f1bbec8dbdb268"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_IO_cascade_on_bg@2x.png": [
+    "f",
+    "e50c018b4975835737cec6d7aaecceeaef02319e701161da46e9106e45a98aa2"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/setting_core_cascade_on_overlay@2x.png": [
+    "f",
+    "90aee3a8333a9f76d296576685f21c0a2be7b3a8d021cc933b9176074746d5e2"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/show_fader_cr_label_bg@2x.png": [
+    "f",
+    "c819d6631026841016662c128e7b2dbf93d5b16dcd7c1b67f0f9d4ace1348a7c"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch@2x.png": [
+    "f",
+    "5701f8f8d2fdb0d90b9d599e9eee365ea0882272a83fc396bb4ca37000ee4d71"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_blu@2x.png": [
+    "f",
+    "ecd01fd2b91f20d521e9341316d011f5643ae3907e2843622fff2f8a892d32c7"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg@2x.png": [
+    "f",
+    "11750c205b656766a67e722831873a971a5554cd14b248fcaefc04340451a64a"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red@2x.png": [
+    "f",
+    "3cc5ed8e4e59b4ea35c013b84b86ec6bf76fea21d6052394a3b21c923a1f6c94"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_dim@2x.png": [
+    "f",
+    "40af2d43963ad3e1fce599a36311994086d33ad3928ab3a6094d8b646de4ecd4"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_yel@2x.png": [
+    "f",
+    "cc9fd41cc346a91bb83df9498810374014e6cdee455a4ebd0eecc8c76d811b47"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_red_yel_dim@2x.png": [
+    "f",
+    "70a59f84a5b163756897a1a6be03dd0c613a30a66bfec54f443b70dfcb69fac7"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_yel@2x.png": [
+    "f",
+    "0d19167ccfe79979ea399b298704554c4c8203e403b11939af3c3a324ef46647"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_monitor_yel_dim@2x.png": [
+    "f",
+    "e185c1618e778e3112a1f1035af4010a47bd4e25d35bd2d240700f6c74842ca1"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_lrg_yel@2x.png": [
+    "f",
+    "a15a34fd34996066d9190cf8dfa42b9dd6b1f3e2d889994219cad36b986a373f"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_red@2x.png": [
+    "f",
+    "aadb47ae7f76c41104b1c0be8f5b93f31fd8363cfdecf53ddc774e802283e8e8"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/switch_yel@2x.png": [
+    "f",
+    "4e96b87f78d1d61a014cf7a6a215ba343801c2f43e1067cbd0e880fc25c9b691"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/titlebar_close.png": [
+    "f",
+    "4419bc3911e5f3325a4f9510e726da54e520c1d9cfbb90fe819421ff69050814"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/titlebar_max.png": [
+    "f",
+    "fac9a06eecb86bb68e8f802676fc2d5e03394803b3e6009ddfa026e89da128b4"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/titlebar_min.png": [
+    "f",
+    "03fd87d84f0a7842e7a95ec386004985fe9fa37482b54c548c13de0f53db1481"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/uad_mon@2x.png": [
+    "f",
+    "ee9ee2e54a29fb9754708147b07966c074fe37aa07c777b7d3a9def90781cdb2"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/uad_overview_mon@2x.png": [
+    "f",
+    "fa15fd5ded0be95e1184bf376fd929ce6476b79033187836ed59d5fcfd34ecf3"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/uad_overview_rec@2x.png": [
+    "f",
+    "4e19b4bf2c718be10ca7b9e9189c9a213744087dadd0fafd861fc261af740206"
+   ],
+   "Contents/Resources/LookAndFeel/Buttons/uad_rec@2x.png": [
+    "f",
+    "196d01bca0f419e49bdb1cd0e08f09789e1e998aa6df3f3b0d83b23ee6fe75d3"
+   ],
+   "Contents/Resources/LookAndFeel/Faders": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Faders/fader_cap@2x.png": [
+    "f",
+    "44b1a1cf3222403430e8ffa061748b72051c415c046f3444245b7fcddd681ed1"
+   ],
+   "Contents/Resources/LookAndFeel/Faders/fader_track@2x.png": [
+    "f",
+    "7d26ac6439b9ea8ea1aa5ed40bbf1142fc89d953e7bffe13bdfca91e56b44b96"
+   ],
+   "Contents/Resources/LookAndFeel/Faders/send_meter_fader@2x.png": [
+    "f",
+    "70d56fb6626a53537b0951b4eb54b382bed4f1e043623f196b7a62db637a275f"
+   ],
+   "Contents/Resources/LookAndFeel/Faders/send_overview_fader_track@2x.png": [
+    "f",
+    "a5a8595b9a001453e1a3de01ce2b34987c26f28ab83d33e8b0503ada5dfb8601"
+   ],
+   "Contents/Resources/LookAndFeel/Faders/slider_dsp_span_3p.png": [
+    "f",
+    "a760f5b159be1a36f79cfc596867aeb84f213ce033f95773b9469acbda73d3ea"
+   ],
+   "Contents/Resources/LookAndFeel/Faders/slider_dsp_span_5p.png": [
+    "f",
+    "33f5d9cc875939a5773856b90028f29677e6dbfca9155c8931326cc2d0710952"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts/add_insert_med_icon.png": [
+    "f",
+    "0542e74d582c6dd42ffb59f716657a59fb53bb4b338bd8e6a27abb928c5b8109"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts/add_insert_sml_icon.png": [
+    "f",
+    "d48b96508b21e410d4664d03173e87d04c787b0e641551e9bb0f979d5f20ce66"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts/insert_block_med_plus.png": [
+    "f",
+    "2e702fb1edf3368d4245c8d2a034cbad28a7f54e60bc49c3d96b9dc2ea4fef4c"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts/insert_block_sml_bypassed.png": [
+    "f",
+    "b19c994e4fb7559ce8c7ee208179421f3b7972abc52afd177725f7d820f5889b"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts/insert_block_sml_disabled.png": [
+    "f",
+    "7c13279c933d9b236338e025f351af69eb77a5712590543aa1e634bbab476254"
+   ],
+   "Contents/Resources/LookAndFeel/Inserts/insert_block_sml_plus.png": [
+    "f",
+    "06312796535f713fa02584df8056757384029611f747b2c149deff29751ea9ee"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_input_grn.png": [
+    "f",
+    "f1d513140ddc28e2fdb1721020e0210d1e91d9a8297285b860d7ef56f958a143"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_input_org.png": [
+    "f",
+    "3b4a082dc87f3e93b984db0164672e8bdb4b248b7df40687f9568d466454987d"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_input_overview_grn.png": [
+    "f",
+    "b73a8bf02eed4fc2a4528cb8215c5e916978bd3b19700e6c7610505b31a23980"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_input_overview_org.png": [
+    "f",
+    "a83c621efc1071bcd0082c8ba1eb6cdb0022108ce5118a7dd61cd1dcc08bc812"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_input_overview_yel.png": [
+    "f",
+    "2a1a97c98f3f1592a6cc8a25db8ba39addd7fc799e5d5b7b1a56309b434c38c4"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_input_yel.png": [
+    "f",
+    "499b8fd53b6dad93838a2cda84369578617773535e0d1254a2fd215e011dfc06"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_amber@2x.png": [
+    "f",
+    "35b9936124e28a7158b3caca61926cfca88fad4435491c215eff8cbed6737edc"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_amber_dim@2x.png": [
+    "f",
+    "95c73ff1708b79069a843e4e856b2601cf1035971e61569ddad7876340477035"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_green@2x.png": [
+    "f",
+    "391f5a69931a435e546a415ce67a0c8bb06eb3a705f45a6400299a0b379b381e"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_green_dim@2x.png": [
+    "f",
+    "06b3f8597b1c24fa55c4f48601b069c342c3a0d19832d20df10f99ada5f0bdce"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_red@2x.png": [
+    "f",
+    "939740c433ca32bdec57ced4d029f4585269b121b23e372beeaa17378ee226b7"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_red_dim@2x.png": [
+    "f",
+    "4beb25dc9016e50b0fbf3b02080e8984c052cd93b35448ba1295f6fd00d698af"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_yellow@2x.png": [
+    "f",
+    "7ad8edf1030ab5fc97547c193c68e3695a9b8dbbf4e1f5dfcb140ef727edfa20"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_monitor_yellow_dim@2x.png": [
+    "f",
+    "0c6589ccd740fd3005dc4c94af2685c7ac1a48df9dcca8ca19391d36f8ea9280"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_pan@2x.png": [
+    "f",
+    "de273d000f6f2ef61b7fedbbfc072ebc8041824769182868a850ff4ec0c5bd20"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_pan_silk@2x.png": [
+    "f",
+    "2997b2bcaf88e18fbbc35267a16e9848bc1e2a74fab68cb09214618ce6bf13de"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_pan_sml@2x.png": [
+    "f",
+    "3bac9f18668b596d7580f1af7ef392b46fed10c027a9bf319841f895f01f6785"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_pan_sml_blk_silk@2x.png": [
+    "f",
+    "6acb91b46a10e84dc38254f979ea5698c01fa0ba57e4fa16b580c753f0c5826b"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_pan_sml_wht_silk@2x.png": [
+    "f",
+    "5d59d8dfc2e4c187b75ab25293e1fce557e80a729e6aacfbce6ad7049fc47df1"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_vol_sml_blk_silk@2x.png": [
+    "f",
+    "c4f4c46f81ebc7a4c77cfe3e4ef12754711011c9865921da5b91888247414cf5"
+   ],
+   "Contents/Resources/LookAndFeel/Knobs/knob_vol_sml_wht_silk@2x.png": [
+    "f",
+    "d9b92225e9bb1de02227761c90b8c77b0b22d02b034412e39cc4d91546ca480b"
+   ],
+   "Contents/Resources/LookAndFeel/LookAndFeel.txt": [
+    "f",
+    "b9fffe1a0d3c48485bfc10aca48aca9a092e4f91b1e3106dace5acf31bf5162e"
+   ],
+   "Contents/Resources/LookAndFeel/Meters": [
+    "d"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/chan_fader_meter_bg@2x.png": [
+    "f",
+    "7c333228c8af0589473c0000e93195822e2f8c0588f1388cfd5e0606ddf21965"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_channel_L_bg.png": [
+    "f",
+    "5493ddd5e1e28521822c7e0af7b979e202c5e4da57199ef2450fdda79cb47759"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_channel_L_clip_on.png": [
+    "f",
+    "7c2491264ba971f4b0f0c6767371b3f4500115eec347f359fb85ce9e0f7f9d79"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_channel_L_on.png": [
+    "f",
+    "afbae67c9c2656979c06f0fde6643d373d68235de0d439d23ce838e00acd7335"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_channel_R_bg.png": [
+    "f",
+    "2316f2dfa10a18d493aef6e20d238ff23e6be2433dea2e3d1b6dc2646f092bdb"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_channel_R_clip_on.png": [
+    "f",
+    "6cc6f9f749950615abffc6f74d873b7799fb97818aebd89426d3d597193ed234"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_channel_R_on.png": [
+    "f",
+    "226b00ffbf673ae8300ea2b7529d26951fbaef06445eb6760d580e60e8e4cec7"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_C_bg.png": [
+    "f",
+    "9b66179e87636aa6ba6f8ee37e18263ffc9019ff0c522a2d956d5d4f2e924b29"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_C_clip_on.png": [
+    "f",
+    "4b408f6635738f613de514177b38005041d9ec44d3b43bf80ec9aecca2012b0a"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_C_on.png": [
+    "f",
+    "443a9a89bc3b4df55b0cd39b6b310990828f8e01751cdf870ad3a03e08e6ce29"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_L_bg.png": [
+    "f",
+    "630aa361c534c2b657b353cff890237ed97eda4280a27f64ef64814e92558255"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_L_clip_on.png": [
+    "f",
+    "4449c32ac3f1dd686a826ff38d1bb3c7a3dc2c8075744ffe7eddfd7cc3f71162"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_L_on.png": [
+    "f",
+    "a6db4c3605de91800a4e11288cedbaea9c70aaba03489b23156bffc4d740d186"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_R_bg.png": [
+    "f",
+    "b898ac6dafd6c43a975d7945dded825ee1f4e4a609c7b0f163c7c154dc04509b"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_R_clip_on.png": [
+    "f",
+    "d2c33da01224f00794cf887f9b792126b37ead13eed11e4010a4d9c96a37466d"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_R_on.png": [
+    "f",
+    "a1bd2bb61b8f291eb91d919a5bc761b17d13ddc03c98501433a27912fb5210be"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_bg.png": [
+    "f",
+    "6fc2fcb302530709d5377e52e220be5c8b868c3d352b9da2ed6511c96b552c52"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_clip.png": [
+    "f",
+    "90b2cda40d378ec70e84cb260f59108f16cfdb5101d8012ebf39f42ab172f63e"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_monitor_on.png": [
+    "f",
+    "6209ed82e3ed40ab52b49eda7cad97d13d7a43b6e1383a5661718a993b7219be"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_mono_channel_bg.png": [
+    "f",
+    "70067d1b2e2b7190ec9297a3258c9ccc045d016525649666a0dc0d0b4ce10a61"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_mono_channel_clip.png": [
+    "f",
+    "a4efdc14f103611288acc5645912c717eb19e6734506fc775407e20a63bbf761"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meter_mono_channel_on.png": [
+    "f",
+    "bad2bf32fc8cb988a6b2dd05716d60520feac36bfce941cd606c267ad81dd47f"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_bg@2x.png": [
+    "f",
+    "f81977396042bbe27dce1cf1fdd9476c0e116d3a7225ae4ddcfc588b4f43a965"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_clip@2x.png": [
+    "f",
+    "c96586ff7f50b14eb2b8860e528c2ed243a6d422d6652ca103b5f084233578c5"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_L_on@2x.png": [
+    "f",
+    "916e4fb363e3692f019a20deef46f889c4414c3901e9c4b2e5301a3e34e3fbfd"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_bg@2x.png": [
+    "f",
+    "d97fd356cee545ad5e8ef99aef4fd36bd1a182f62b61e0827518fc3bffe0001c"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_clip@2x.png": [
+    "f",
+    "433d6e50267d44c59889c7010c9760bc56bacae9104c06b6c2d728ae28e52c46"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_R_on@2x.png": [
+    "f",
+    "a813ec5789d3bd6a53ecd59cf91e8cda5f8cf78f9c4c804c987d99c21921013d"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_bg@2x.png": [
+    "f",
+    "edc130de8d32fd10a03c0b108a82ed3a5a3433a4bc2edad798657584ebdab638"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_clip@2x.png": [
+    "f",
+    "a268e48ecae71c4a4adbe649e7119957a4bb3249d1a0b1042c36fe97ffce4ee0"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/meterbridge_meter_on@2x.png": [
+    "f",
+    "a2e64186df8e1d2f33fd7f76b5a9ceeac876f5dbfbd6ddfb60a62caad0a89024"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/send_meter_R_bg.png": [
+    "f",
+    "e3fa1d3995eef55315125c8667047dce294c819fb3028ee42bde97fd3449c3b0"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/send_meter_bg.png": [
+    "f",
+    "a93ef22988df624ee9c4784132eb7c067832e60a56a8cb3df312d05c3cec7b11"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/send_meter_clip.png": [
+    "f",
+    "fe582243fc1dc9399dfbed770a43288e03fb963f0be47388016a4d99fa5f8081"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/send_meter_on.png": [
+    "f",
+    "37fe1209c1ddec2d493b6e471354e88539916f59858f98c749e81bb89e0b668c"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/signal_present.png": [
+    "f",
+    "1310cf4ca4350645c340d10e45bc9c2b98aae242589b026476b955394ee524b4"
+   ],
+   "Contents/Resources/LookAndFeel/Meters/signal_present_clip.png": [
+    "f",
+    "1f42d9c1e0c09f8b98feeeebec3164f6e024fe8a405d64516a861ce30c65fb1f"
+   ],
+   "Contents/Resources/MissingImage.png": [
+    "f",
+    "e2a0e78f838fc812edeb9c23ebf696da51a9e0e5cd436bdc28deaa165e1982f4"
+   ],
+   "Contents/Resources/UADConsoleAppIcon.icns": [
+    "f",
+    "2833708e0ef7d669873f9699521479b474ca96e0a69a852475e27d339501b3c2"
+   ],
+   "Contents/Resources/UADConsoleSessionIcon.icns": [
+    "f",
+    "51167427cbed00b75b39d03dbff04bea1f157b3ead477fea82765c4f895cd792"
+   ],
+   "Contents/_CodeSignature": [
+    "d"
+   ],
+   "Contents/_CodeSignature/CodeResources": [
+    "f",
+    "1f563c5f5951a96384012fd4a567acdb0ef3bde5609b78745f88053ce4c2422d"
+   ]
+  }
+ },
+ "startup_sha256": "434dc724a63facbc974d4a2bcf60cc487920e174df7012a46a21583caf40c8aa",
+ "version": "0.5.8"
+}

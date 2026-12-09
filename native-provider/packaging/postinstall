@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+case "${3:-/}" in /) ;; *) echo "Select the running startup volume." >&2; exit 1;; esac
+cd "$(dirname "$0")"
+/usr/bin/env -i PATH=/usr/bin:/bin:/usr/sbin:/sbin LC_ALL=C /usr/bin/ruby --disable-gems ./release.rb install
