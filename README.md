@@ -45,4 +45,6 @@ The implementation is in [`native-provider/`](native-provider/). Installer sourc
 
 > **Security:** The tested kernel extension requires an approved reduced-security configuration with SIP disabled. [Details](docs/SECURITY.md).
 
+**Acknowledgements:** with special thanks to [Open Apollo](https://github.com/rolotrealanis98/open-apollo), [ApolloBridge](https://github.com/euwars/apollobridge) and the broader research community. [Full credits and sources](docs/ACKNOWLEDGEMENTS.md).
+
 *Independent research project; not affiliated with or endorsed by Universal Audio.*
