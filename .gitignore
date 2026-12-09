@@ -34,9 +34,9 @@ references/
 native-provider/build/
 native-provider/originals/
 native-provider/packaging/__pycache__/
-releases/0.5.8/*-Private.pkg
-# The specifically reviewed, original-code Package B release artifact is allowed below.
+# Ignore packaged installers by default; explicitly allow this reviewed release
+*.pkg
 !releases/
 !releases/0.5.8/
-!releases/0.5.8/ApolloUSB-0.5.8-B-Patching.pkg
+!releases/0.5.8/ApolloUSB-MacOS-v0.5.8.pkg
 !releases/0.5.8/SHA256SUMS
