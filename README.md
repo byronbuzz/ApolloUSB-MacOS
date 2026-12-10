@@ -14,7 +14,7 @@ An installable macOS package that patches compatible **official UA files locally
 
 ![Four-step installation flow](assets/installation.svg)
 
-**[Installation guide](docs/INSTALL.md)** · [Requirements and firmware files](docs/INSTALL.md#prerequisites) · [Verify installation](docs/INSTALL.md#verify-after-login) · [Troubleshooting](docs/TROUBLESHOOTING.md)
+**[Installation guide](docs/INSTALL.md)** · **[Uninstall / restore](docs/UNINSTALL.md)** · [Requirements and firmware files](docs/INSTALL.md#prerequisites) · [Verify installation](docs/INSTALL.md#verify-after-login) · [Troubleshooting](docs/TROUBLESHOOTING.md)
 
 ## How it works
 

@@ -74,14 +74,8 @@ launchctl print "gui/$(id -u)/local.research.UADTwinMixer"
 
 Expected provider UUID: `94C5F6BF-7664-3D49-BCC7-38601A66531E`. Both connected boards should appear in original UAD Meter (2 + 8 DSPs when both are present). Console should report the Twin online; Core Audio should present one compatible Apollo endpoint. Verify real output at a **safe monitor level** before increasing volume.
 
-## Restore / remove the compatibility layer
+## Uninstall / restore
 
-Quit audio clients. From the same login account:
-
-```sh
-sudo /usr/bin/ruby --disable-gems "/Library/Application Support/ApolloUSB-0.5.8/release.rb" rollback
-```
-
-The rollback checks the saved originals and refuses to overwrite independently changed components without reconciliation. If normal login fails, use Apple Silicon Safe Mode or Recovery to repair or restore the saved official UA components before retrying. Then deactivate the research provider / resubmit the restored UA driver using the supported `kmutil` workflow and restart. Consult the bundled `INSTALL.txt` for full steps. Restore your original SIP/boot policy after verifying the stock installation. ApolloUSB-MacOS v0.5.8 does not delete user sessions, Logic projects, installed AUs or UA Connect/UADx.
+Use the **[ApolloUSB-MacOS v0.5.8 uninstall script and instructions](UNINSTALL.md)**. It invokes the package's own checked rollback rather than deleting files manually. After restoring the original UA driver on disk, follow the documented kernel activation and restart steps.
 
 **No vendor endorsement and no compatibility guarantee.**
